@@ -1,7 +1,7 @@
 ---
 title: PixelDataFormat Class
 type: docs
-weight: 6940
+weight: 7010
 url: /python-net/aspose.imaging/pixeldataformat/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: MatrixOrder Enumeration
 type: docs
-weight: 10860
+weight: 10960
 url: /python-net/aspose.imaging/matrixorder/
 ---
 

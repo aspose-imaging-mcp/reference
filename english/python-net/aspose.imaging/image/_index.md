@@ -1,7 +1,7 @@
 ---
 title: Image Class
 type: docs
-weight: 5670
+weight: 5710
 url: /python-net/aspose.imaging/image/
 ---
 
@@ -422,7 +422,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -444,7 +444,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -534,7 +534,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -556,7 +556,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -612,7 +612,7 @@ Gets the default options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -1025,9 +1025,9 @@ Resizes the image. The default [ResizeType.NEAREST_NEIGHBOUR_RESAMPLE](/imaging/
 
 **See also:**
 
-**[Example # 1](#example_196)**: The following example shows how to resize a metafile (WMF and EMF).
+**[Example # 1](#example_198)**: The following example shows how to resize a metafile (WMF and EMF).
 
-**[Example # 2](#example_199)**: The following example shows how to resize SVG image and save it to PNG.
+**[Example # 2](#example_201)**: The following example shows how to resize SVG image and save it to PNG.
 
 
 ### Method: resize(new_width, new_height, resize_type) {#resize_new_width_new_height_resize_type_40}
@@ -1050,7 +1050,7 @@ Resizes the image.
 
 **See also:**
 
-**[Example # 1](#example_225)**: Resize image using specific Resize Type.
+**[Example # 1](#example_227)**: Resize image using specific Resize Type.
 
 
 ### Method: resize(new_width, new_height, settings) {#resize_new_width_new_height_settings_41}
@@ -1075,7 +1075,7 @@ Resizes the image.
 
 **[Example # 1](#example_28)**: This example loads an image and resizes it using various resizing settings.
 
-**[Example # 2](#example_225)**: Resize image using specific Resize Type.
+**[Example # 2](#example_227)**: Resize image using specific Resize Type.
 
 
 ### Method: resize_by_settings(new_width, new_height, settings) {#resize_by_settings_new_width_new_height_settings_42}
@@ -1978,7 +1978,7 @@ with Image.load(path_join(directory, "sample.bmp")) as image:
 
 ```
 
-### The following example shows how to resize a metafile (WMF and EMF). {#example_196}
+### The following example shows how to resize a metafile (WMF and EMF). {#example_198}
 ``` python
 
 import aspose.pycore as aspycore
@@ -1998,7 +1998,7 @@ for file_name in file_names:
 
 ```
 
-### The following example shows how to resize SVG image and save it to PNG. {#example_199}
+### The following example shows how to resize SVG image and save it to PNG. {#example_201}
 ``` python
 
 from aspose.imaging import PointF, Image
@@ -2018,7 +2018,7 @@ for input_file in file_names:
 
 ```
 
-### Resize image using specific Resize Type. {#example_225}
+### Resize image using specific Resize Type. {#example_227}
 ``` python
 from aspose.imaging import Image, ResizeType, ImageResizeSettings, ImageFilterType
 
@@ -2036,7 +2036,7 @@ with Image.load("Photo.jpg") as image:
 
 ```
 
-### Determine if the palette is used by the image. {#example_239}
+### Determine if the palette is used by the image. {#example_241}
 ``` python
 
 from aspose.imaging import Image

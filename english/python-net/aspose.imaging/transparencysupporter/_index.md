@@ -1,7 +1,7 @@
 ---
 title: TransparencySupporter Class
 type: docs
-weight: 7890
+weight: 7990
 url: /python-net/aspose.imaging/transparencysupporter/
 ---
 

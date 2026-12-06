@@ -20,7 +20,7 @@ url: /python-net/aspose.imaging.imageoptions/dxfoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bezier_point_count | System.Byte | r/w | How many points to generate when converting Bezier curves to polylines, minimum 4. Used when [DxfOptions.text_as_lines](/imaging/python-net/aspose.imaging.imageoptions/dxfoptions/) and [DxfOptions.convert_text_beziers](/imaging/python-net/aspose.imaging.imageoptions/dxfoptions/) are both  	/// set to <c>true</c> |
+| bezier_point_count | int | r/w | How many points to generate when converting Bezier curves to polylines, minimum 4. Used when [DxfOptions.text_as_lines](/imaging/python-net/aspose.imaging.imageoptions/dxfoptions/) and [DxfOptions.convert_text_beziers](/imaging/python-net/aspose.imaging.imageoptions/dxfoptions/) are both  	/// set to <c>true</c> |
 | buffer_size_hint | int | r/w | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
 | convert_text_beziers | bool | r/w | Works when [DxfOptions.text_as_lines](/imaging/python-net/aspose.imaging.imageoptions/dxfoptions/) is set to <c>true</c>. Wether to convert Bezier curves in text contours to multipoint polylines. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |

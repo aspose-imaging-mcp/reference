@@ -30,7 +30,7 @@ url: /python-net/aspose.imaging.shapes/rectangleshape/
 | rectangle_width | float | r | Gets the rectangle width. |
 | right_bottom | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the right bottom rectangle point. |
 | right_top | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the right top rectangle point. |
-| segments | [ShapeSegment[]](/imaging/python-net/aspose.imaging/shapesegment/) | r | Gets the shape segments. |
+| segments | [ShapeSegment](/imaging/python-net/aspose.imaging/shapesegment/)[] | r | Gets the shape segments. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

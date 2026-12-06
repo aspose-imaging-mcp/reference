@@ -25,7 +25,7 @@ url: /python-net/aspose.imaging.xmp.schemas.xmpbaseschema/xmpbasicpackage/
 | RATING_MIN [static] | int | r | Rating min value. |
 | RATING_REJECTED [static] | int | r | Rating rejected value. |
 | count | int | r | Gets the XMP key count. |
-| keys | System.Collections.Generic.ICollection`1[[System.String]] | r | Gets the keys in XMP package. |
+| keys | list[string] | r | Gets the keys in XMP package. |
 | namespace_uri | string | r | Gets the namespace URI. |
 | prefix | string | r | Gets the prefix. |
 | xml_namespace | string | r | Gets the XML namespace. |
@@ -113,7 +113,7 @@ Adds string property.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | key | string | The string representation of key that is identified with added value. |
-| value | System.Object | The string value. |
+| value | object | The string value. |
 
 ### Method: contains_key(key) {#contains_key_key_3}
 
@@ -194,7 +194,7 @@ Adds resource created date.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| created_date | System.DateTime | Created date. |
+| created_date | datetime | Created date. |
 
 ### Method: set_created_date(created_date) {#set_created_date_created_date_7}
 
@@ -284,7 +284,7 @@ Adds metadata last changed date.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| metadata_date | System.DateTime | Metadata date. |
+| metadata_date | datetime | Metadata date. |
 
 ### Method: set_metadata_date(metadata_date) {#set_metadata_date_metadata_date_13}
 
@@ -329,7 +329,7 @@ Adds resource last modified date.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| modified_date | System.DateTime | Last modified date. |
+| modified_date | datetime | Last modified date. |
 
 ### Method: set_modify_date(modified_date) {#set_modify_date_modified_date_16}
 
@@ -454,7 +454,7 @@ Gets the value by the _key_.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | key | string | The XMP element key. |
-| value | [XmpValue[]](/imaging/python-net/aspose.imaging.xmp.types/xmpvalue/) | The XMP value. |
+| value | [XmpValue](/imaging/python-net/aspose.imaging.xmp.types/xmpvalue/)[] | The XMP value. |
 
 **Returns**
 

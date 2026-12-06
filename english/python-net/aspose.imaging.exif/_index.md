@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.exif
 type: docs
-weight: 70
+weight: 90
 url: /python-net/aspose.imaging.exif/
 ---
 

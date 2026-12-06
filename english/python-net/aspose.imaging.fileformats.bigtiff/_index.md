@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.bigtiff
 type: docs
-weight: 130
+weight: 150
 url: /python-net/aspose.imaging.fileformats.bigtiff/
 ---
 

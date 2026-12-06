@@ -1,7 +1,7 @@
 ---
 title: PenAlignment Enumeration
 type: docs
-weight: 11030
+weight: 11130
 url: /python-net/aspose.imaging/penalignment/
 ---
 

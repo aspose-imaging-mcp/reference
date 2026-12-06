@@ -1,7 +1,7 @@
 ---
 title: CharacterSet Enumeration
 type: docs
-weight: 9280
+weight: 9380
 url: /python-net/aspose.imaging/characterset/
 ---
 

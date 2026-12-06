@@ -22,7 +22,7 @@ url: /python-net/aspose.imaging.brushes/pathgradientbrushbase/
 | graphics_path | [GraphicsPath](/imaging/python-net/aspose.imaging/graphicspath/) | r | Gets the graphics path this brush was build upon. |
 | is_transform_changed | bool | r | Gets a value indicating whether transformations were changed in some way. For example setting the transformation matrix or<br/>            calling any of the methods altering the transformation matrix. The property is introduced for backward compatibility with GDI+. |
 | opacity | float | r/w | Gets or sets the brush opacity. The value should be between 0 and 1. Value of 0 means that brush is fully visible, value of 1 means the brush is fully opaque. |
-| path_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the path points this brush was build upon. |
+| path_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | r | Gets the path points this brush was build upon. |
 | transform | [Matrix](/imaging/python-net/aspose.imaging/matrix/) | r/w | Gets or sets a copy [Matrix](/imaging/python-net/aspose.imaging/matrix/) that defines a local geometric transform for this [TransformBrush](/imaging/python-net/aspose.imaging.brushes/transformbrush/). |
 | wrap_mode | [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) | r/w | Gets or sets a [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) enumeration that indicates the wrap mode for this [TransformBrush](/imaging/python-net/aspose.imaging.brushes/transformbrush/). |
 ## **Methods**

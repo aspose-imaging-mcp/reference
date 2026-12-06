@@ -68,7 +68,7 @@ url: /python-net/aspose.imaging.imageoptions/tiffoptions/
 | resolution_settings | [ResolutionSetting](/imaging/python-net/aspose.imaging/resolutionsetting/) | r/w | Gets or sets the resolution settings. |
 | resolution_unit | [TiffResolutionUnits](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tiffresolutionunits/) | r/w | Gets or sets the resolution unit. |
 | rows_per_strip | int | r/w | Gets or sets the rows per strip. |
-| sample_format | [TiffSampleFormats[]](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tiffsampleformats/) | r/w | Gets or sets the sample format. |
+| sample_format | [TiffSampleFormats](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tiffsampleformats/)[] | r/w | Gets or sets the sample format. |
 | samples_per_pixel | int | r | Gets the samples per pixel. To change this property value use the [TiffOptions.bits_per_sample](/imaging/python-net/aspose.imaging.imageoptions/tiffoptions/) property setter. |
 | scanner_manufacturer | string | r/w | Gets or sets the scanner manufacturer. |
 | scanner_model | string | r/w | Gets or sets the scanner model. |
@@ -80,7 +80,7 @@ url: /python-net/aspose.imaging.imageoptions/tiffoptions/
 | strip_offsets | int[] | r/w | Gets or sets the strip offsets. |
 | sub_file_type | [TiffNewSubFileTypes](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tiffnewsubfiletypes/) | r/w | Gets or sets a general indication of the kind of data contained in this subfile. |
 | tag_count | int | r | Gets the tag count. |
-| tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | r/w | Gets or sets the tags. |
+| tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | r/w | Gets or sets the tags. |
 | target_printer | string | r/w | Gets or sets the target printer. |
 | threshholding | [TiffThresholds](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tiffthresholds/) | r/w | Gets or sets the threshholding. |
 | tile_byte_counts | int[] | r/w | Gets or sets the tile byte counts. |
@@ -98,7 +98,7 @@ url: /python-net/aspose.imaging.imageoptions/tiffoptions/
 | xp_title | string | r/w | Gets or sets information about image, which used by Windows Explorer. |
 | xposition | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the x position. |
 | xresolution | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the x resolution. |
-| y_cb_cr_coefficients | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the YCbCrCoefficients. |
+| y_cb_cr_coefficients | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | r/w | Gets or sets the YCbCrCoefficients. |
 | y_cb_cr_subsampling | int[] | r/w | Gets or sets the subsampling factors for YCbCr photometric. |
 | yposition | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the y position. |
 | yresolution | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the y resolution. |
@@ -179,7 +179,7 @@ Initializes a new instance of the [TiffOptions](/imaging/python-net/aspose.imagi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | The tags to initialize options with. |
+| tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | The tags to initialize options with. |
 
 ### Property: compressed_quality {#compressed_quality1}
 
@@ -187,7 +187,7 @@ Gets or sets compressed image quality.<br/>            Used with the Jpeg compre
 
 **See also:**
 
-**[Example # 1](#example_121)**: This example shows how to create a TIFF image with the Jpeg compression and t...
+**[Example # 1](#example_123)**: This example shows how to create a TIFF image with the Jpeg compression and t...
 
 
 ### Method: add_tag(tag_to_add) {#add_tag_tag_to_add_1}
@@ -218,7 +218,7 @@ Adds the tags.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| tags_to_add | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | The tags to add. |
+| tags_to_add | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | The tags to add. |
 
 ### Method: clone() {#clone__3}
 
@@ -293,7 +293,7 @@ Initializes a new instance of the [TiffOptions](/imaging/python-net/aspose.imagi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | The tags to initialize options with. |
+| tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | The tags to initialize options with. |
 
 **Returns**
 
@@ -337,7 +337,7 @@ Gets the valid tags count.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | The tags to validate. |
+| tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | The tags to validate. |
 
 **Returns**
 
@@ -403,7 +403,7 @@ Removes the tags.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| tags | [TiffTags[]](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tifftags/) | The tags to remove. |
+| tags | [TiffTags](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tifftags/)[] | The tags to remove. |
 
 **Returns**
 
@@ -499,7 +499,7 @@ with Image.load(path_join(directory, "sample.gif")) as image:
 
 ```
 
-### This example shows how to create a TIFF image with the Jpeg compression and the specified compressed image quality. {#example_121}
+### This example shows how to create a TIFF image with the Jpeg compression and the specified compressed image quality. {#example_123}
 ``` python
 
 import aspose.pycore as aspycore

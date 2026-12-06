@@ -66,6 +66,6 @@ Gets the text.
 
 | Type | Description |
 | :- | :- |
-| [CdrText[]](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrtext/) | The cdr text instance |
+| [CdrText](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrtext/)[] | The cdr text instance |
 
 

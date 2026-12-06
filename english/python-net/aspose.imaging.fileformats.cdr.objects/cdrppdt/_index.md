@@ -27,7 +27,7 @@ url: /python-net/aspose.imaging.fileformats.cdr.objects/cdrppdt/
 | height | float | r/w | Gets or sets the y. |
 | knot_vecor | int[] | r/w | Gets or sets the knot vecors. |
 | parent | [CdrObjectContainer](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrobjectcontainer/) | r/w | Gets or sets the parent. |
-| points | [PointD[]](/imaging/python-net/aspose.imaging.fileformats.cdr.types/pointd/) | r/w | Gets or sets the points. |
+| points | [PointD](/imaging/python-net/aspose.imaging.fileformats.cdr.types/pointd/)[] | r/w | Gets or sets the points. |
 | width | float | r/w | Gets or sets the x. |
 
 

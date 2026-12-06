@@ -1,7 +1,7 @@
 ---
 title: PenType Enumeration
 type: docs
-weight: 11040
+weight: 11140
 url: /python-net/aspose.imaging/pentype/
 ---
 

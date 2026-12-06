@@ -34,7 +34,7 @@ url: /python-net/aspose.imaging.brushes/lineargradientbrush/
 | interpolation_colors | [ColorBlend](/imaging/python-net/aspose.imaging/colorblend/) | r/w | Gets or sets a [ColorBlend](/imaging/python-net/aspose.imaging/colorblend/) that defines a multicolor linear gradient. |
 | is_angle_scalable | bool | r/w | Gets or sets a value indicating whether [LinearGradientBrushBase.angle](/imaging/python-net/aspose.imaging.brushes/lineargradientbrushbase/) is changed during trasnformations with this [LinearGradientBrushBase](/imaging/python-net/aspose.imaging.brushes/lineargradientbrushbase/). |
 | is_transform_changed | bool | r | Gets a value indicating whether transformations were changed in some way. For example setting the transformation matrix or<br/>            calling any of the methods altering the transformation matrix. The property is introduced for backward compatibility with GDI+. |
-| linear_colors | [Color[]](/imaging/python-net/aspose.imaging/color/) | r/w | Gets or sets the starting and ending colors of the gradient. |
+| linear_colors | [Color](/imaging/python-net/aspose.imaging/color/)[] | r/w | Gets or sets the starting and ending colors of the gradient. |
 | opacity | float | r/w | Gets or sets the brush opacity. The value should be between 0 and 1. Value of 0 means that brush is fully visible, value of 1 means the brush is fully opaque. |
 | rectangle | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | r/w | Gets or sets a rectangular region that defines the starting and ending points of the gradient. |
 | start_color | [Color](/imaging/python-net/aspose.imaging/color/) | r/w | Gets or sets the starting gradient color. |

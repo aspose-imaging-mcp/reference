@@ -22,8 +22,8 @@ url: /python-net/aspose.imaging.fileformats.wmf.objects/wmfcreatepatternbrush/
 | :- | :- | :- | :- |
 | bitmap | [WmfBitmap16](/imaging/python-net/aspose.imaging.fileformats.wmf.objects/wmfbitmap16/) | r/w | Gets or sets the bitmap. |
 | index | int | r/w | Gets or sets the index. |
-| pattern | System.Byte | r/w | Gets or sets the pattern. |
-| reserved | System.Byte | r/w | Gets or sets the reserved. |
+| pattern | int[] | r/w | Gets or sets the pattern. |
+| reserved | int[] | r/w | Gets or sets the reserved. |
 
 
 ### Constructor: WmfCreatePatternBrush() {#WmfCreatePatternBrush__1}

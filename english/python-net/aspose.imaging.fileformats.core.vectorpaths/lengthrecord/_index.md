@@ -52,5 +52,5 @@ Initializes a new instance of the [LengthRecord](/imaging/python-net/aspose.imag
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The record data. |
+| data | int[] | The record data. |
 

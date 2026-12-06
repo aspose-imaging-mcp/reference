@@ -23,9 +23,9 @@ url: /python-net/aspose.imaging.watermark.options/contentawarefillwatermarkoptio
 | :- | :- | :- | :- |
 | graphics_path_mask | [GraphicsPath](/imaging/python-net/aspose.imaging/graphicspath/) | r/w | Gets or sets the mask. |
 | interest_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | r/w | Gets or sets the area to take patches. |
-| mask | System.Collections.Generic.IEnumerable`1[[Aspose.Imaging.Point]] | r/w | Gets or sets the mask. |
+| mask | Iterable[[Point](/imaging/python-net/aspose.imaging/point/)] | r/w | Gets or sets the mask. |
 | [max_painting_attempts](#max_painting_attempts1) | int | r/w | Gets or sets the maximum number of painting attempts.<br/>            The algorithm will chose the best variant. |
-| patch_size | System.Byte | r/w | Gets or sets the patch size (should be odd). |
+| patch_size | int | r/w | Gets or sets the patch size (should be odd). |
 
 
 ### Constructor: ContentAwareFillWatermarkOptions(mask) {#ContentAwareFillWatermarkOptions_mask_1}
@@ -41,7 +41,7 @@ Initializes a new instance of the [ContentAwareFillWatermarkOptions](/imaging/py
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| mask | [Point[]](/imaging/python-net/aspose.imaging/point/) | The mask for the unknown area. |
+| mask | [Point](/imaging/python-net/aspose.imaging/point/)[] | The mask for the unknown area. |
 
 ### Constructor: ContentAwareFillWatermarkOptions(mask) {#ContentAwareFillWatermarkOptions_mask_2}
 
@@ -64,11 +64,11 @@ Gets or sets the maximum number of painting attempts.<br/>            The algori
 
 **See also:**
 
-**[Example # 1](#example_246)**: The example shows how to remove any object from the image using Graphics Path...
+**[Example # 1](#example_248)**: The example shows how to remove any object from the image using Graphics Path...
 
 
 ## **Examples**
-### The example shows how to remove any object from the image using Graphics Path with Content Aware fill algorithm. {#example_246}
+### The example shows how to remove any object from the image using Graphics Path with Content Aware fill algorithm. {#example_248}
 ``` python
 from aspose.imaging import Image, Figure, GraphicsPath, RectangleF
 from aspose.imaging.shapes import EllipseShape

@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.cmx
 type: docs
-weight: 210
+weight: 230
 url: /python-net/aspose.imaging.fileformats.cmx/
 ---
 

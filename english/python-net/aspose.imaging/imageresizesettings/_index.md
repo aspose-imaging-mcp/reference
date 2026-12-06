@@ -1,7 +1,7 @@
 ---
 title: ImageResizeSettings Class
 type: docs
-weight: 5810
+weight: 5870
 url: /python-net/aspose.imaging/imageresizesettings/
 ---
 

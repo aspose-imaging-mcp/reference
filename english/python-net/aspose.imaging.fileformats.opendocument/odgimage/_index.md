@@ -40,9 +40,9 @@ url: /python-net/aspose.imaging.fileformats.opendocument/odgimage/
 | is_indexed | bool | r | Gets a value indicating whether the image has indexed pixel type and uses a color palette. |
 | metadata | [OdMetadata](/imaging/python-net/aspose.imaging.fileformats.opendocument.objects/odmetadata/) | r | Retrieves metadata specific to OpenDocument files. This property allows access to <br/>            essential information embedded within OD files, facilitating various operations such <br/>            as extraction, modification, or analysis of metadata. |
 | page_count | int | r | Retrieves the total count of pages within the image. This property is essential for <br/>            applications managing multi-page images, enabling them to accurately determine the <br/>            number of pages available for processing or display. |
-| pages | [Image[]](/imaging/python-net/aspose.imaging/image/) | r | Retrieving the collection of pages, this property empowers to access the entirety <br/>            of pages associated with an image. By accessing this property, developers can <br/>            iterate through individual pages, retrieve specific pages based on their index, or <br/>            perform batch operations on the entire collection. |
+| pages | [Image](/imaging/python-net/aspose.imaging/image/)[] | r | Retrieving the collection of pages, this property empowers to access the entirety <br/>            of pages associated with an image. By accessing this property, developers can <br/>            iterate through individual pages, retrieve specific pages based on their index, or <br/>            perform batch operations on the entire collection. |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
-| records | [OdObject[]](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/) | r | Retrieves the OpenDocument records stored within the image. This property grants <br/>            access to specific structured data elements embedded within OpenDocument files, <br/>            facilitating retrieval or manipulation of relevant information for further processing <br/>            or analysis. |
+| records | [OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/)[] | r | Retrieves the OpenDocument records stored within the image. This property grants <br/>            access to specific structured data elements embedded within OpenDocument files, <br/>            facilitating retrieval or manipulation of relevant information for further processing <br/>            or analysis. |
 | size | [Size](/imaging/python-net/aspose.imaging/size/) | r | Gets the object size. |
 | size_f | [SizeF](/imaging/python-net/aspose.imaging/sizef/) | r | Gets the object size, in inches. |
 | width | int | r | Gets the object width. |
@@ -445,7 +445,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -467,7 +467,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -581,7 +581,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -603,7 +603,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -659,7 +659,7 @@ Gets the default image options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -681,7 +681,7 @@ Gets the embedded images.
 
 | Type | Description |
 | :- | :- |
-| [EmbeddedImage[]](/imaging/python-net/aspose.imaging/embeddedimage/) | Array of images |
+| [EmbeddedImage](/imaging/python-net/aspose.imaging/embeddedimage/)[] | Array of images |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_25}
@@ -1303,7 +1303,7 @@ Rotates, flips, or rotates and flips the image.
 
 **See also:**
 
-**[Example # 1](#example_189)**: This example loads a ODG image, rotates it by 90 degrees clockwise and option...
+**[Example # 1](#example_191)**: This example loads a ODG image, rotates it by 90 degrees clockwise and option...
 
 
 ### Method: save(file_path) {#save_file_path_57}
@@ -1538,7 +1538,7 @@ Tries to set a _metadata_ instance, if this [Image](/imaging/python-net/aspose.i
 
 
 ## **Examples**
-### This example loads a ODG image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_189}
+### This example loads a ODG image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_191}
 ``` python
 from os.path import join
 import aspose.pycore as aspycore
@@ -1557,7 +1557,7 @@ for rotate_flip_type in rotate_flip_types:
 
 ```
 
-### The following example shows how to export a FODG (Flat XML ODF Template) image to PDF format. {#example_203}
+### The following example shows how to export a FODG (Flat XML ODF Template) image to PDF format. {#example_205}
 ``` python
 from os.path import join
 import aspose.pycore as aspycore

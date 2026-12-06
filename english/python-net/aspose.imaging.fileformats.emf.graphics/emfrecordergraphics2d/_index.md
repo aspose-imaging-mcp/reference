@@ -97,7 +97,7 @@ Initializes a new instance of the [EmfRecorderGraphics2D](/imaging/python-net/as
 
 **See also:**
 
-**[Example # 1](#example_188)**: This example shows how to create a EMF image and draw some geometric shapes o...
+**[Example # 1](#example_190)**: This example shows how to create a EMF image and draw some geometric shapes o...
 
 
 ### Method: draw_arc(pen, rect, start_angle, arc_angle) {#draw_arc_pen_rect_start_angle_arc_angle_1}
@@ -200,7 +200,7 @@ Draws the image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image_bytes | System.Byte | The image bytes. |
+| image_bytes | int[] | The image bytes. |
 | dest_rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The dest rect. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The source unit. |
 
@@ -234,7 +234,7 @@ Draws the image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image_bytes | System.Byte | The image bytes. |
+| image_bytes | int[] | The image bytes. |
 | dest_rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The dest rect. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The source unit. |
 
@@ -339,7 +339,7 @@ Draws the poly cubic bezier.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | Pen that determines the color, width, and style of the figure. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | The points. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | The points. |
 
 ### Method: draw_polygon(pen, points) {#draw_polygon_pen_points_15}
 
@@ -355,7 +355,7 @@ Draws the polygon.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | Pen that determines the color, width, and style of the figure. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | The points. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | The points. |
 
 ### Method: draw_polyline(pen, points) {#draw_polyline_pen_points_16}
 
@@ -371,7 +371,7 @@ Draws the polyline.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | Pen that determines the color, width, and style of the figure. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | The points. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | The points. |
 
 ### Method: draw_rectangle(pen, rectangle) {#draw_rectangle_pen_rectangle_17}
 
@@ -588,7 +588,7 @@ Fills the polygon.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | Brush that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | The points. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | The points. |
 
 ### Method: fill_polygon(brush, points, fill_mode) {#fill_polygon_brush_points_fill_mode_30}
 
@@ -604,7 +604,7 @@ Fills the polygon.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | Brush that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | The points. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | The points. |
 | fill_mode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | The fill mode. |
 
 ### Method: fill_rectangle(brush, rectangle) {#fill_rectangle_brush_rectangle_31}
@@ -866,7 +866,7 @@ Changes the origin of the coordinate system by applying the specified translatio
 | order | [MatrixOrder](/imaging/python-net/aspose.imaging/matrixorder/) | Specifies whether the translation is prepended or appended to the transformation matrix. |
 
 ## **Examples**
-### This example shows how to create a EMF image and draw some geometric shapes on it using EmfRecorderGraphics2D. {#example_188}
+### This example shows how to create a EMF image and draw some geometric shapes on it using EmfRecorderGraphics2D. {#example_190}
 ``` python
 
 import aspose.pycore as aspycore

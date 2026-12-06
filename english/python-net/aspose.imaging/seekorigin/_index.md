@@ -1,7 +1,7 @@
 ---
 title: SeekOrigin Enumeration
 type: docs
-weight: 11180
+weight: 11280
 url: /python-net/aspose.imaging/seekorigin/
 ---
 

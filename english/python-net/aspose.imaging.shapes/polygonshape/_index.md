@@ -27,8 +27,8 @@ url: /python-net/aspose.imaging.shapes/polygonshape/
 | end_point | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the ending shape point. |
 | has_segments | bool | r | Gets a value indicating whether shape has segments. |
 | is_closed | bool | r/w | Gets or sets a value indicating whether shape is closed. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | r/w | Gets or sets the curve points. |
-| segments | [ShapeSegment[]](/imaging/python-net/aspose.imaging/shapesegment/) | r | Gets the shape segments. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | r/w | Gets or sets the curve points. |
+| segments | [ShapeSegment](/imaging/python-net/aspose.imaging/shapesegment/)[] | r | Gets the shape segments. |
 | start_point | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the starting shape point. |
 ## **Methods**
 | **Name** | **Description** |
@@ -61,7 +61,7 @@ Initializes a new instance of the [PolygonShape](/imaging/python-net/aspose.imag
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | The points array. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | The points array. |
 
 ### Constructor: PolygonShape(points, is_closed) {#PolygonShape_points_is_closed_3}
 
@@ -76,7 +76,7 @@ Initializes a new instance of the [PolygonShape](/imaging/python-net/aspose.imag
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | The points array. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | The points array. |
 | is_closed | bool | If set to <c>true</c> the polygon is closed. |
 
 ### Method: get_bounds(matrix) {#get_bounds_matrix_1}

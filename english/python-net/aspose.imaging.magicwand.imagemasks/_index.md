@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.magicwand.imagemasks
 type: docs
-weight: 910
+weight: 930
 url: /python-net/aspose.imaging.magicwand.imagemasks/
 ---
 

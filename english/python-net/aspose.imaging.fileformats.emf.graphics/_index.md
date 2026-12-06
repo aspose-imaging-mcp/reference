@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.emf.graphics
 type: docs
-weight: 470
+weight: 490
 url: /python-net/aspose.imaging.fileformats.emf.graphics/
 ---
 

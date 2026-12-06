@@ -1,7 +1,7 @@
 ---
 title: IImageLoaderDescriptor Class
 type: docs
-weight: 5370
+weight: 5410
 url: /python-net/aspose.imaging/iimageloaderdescriptor/
 ---
 

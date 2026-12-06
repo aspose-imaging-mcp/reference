@@ -1,7 +1,7 @@
 ---
 title: IntRange Class
 type: docs
-weight: 5830
+weight: 5890
 url: /python-net/aspose.imaging/intrange/
 ---
 
@@ -119,6 +119,6 @@ Gets the count range of int elements starting at start
 
 | Type | Description |
 | :- | :- |
-| System.Collections.Generic.IEnumerable`1[[System.Int32]] | Array of items |
+| Iterable[int] | Array of items |
 
 

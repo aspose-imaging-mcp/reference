@@ -49,7 +49,7 @@ url: /python-net/aspose.imaging.fileformats.tiff/tiffframe/
 | is_raw_data_available | bool | r | Gets a value indicating whether raw data loading is supported. |
 | metadata | [ImageMetadata](/imaging/python-net/aspose.imaging.metadata/imagemetadata/) | r | Gets the image metadata. |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. It can also be accessed via [TiffOptions.palette](/imaging/python-net/aspose.imaging.imageoptions/tiffoptions/). |
-| [path_resources](#path_resources1) | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.Tiff.PathResources.PathResource]] | r/w | Gets or sets the path resources. |
+| [path_resources](#path_resources1) | list[[PathResource](/imaging/python-net/aspose.imaging.fileformats.tiff.pathresources/pathresource/)] | r/w | Gets or sets the path resources. |
 | premultiply_components | bool | r/w | Gets or sets a value indicating whether the image components must be premultiplied. |
 | raw_custom_color_converter | [IColorConverter](/imaging/python-net/aspose.imaging/icolorconverter/) | r/w | Gets or sets the custom color converter |
 | raw_data_format | [PixelDataFormat](/imaging/python-net/aspose.imaging/pixeldataformat/) | r | Gets the raw data format. |
@@ -329,13 +329,13 @@ Gets or sets the path resources.
 
 **See also:**
 
-**[Example # 1](#example_216)**: The following example shows how to retrieve paths from TIFF image and display...
+**[Example # 1](#example_218)**: The following example shows how to retrieve paths from TIFF image and display...
 
-**[Example # 2](#example_217)**: The following example shows how to modify already existing Clipping Paths. Fo...
+**[Example # 2](#example_219)**: The following example shows how to modify already existing Clipping Paths. Fo...
 
-**[Example # 3](#example_218)**: The following example shows how to create Clipping Path in TIFF image. In ord...
+**[Example # 3](#example_220)**: The following example shows how to create Clipping Path in TIFF image. In ord...
 
-**[Example # 4](#example_220)**: Transfer Clipping Paths during export from TIFF to PSD image.
+**[Example # 4](#example_222)**: Transfer Clipping Paths during export from TIFF to PSD image.
 
 
 ### Method: adjust_brightness(brightness) {#adjust_brightness_brightness_1}
@@ -559,7 +559,7 @@ Binarization of an image with predefined threshold
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| threshold | System.Byte | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of 255 will be assigned to it, 0 otherwise. |
+| threshold | int | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of 255 will be assigned to it, 0 otherwise. |
 
 ### Method: blend(origin, overlay, overlay_alpha) {#blend_origin_overlay_overlay_alpha_15}
 
@@ -576,7 +576,7 @@ Blends this image instance with the _overlay_ image.
 | :- | :- | :- |
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: blend(origin, overlay, overlay_area, overlay_alpha) {#blend_origin_overlay_overlay_area_overlay_alpha_16}
 
@@ -594,7 +594,7 @@ Blends this image instance with the _overlay_ image.
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
 | overlay_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The overlay area. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: can_load(file_path)  [static] {#can_load_file_path_17}
 
@@ -905,7 +905,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -927,7 +927,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1155,7 +1155,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -1177,7 +1177,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1387,7 +1387,7 @@ Gets the default options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -1449,7 +1449,7 @@ Gets the default raw data array.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The default raw data array. |
+| int[] | The default raw data array. |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_57}
@@ -1586,7 +1586,7 @@ Gets the datetime value the image was last modified.
 
 | Type | Description |
 | :- | :- |
-| System.DateTime | datetime or min date value in case the value is absent or a parsing error occured. |
+| datetime | datetime or min date value in case the value is absent or a parsing error occured. |
 
 
 ### Method: get_original_options() {#get_original_options__63}
@@ -1914,7 +1914,7 @@ Loads pixels in CMYK format.<br/>            This method is deprecated. Please u
 
 | Type | Description |
 | :- | :- |
-| [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The loaded CMYK pixels array. |
+| [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The loaded CMYK pixels array. |
 
 
 ### Method: load_partial_argb_32_pixels(rectangle, partial_pixel_loader) {#load_partial_argb_32_pixels_rectangle_partial_pixel_loader_78}
@@ -1984,7 +1984,7 @@ Loads pixels.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The loaded pixels array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The loaded pixels array. |
 
 
 ### Method: load_raw_data(rectangle, dest_image_bounds, raw_data_settings, raw_data_loader) {#load_raw_data_rectangle_dest_image_bounds_raw_data_settings_raw_data_loader_82}
@@ -2147,7 +2147,7 @@ Reads the whole scan line by the specified scan line index.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The scan line pixel color values array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The scan line pixel color values array. |
 
 
 ### Method: replace_argb(old_color_argb, old_color_diff, new_color_argb) {#replace_argb_old_color_argb_old_color_diff_new_color_argb_90}
@@ -2164,7 +2164,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_color(old_color, old_color_diff, new_color) {#replace_color_old_color_old_color_diff_new_color_91}
@@ -2181,7 +2181,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color | [Color](/imaging/python-net/aspose.imaging/color/) | Old color to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color | [Color](/imaging/python-net/aspose.imaging/color/) | New color to replace old color with. |
 
 ### Method: replace_color(old_color_argb, old_color_diff, new_color_argb) {#replace_color_old_color_argb_old_color_diff_new_color_argb_92}
@@ -2198,7 +2198,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_non_transparent_colors(new_color) {#replace_non_transparent_colors_new_color_93}
@@ -2646,7 +2646,7 @@ Saves the pixels.<br/>            This method is deprecated. Please use more eff
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The CMYK pixels array. |
+| pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The CMYK pixels array. |
 
 ### Method: save_pixels(rectangle, pixels) {#save_pixels_rectangle_pixels_121}
 
@@ -2662,7 +2662,7 @@ Saves pixels (format specific method).
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The 32-bit ARGB pixels array. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The 32-bit ARGB pixels array. |
 
 ### Method: save_raw_data(data, data_offset, rectangle, raw_data_settings) {#save_raw_data_data_data_offset_rectangle_raw_data_settings_122}
 
@@ -2677,7 +2677,7 @@ Saves the raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The raw data. |
+| data | int[] | The raw data. |
 | data_offset | int | The starting raw data offset. |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The raw data rectangle. |
 | raw_data_settings | [RawDataSettings](/imaging/python-net/aspose.imaging/rawdatasettings/) | The raw data settings the data is in. |
@@ -2881,10 +2881,10 @@ Writes the whole scan line to the specified scan line index.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | scan_line_index | int | Zero based index of the scan line. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The pixel colors array to write. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The pixel colors array to write. |
 
 ## **Examples**
-### The following example shows how to retrieve paths from TIFF image and display their names in the console. {#example_216}
+### The following example shows how to retrieve paths from TIFF image and display their names in the console. {#example_218}
 ``` python
 
 from aspose.pycore import as_of
@@ -2898,7 +2898,7 @@ with as_of(Image.load("Sample.tif"), TiffImage) as image:
 
 ```
 
-### The following example shows how to modify already existing Clipping Paths. For instance, you can keep only one Clipping Path in the image. {#example_217}
+### The following example shows how to modify already existing Clipping Paths. For instance, you can keep only one Clipping Path in the image. {#example_219}
 ``` python
 
 from aspose.pycore import as_of
@@ -2914,7 +2914,7 @@ with as_of(Image.load("Sample.tif"), TiffImage) as image:
 
 ```
 
-### The following example shows how to create Clipping Path in TIFF image. In order to do that you need to create an instance of PathResource class. The following code demonstrates the way how you can create an empty path in TIFF image. {#example_218}
+### The following example shows how to create Clipping Path in TIFF image. In order to do that you need to create an instance of PathResource class. The following code demonstrates the way how you can create an empty path in TIFF image. {#example_220}
 ``` python
 
 import aspose.pycore as aspycore
@@ -2936,7 +2936,7 @@ with TiffImage(frame) as image:
 
 ```
 
-### Transfer Clipping Paths during export from TIFF to PSD image. {#example_220}
+### Transfer Clipping Paths during export from TIFF to PSD image. {#example_222}
 ``` python
 
 from aspose.imaging import Image

@@ -38,7 +38,7 @@ Converts the [GraphicsPath](/imaging/python-net/aspose.imaging/graphicspath/) in
 
 | Type | Description |
 | :- | :- |
-| [PathResource[]](/imaging/python-net/aspose.imaging.fileformats.tiff.pathresources/pathresource/) | The path resources. |
+| [PathResource](/imaging/python-net/aspose.imaging.fileformats.tiff.pathresources/pathresource/)[] | The path resources. |
 
 
 ### Method: to_graphics_path(path_resources, image_size)  [static] {#to_graphics_path_path_resources_image_size_2}
@@ -54,7 +54,7 @@ Converts path resources to the [GraphicsPath](/imaging/python-net/aspose.imaging
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path_resources | [PathResource[]](/imaging/python-net/aspose.imaging.fileformats.tiff.pathresources/pathresource/) | The path resources. |
+| path_resources | [PathResource](/imaging/python-net/aspose.imaging.fileformats.tiff.pathresources/pathresource/)[] | The path resources. |
 | image_size | [Size](/imaging/python-net/aspose.imaging/size/) | Size of the image. |
 
 **Returns**
@@ -65,7 +65,7 @@ Converts path resources to the [GraphicsPath](/imaging/python-net/aspose.imaging
 
 
 ## **Examples**
-### Create Graphics Path from Path Resources in TIFF image. {#example_226}
+### Create Graphics Path from Path Resources in TIFF image. {#example_228}
 ``` python
 
 import aspose.pycore as aspycore

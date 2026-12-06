@@ -27,7 +27,7 @@ url: /python-net/aspose.imaging.fileformats.emf.emf.records/emfpolytextoutw/
 | graphics_mode | [EmfGraphicsMode](/imaging/python-net/aspose.imaging.fileformats.emf.emf.consts/emfgraphicsmode/) | r/w | Gets or sets a 32-bit unsigned integer that specifies the current graphics mode, <br/>            from the GraphicsMode enumeration (section 2.1.16). |
 | size | int | r/w | Gets or sets the size of the record |
 | type | [EmfRecordType](/imaging/python-net/aspose.imaging.fileformats.emf.emf.consts/emfrecordtype/) | r/w | Gets or sets the type. |
-| w_emr_text | [EmfText[]](/imaging/python-net/aspose.imaging.fileformats.emf.emf.objects/emftext/) | r/w | Gets or sets an array of EmrText objects (section 2.2.5) that specify the output <br/>            strings in 16-bit Unicode UTF16-LE characters, with text attributes and spacing values. The <br/>            number of EmrText objects is specified by cStrings. |
+| w_emr_text | [EmfText](/imaging/python-net/aspose.imaging.fileformats.emf.emf.objects/emftext/)[] | r/w | Gets or sets an array of EmrText objects (section 2.2.5) that specify the output <br/>            strings in 16-bit Unicode UTF16-LE characters, with text attributes and spacing values. The <br/>            number of EmrText objects is specified by cStrings. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.wmf.objects
 type: docs
-weight: 790
+weight: 810
 url: /python-net/aspose.imaging.fileformats.wmf.objects/
 ---
 

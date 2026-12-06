@@ -31,7 +31,7 @@ url: /python-net/aspose.imaging.fileformats.dicom/dicomimage/
 | buffer_size_hint | int | r/w | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
 | container | [Image](/imaging/python-net/aspose.imaging/image/) | r | Gets the [Image](/imaging/python-net/aspose.imaging/image/) container. |
 | data_stream_container | [StreamContainer](/imaging/python-net/aspose.imaging/streamcontainer/) | r | Gets the object's data stream. |
-| dicom_pages | [DicomPage[]](/imaging/python-net/aspose.imaging.fileformats.dicom/dicompage/) | r | Access the pages of the image with this intuitive property. Ideal for developers<br/>            seeking to interact with individual pages within the image, ensuring seamless<br/>            navigation and manipulation. |
+| dicom_pages | [DicomPage](/imaging/python-net/aspose.imaging.fileformats.dicom/dicompage/)[] | r | Access the pages of the image with this intuitive property. Ideal for developers<br/>            seeking to interact with individual pages within the image, ensuring seamless<br/>            navigation and manipulation. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | exif_data | [ExifData](/imaging/python-net/aspose.imaging.exif/exifdata/) | r/w | Gets or sets Exif instance. |
 | file_format | [FileFormat](/imaging/python-net/aspose.imaging/fileformat/) | r | Retrieve the file format value effortlessly with this intuitive property. Ideal for<br/>            developers seeking quick access to the format of the image file, ensuring efficient<br/>            handling and processing based on the file type. |
@@ -48,7 +48,7 @@ url: /python-net/aspose.imaging.fileformats.dicom/dicomimage/
 | is_raw_data_available | bool | r | Gets a value indicating whether raw data loading is supported. |
 | metadata | [ImageMetadata](/imaging/python-net/aspose.imaging.metadata/imagemetadata/) | r | Gets or sets XMP data from frame. |
 | page_count | int | r | Retrieve the total page count of the image with this intuitive property. Ideal for<br/>            developers seeking quick access to the number of pages within an image, ensuring<br/>            efficient navigation and management. |
-| pages | [Image[]](/imaging/python-net/aspose.imaging/image/) | r | Access the pages of the image with this intuitive property. Ideal for developers<br/>            seeking to interact with individual pages within the image, ensuring seamless navigation<br/>            and manipulation. |
+| pages | [Image](/imaging/python-net/aspose.imaging/image/)[] | r | Access the pages of the image with this intuitive property. Ideal for developers<br/>            seeking to interact with individual pages within the image, ensuring seamless navigation<br/>            and manipulation. |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
 | premultiply_components | bool | r/w | Gets or sets a value indicating whether the image components must be premultiplied. |
 | raw_custom_color_converter | [IColorConverter](/imaging/python-net/aspose.imaging/icolorconverter/) | r/w | Gets or sets the custom color converter |
@@ -247,7 +247,7 @@ Create a new instance of the DicomImage class by utilizing a stream parameter<br
 
 **See also:**
 
-**[Example # 1](#example_138)**: This example shows how to load a DICOM image from a file stream.
+**[Example # 1](#example_140)**: This example shows how to load a DICOM image from a file stream.
 
 
 ### Constructor: DicomImage(stream, load_options) {#DicomImage_stream_load_options_3}
@@ -269,7 +269,7 @@ Initiate a new instance of the DicomImage class smoothly by employing a stream a
 
 **See also:**
 
-**[Example # 1](#example_139)**: This example shows how to load a DICOM image from a file stream to stay withi...
+**[Example # 1](#example_141)**: This example shows how to load a DICOM image from a file stream to stay withi...
 
 
 ### Method: add_page() {#add_page__1}
@@ -306,7 +306,7 @@ Expand your image collection by adding a new page with this intuitive method.<br
 
 **See also:**
 
-**[Example # 1](#example_219)**: Create a multi-page DICOM image.
+**[Example # 1](#example_221)**: Create a multi-page DICOM image.
 
 
 ### Method: adjust_brightness(brightness) {#adjust_brightness_brightness_3}
@@ -327,7 +327,7 @@ Enhance image luminance with the adjustment of _brightness_, a<br/>            p
 
 **See also:**
 
-**[Example # 1](#example_151)**: The following example performs brightness correction of a DICOM image.
+**[Example # 1](#example_153)**: The following example performs brightness correction of a DICOM image.
 
 
 ### Method: adjust_contrast(contrast) {#adjust_contrast_contrast_4}
@@ -348,7 +348,7 @@ Enhance [Image](/imaging/python-net/aspose.imaging/image/) contrast with this us
 
 **See also:**
 
-**[Example # 1](#example_152)**: The following example performs contrast correction of a DICOM image.
+**[Example # 1](#example_154)**: The following example performs contrast correction of a DICOM image.
 
 
 ### Method: adjust_gamma(gamma) {#adjust_gamma_gamma_5}
@@ -369,7 +369,7 @@ Enhance image quality and adjust it with gamma correction, a powerful technique<
 
 **See also:**
 
-**[Example # 1](#example_149)**: The following example performs gamma-correction of a DICOM image.
+**[Example # 1](#example_151)**: The following example performs gamma-correction of a DICOM image.
 
 
 ### Method: adjust_gamma(gamma_red, gamma_green, gamma_blue) {#adjust_gamma_gamma_red_gamma_green_gamma_blue_6}
@@ -392,7 +392,7 @@ Achieve precise color adjustments by applying gamma correction independently<br/
 
 **See also:**
 
-**[Example # 1](#example_150)**: The following example performs gamma-correction of a DICOM image applying dif...
+**[Example # 1](#example_152)**: The following example performs gamma-correction of a DICOM image applying dif...
 
 
 ### Method: analyze_percentage_digital_signature(password) {#analyze_percentage_digital_signature_password_7}
@@ -544,7 +544,7 @@ Binarize images with Bradley's adaptive thresholding algorithm, leveraging integ
 
 **See also:**
 
-**[Example # 1](#example_147)**: The following example binarizes a DICOM image with Bradley's adaptive thresho...
+**[Example # 1](#example_149)**: The following example binarizes a DICOM image with Bradley's adaptive thresho...
 
 
 ### Method: binarize_fixed(threshold) {#binarize_fixed_threshold_16}
@@ -560,12 +560,12 @@ Easily convert the image into a binary format using a predefined threshold<br/> 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| threshold | System.Byte | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of<br/>            255 will be assigned to it, 0 otherwise. |
+| threshold | int | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of<br/>            255 will be assigned to it, 0 otherwise. |
 
 
 **See also:**
 
-**[Example # 1](#example_145)**: The following example binarizes a DICOM image with the predefined threshold. ...
+**[Example # 1](#example_147)**: The following example binarizes a DICOM image with the predefined threshold. ...
 
 
 ### Method: blend(origin, overlay, overlay_alpha) {#blend_origin_overlay_overlay_alpha_17}
@@ -583,7 +583,7 @@ Blends this image instance with the _overlay_ image.
 | :- | :- | :- |
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: blend(origin, overlay, overlay_area, overlay_alpha) {#blend_origin_overlay_overlay_area_overlay_alpha_18}
 
@@ -601,7 +601,7 @@ Blends this image instance with the _overlay_ image.
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
 | overlay_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The overlay area. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: can_load(file_path)  [static] {#can_load_file_path_19}
 
@@ -890,7 +890,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -912,7 +912,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1049,7 +1049,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -1071,7 +1071,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1102,7 +1102,7 @@ Adjust the cropping area of the image by applying shifts with this versatile met
 
 **See also:**
 
-**[Example # 1](#example_144)**: The following example crops a DICOM image. The cropping area is specified via...
+**[Example # 1](#example_146)**: The following example crops a DICOM image. The cropping area is specified via...
 
 
 ### Method: crop(rectangle) {#crop_rectangle_41}
@@ -1123,7 +1123,7 @@ Crop the image to remove unwanted areas and focus on essential content with this
 
 **See also:**
 
-**[Example # 1](#example_143)**: The following example crops a DICOM image. The cropping area is be specified ...
+**[Example # 1](#example_145)**: The following example crops a DICOM image. The cropping area is be specified ...
 
 
 ### Method: dither(dithering_method, bits_count) {#dither_dithering_method_bits_count_42}
@@ -1248,7 +1248,7 @@ Gets the default options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -1310,7 +1310,7 @@ Gets the default raw data array.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The default raw data array. |
+| int[] | The default raw data array. |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_52}
@@ -1447,7 +1447,7 @@ Gets the datetime value the image was last modified.
 
 | Type | Description |
 | :- | :- |
-| System.DateTime | datetime or min date value in case the value is absent or a parsing error occured. |
+| datetime | datetime or min date value in case the value is absent or a parsing error occured. |
 
 
 ### Method: get_original_options() {#get_original_options__58}
@@ -1602,7 +1602,7 @@ Insert a new page into the image's page list at a specified index with this intu
 
 **See also:**
 
-**[Example # 1](#example_219)**: Create a multi-page DICOM image.
+**[Example # 1](#example_221)**: Create a multi-page DICOM image.
 
 
 ### Method: is_digital_signed(password, percentage_threshold) {#is_digital_signed_password_percentage_threshold_65}
@@ -1803,7 +1803,7 @@ Loads pixels in CMYK format.<br/>            This method is deprecated. Please u
 
 | Type | Description |
 | :- | :- |
-| [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The loaded CMYK pixels array. |
+| [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The loaded CMYK pixels array. |
 
 
 ### Method: load_partial_argb_32_pixels(rectangle, partial_pixel_loader) {#load_partial_argb_32_pixels_rectangle_partial_pixel_loader_74}
@@ -1873,7 +1873,7 @@ Loads pixels.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The loaded pixels array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The loaded pixels array. |
 
 
 ### Method: load_raw_data(rectangle, dest_image_bounds, raw_data_settings, raw_data_loader) {#load_raw_data_rectangle_dest_image_bounds_raw_data_settings_raw_data_loader_78}
@@ -2036,7 +2036,7 @@ Reads the whole scan line by the specified scan line index.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The scan line pixel color values array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The scan line pixel color values array. |
 
 
 ### Method: remove_page(page_index) {#remove_page_page_index_86}
@@ -2068,7 +2068,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_color(old_color, old_color_diff, new_color) {#replace_color_old_color_old_color_diff_new_color_88}
@@ -2085,7 +2085,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color | [Color](/imaging/python-net/aspose.imaging/color/) |  |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color | [Color](/imaging/python-net/aspose.imaging/color/) |  |
 
 ### Method: replace_color(old_color_argb, old_color_diff, new_color_argb) {#replace_color_old_color_argb_old_color_diff_new_color_argb_89}
@@ -2102,7 +2102,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_non_transparent_colors(new_color) {#replace_non_transparent_colors_new_color_90}
@@ -2188,7 +2188,7 @@ Adjust the size of your image with this simple resizing method. Whether you need
 
 **See also:**
 
-**[Example # 1](#example_153)**: This example loads a DICOM image and resizes it using various resizing settings.
+**[Example # 1](#example_155)**: This example loads a DICOM image and resizes it using various resizing settings.
 
 
 ### Method: resize_by_settings(new_width, new_height, settings) {#resize_by_settings_new_width_new_height_settings_95}
@@ -2418,7 +2418,7 @@ Easily manipulate the active frame by rotating, flipping, or performing both act
 
 **See also:**
 
-**[Example # 1](#example_140)**: This example loads a DICOM image, rotates it by 90 degrees clockwise and opti...
+**[Example # 1](#example_142)**: This example loads a DICOM image, rotates it by 90 degrees clockwise and opti...
 
 
 ### Method: rotate_flip_all(rotate_flip) {#rotate_flip_all_rotate_flip_109}
@@ -2551,7 +2551,7 @@ Easily save your image data to a specified stream in the desired file format<br/
 
 **See also:**
 
-**[Example # 1](#example_141)**: The following example loads a DICOM image from a file, then saves the image t...
+**[Example # 1](#example_143)**: The following example loads a DICOM image from a file, then saves the image t...
 
 
 ### Method: save_all(file_path, options) {#save_all_file_path_options_117}
@@ -2616,7 +2616,7 @@ Saves the pixels.<br/>            This method is deprecated. Please use more eff
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The CMYK pixels array. |
+| pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The CMYK pixels array. |
 
 ### Method: save_pixels(rectangle, pixels) {#save_pixels_rectangle_pixels_121}
 
@@ -2632,7 +2632,7 @@ Saves pixels (format specific method).
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The pixels array. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The pixels array. |
 
 ### Method: save_raw_data(data, data_offset, rectangle, raw_data_settings) {#save_raw_data_data_data_offset_rectangle_raw_data_settings_122}
 
@@ -2647,7 +2647,7 @@ Saves the raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The raw data. |
+| data | int[] | The raw data. |
 | data_offset | int | The starting raw data offset. |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The raw data rectangle. |
 | raw_data_settings | [RawDataSettings](/imaging/python-net/aspose.imaging/rawdatasettings/) | The raw data settings the data is in. |
@@ -2851,10 +2851,10 @@ Writes the whole scan line to the specified scan line index.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | scan_line_index | int | Zero based index of the scan line. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The pixel colors array to write. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The pixel colors array to write. |
 
 ## **Examples**
-### This example shows how to load a DICOM image from a file stream. {#example_138}
+### This example shows how to load a DICOM image from a file stream. {#example_140}
 ``` python
 from aspose.imaging.fileformats.dicom import DicomImage
 from aspose.imaging.imageoptions import PngOptions
@@ -2874,7 +2874,7 @@ with open(join(dir_, "sample.dicom"), "rb") as stream:
 
 ```
 
-### This example shows how to load a DICOM image from a file stream to stay within the specified memory limit. {#example_139}
+### This example shows how to load a DICOM image from a file stream to stay within the specified memory limit. {#example_141}
 ``` python
 from aspose.imaging import LoadOptions, Image
 from aspose.imaging.imageoptions import PngOptions
@@ -2899,7 +2899,7 @@ with open(path_join(dir_, "multiframe.dicom"), "rb") as stream:
 
 ```
 
-### This example loads a DICOM image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_140}
+### This example loads a DICOM image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_142}
 ``` python
 
 from os.path import join
@@ -2919,7 +2919,7 @@ for rotate_flip_type in rotate_flip_types:
 
 ```
 
-### The following example loads a DICOM image from a file, then saves the image to a PNG file stream. {#example_141}
+### The following example loads a DICOM image from a file, then saves the image to a PNG file stream. {#example_143}
 ``` python
 
 from os.path import join
@@ -2939,7 +2939,7 @@ with aspycore.as_of(Image.load(join(dir_, "sample.dicom")), DicomImage) as image
 
 ```
 
-### The following example crops a DICOM image. The cropping area is be specified via aspose.imaging.Rectangle. {#example_143}
+### The following example crops a DICOM image. The cropping area is be specified via aspose.imaging.Rectangle. {#example_145}
 ``` python
 
 from os.path import join
@@ -2961,7 +2961,7 @@ with Image.load(join(dir_, "sample.dicom")) as image:
 
 ```
 
-### The following example crops a DICOM image. The cropping area is specified via Left, Top, Right, Bottom margins. {#example_144}
+### The following example crops a DICOM image. The cropping area is specified via Left, Top, Right, Bottom margins. {#example_146}
 ``` python
 from os.path import join
 import aspose.pycore as aspycore
@@ -2982,7 +2982,7 @@ with Image.load(join(dir_, "sample.dicom")) as image:
 
 ```
 
-### The following example binarizes a DICOM image with the predefined threshold. Binarized images contain only 2 colors - black and white. {#example_145}
+### The following example binarizes a DICOM image with the predefined threshold. Binarized images contain only 2 colors - black and white. {#example_147}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image
@@ -3001,7 +3001,7 @@ with Image.load(join(dir_, "sample.dicom")) as image:
 
 ```
 
-### The following example binarizes a DICOM image with Bradley's adaptive thresholding algorithm with the specified window size. Binarized images contain only 2 colors - black and white. {#example_147}
+### The following example binarizes a DICOM image with Bradley's adaptive thresholding algorithm with the specified window size. Binarized images contain only 2 colors - black and white. {#example_149}
 ``` python
 
 from os.path import join
@@ -3020,7 +3020,7 @@ with Image.load(join(dir_, "sample.dicom")) as image:
 
 ```
 
-### The following example performs gamma-correction of a DICOM image. {#example_149}
+### The following example performs gamma-correction of a DICOM image. {#example_151}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image
@@ -3039,7 +3039,7 @@ with Image.load(join(dir_, "sample.dicom")) as image:
 
 ```
 
-### The following example performs gamma-correction of a DICOM image applying different coefficients for color components. {#example_150}
+### The following example performs gamma-correction of a DICOM image applying different coefficients for color components. {#example_152}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3058,7 +3058,7 @@ with Image.load(join(dir_, "sample.dicom")) as image:
 
 ```
 
-### The following example performs brightness correction of a DICOM image. {#example_151}
+### The following example performs brightness correction of a DICOM image. {#example_153}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3077,7 +3077,7 @@ with Image.load(join(dir_, "sample.dicom")) as image:
 
 ```
 
-### The following example performs contrast correction of a DICOM image. {#example_152}
+### The following example performs contrast correction of a DICOM image. {#example_154}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3096,7 +3096,7 @@ with Image.load(join(dir_, "sample.dicom")) as image:
 
 ```
 
-### This example loads a DICOM image and resizes it using various resizing settings. {#example_153}
+### This example loads a DICOM image and resizes it using various resizing settings. {#example_155}
 ``` python
 
 from os.path import join as path_join
@@ -3128,7 +3128,7 @@ with Image.load(path_join(dir_, "sample.dicom")) as image:
 
 ```
 
-### Create a multi-page DICOM image. {#example_219}
+### Create a multi-page DICOM image. {#example_221}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3165,7 +3165,7 @@ with DicomOptions() as obj_init:
 
 ```
 
-### Use JPEG compression in DICOM image. {#example_227}
+### Use JPEG compression in DICOM image. {#example_229}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image
@@ -3190,7 +3190,7 @@ with Image.load("original.jpg") as input_image:
 
 ```
 
-### Use JPEG 2000 compression in DICOM image. {#example_228}
+### Use JPEG 2000 compression in DICOM image. {#example_230}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image
@@ -3212,7 +3212,7 @@ with Image.load("original.jpg") as input_image:
 
 ```
 
-### Use RLE compression in DICOM image. {#example_229}
+### Use RLE compression in DICOM image. {#example_231}
 ``` python
 
 from aspose.imaging import Image
@@ -3230,7 +3230,7 @@ with Image.load("original.jpg") as input_image:
 
 ```
 
-### Change the color type in DICOM compression. {#example_230}
+### Change the color type in DICOM compression. {#example_232}
 ``` python
 
 from aspose.imaging import Image

@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.progressmanagement
 type: docs
-weight: 990
+weight: 1010
 url: /python-net/aspose.imaging.progressmanagement/
 ---
 

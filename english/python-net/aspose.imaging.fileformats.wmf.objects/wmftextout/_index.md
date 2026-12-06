@@ -21,7 +21,7 @@ url: /python-net/aspose.imaging.fileformats.wmf.objects/wmftextout/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | dx | int[] | r/w | Gets or sets the dx. |
-| extended_byte | System.Byte | r/w | Gets or sets the extended byte. |
+| extended_byte | int | r/w | Gets or sets the extended byte. |
 | fw_opts | int | r/w | Gets or sets the fw opts. |
 | point | [Point](/imaging/python-net/aspose.imaging/point/) | r/w | Gets or sets the point. |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | r/w | Gets or sets the rectangle. |

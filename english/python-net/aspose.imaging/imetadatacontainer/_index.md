@@ -1,7 +1,7 @@
 ---
 title: IMetadataContainer Class
 type: docs
-weight: 5460
+weight: 5500
 url: /python-net/aspose.imaging/imetadatacontainer/
 ---
 

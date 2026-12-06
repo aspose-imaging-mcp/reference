@@ -21,16 +21,16 @@ url: /python-net/aspose.imaging.fileformats.gif.blocks/gifplaintextrenderingbloc
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| BLOCK_SIZE [static] | System.Byte | r | The overall block size. |
-| EXTENSION_INTRODUCER [static] | System.Byte | r | Extension introducer. |
-| EXTENSION_LABEL [static] | System.Byte | r | The plain text extension label. |
-| SUB_BLOCK_SIZE [static] | System.Byte | r | The size of the sub block. |
-| character_cell_height | System.Byte | r/w | Gets or sets the character cell height, in pixels, of each cell in the grid. |
-| character_cell_width | System.Byte | r/w | Gets or sets the character cell width, in pixels, of each cell in the grid. |
+| BLOCK_SIZE [static] | int | r | The overall block size. |
+| EXTENSION_INTRODUCER [static] | int | r | Extension introducer. |
+| EXTENSION_LABEL [static] | int | r | The plain text extension label. |
+| SUB_BLOCK_SIZE [static] | int | r | The size of the sub block. |
+| character_cell_height | int | r/w | Gets or sets the character cell height, in pixels, of each cell in the grid. |
+| character_cell_width | int | r/w | Gets or sets the character cell width, in pixels, of each cell in the grid. |
 | is_changed | bool | r/w | Gets or sets a value indicating whether block has changed and requires save. |
-| plain_text_data | System.Byte | r/w | Gets or sets the plain text data. |
-| text_background_color_index | System.Byte | r/w | Gets or sets the index of the color in the global color palette used to draw the text background. |
-| text_foreground_color_index | System.Byte | r/w | Gets or sets the index of the color in the global color palette used to draw the text foreground. |
+| plain_text_data | int[] | r/w | Gets or sets the plain text data. |
+| text_background_color_index | int | r/w | Gets or sets the index of the color in the global color palette used to draw the text background. |
+| text_foreground_color_index | int | r/w | Gets or sets the index of the color in the global color palette used to draw the text foreground. |
 | text_grid_height | int | r/w | Gets or sets the text grid height in pixels |
 | text_grid_left_position | int | r/w | Gets or sets the text grid left position. |
 | text_grid_top_position | int | r/w | Gets or sets the text grid top position. |
@@ -67,11 +67,11 @@ Initializes a new instance of the [GifPlainTextRenderingBlock](/imaging/python-n
 | text_grid_top_position | int | The text grid top position. |
 | text_grid_width | int | The text grid width. |
 | text_grid_height | int | The text grid height. |
-| character_cell_width | System.Byte | The character cell width. |
-| character_cell_height | System.Byte | The character cell height. |
-| text_foreground_color_index | System.Byte | The foreground color index. |
-| text_background_color_index | System.Byte | The background color index. |
-| data | System.Byte | The plain text data. |
+| character_cell_width | int | The character cell width. |
+| character_cell_height | int | The character cell height. |
+| text_foreground_color_index | int | The foreground color index. |
+| text_background_color_index | int | The background color index. |
+| data | int[] | The plain text data. |
 
 ### Method: save(stream) {#save_stream_1}
 

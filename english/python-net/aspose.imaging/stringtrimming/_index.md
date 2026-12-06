@@ -1,7 +1,7 @@
 ---
 title: StringTrimming Enumeration
 type: docs
-weight: 11250
+weight: 11350
 url: /python-net/aspose.imaging/stringtrimming/
 ---
 

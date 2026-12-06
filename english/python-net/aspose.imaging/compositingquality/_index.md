@@ -1,7 +1,7 @@
 ---
 title: CompositingQuality Enumeration
 type: docs
-weight: 9430
+weight: 9530
 url: /python-net/aspose.imaging/compositingquality/
 ---
 

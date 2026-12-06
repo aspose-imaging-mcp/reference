@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.watermark.options
 type: docs
-weight: 1040
+weight: 1060
 url: /python-net/aspose.imaging.watermark.options/
 ---
 

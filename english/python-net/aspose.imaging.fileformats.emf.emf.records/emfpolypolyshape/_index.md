@@ -16,7 +16,7 @@ url: /python-net/aspose.imaging.fileformats.emf.emf.records/emfpolypolyshape/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| a_points | [Point[][]](/imaging/python-net/aspose.imaging/point[]/) | r/w | Gets or sets an array of WMF PointS objects, specified in [MS-WMF] <br/>            section 2.2.2.16, which specifies the array of points. |
+| a_points | [Point](/imaging/python-net/aspose.imaging/point/)[][] | r/w | Gets or sets an array of WMF PointS objects, specified in [MS-WMF] <br/>            section 2.2.2.16, which specifies the array of points. |
 | bounds | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | r/w | Gets or sets an 128-bit WMF RectL object ([MS-WMF] section 2.2.2.19) that specifies the bounding rectangle, in device units. |
 | size | int | r/w | Gets or sets the size of the record |
 | type | [EmfRecordType](/imaging/python-net/aspose.imaging.fileformats.emf.emf.consts/emfrecordtype/) | r/w | Gets or sets the type. |

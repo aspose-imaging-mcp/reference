@@ -1,7 +1,7 @@
 ---
 title: Source Class
 type: docs
-weight: 7340
+weight: 7440
 url: /python-net/aspose.imaging/source/
 ---
 

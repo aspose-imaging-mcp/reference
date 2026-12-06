@@ -23,7 +23,7 @@ url: /python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odangle
 | absolute_coordinates | bool | r/w | Gets or sets a value indicating whether [absolute coordinates]. |
 | closed | bool | r/w | Gets or sets a value indicating whether this [OdAngleEllipse](/imaging/python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odangleellipse/) is closed. |
 | end_angle | float | r/w | Gets or sets the end angle. |
-| items | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.OpenDocument.OdObject]] | r | Gets the items. |
+| items | list[[OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/)] | r | Gets the items. |
 | kind | [OdObjectKind](/imaging/python-net/aspose.imaging.fileformats.opendocument.enums/odobjectkind/) | r/w | Gets or sets the kind. |
 | parent | [OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/) | r | Gets the parent object. |
 | rectangle | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | r/w | Gets or sets the rectangle. |

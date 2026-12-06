@@ -53,6 +53,6 @@ Clone this instance.
 
 | Type | Description |
 | :- | :- |
-| System.Object | The return new instance of source brush |
+| object | The return new instance of source brush |
 
 

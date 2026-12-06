@@ -1,7 +1,7 @@
 ---
 title: ObjectWithBounds Class
 type: docs
-weight: 6240
+weight: 6310
 url: /python-net/aspose.imaging/objectwithbounds/
 ---
 

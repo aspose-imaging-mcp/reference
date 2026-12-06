@@ -54,7 +54,7 @@ Gets or sets the WMF render mode.
 
 **See also:**
 
-**[Example # 1](#example_186)**: This example shows how to load a WMF image from a file and convert it to SVG ...
+**[Example # 1](#example_188)**: This example shows how to load a WMF image from a file and convert it to SVG ...
 
 
 ### Method: clone() {#clone__1}
@@ -70,7 +70,7 @@ Creates a new object that is a shallow copy of the current instance.
 
 | Type | Description |
 | :- | :- |
-| System.Object | A new object that is a shallow copy of this instance. |
+| object | A new object that is a shallow copy of this instance. |
 
 
 ### Method: copy_to(vector_rasterization_options) {#copy_to_vector_rasterization_options_2}
@@ -89,7 +89,7 @@ Copies this to _vectorRasterizationOptions_.
 | vector_rasterization_options | [VectorRasterizationOptions](/imaging/python-net/aspose.imaging.imageoptions/vectorrasterizationoptions/) | vectorRasterizationOptions |
 
 ## **Examples**
-### This example shows how to load a WMF image from a file and convert it to SVG using WmfRasterizationOptions. {#example_186}
+### This example shows how to load a WMF image from a file and convert it to SVG using WmfRasterizationOptions. {#example_188}
 ``` python
 
 from aspose.pycore import as_of, cast

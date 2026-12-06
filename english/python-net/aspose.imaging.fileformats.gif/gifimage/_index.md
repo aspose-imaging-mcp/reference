@@ -23,9 +23,9 @@ url: /python-net/aspose.imaging.fileformats.gif/gifimage/
 | [active_frame](#active_frame1) | [GifFrameBlock](/imaging/python-net/aspose.imaging.fileformats.gif.blocks/gifframeblock/) | r/w | Manage and manipulate frames with this property, enabling smooth navigation and<br/>            modification of the active frame within the GIF image. |
 | auto_adjust_palette | bool | r/w | Gets or sets a value indicating whether to re-generate the image palette<br/>            after applying graphics effects or modifications like resizing, filtering etc.<br/>            Applies only to the images supporting the color palette:<br/>            [FileFormat.GIF](/imaging/python-net/aspose.imaging/fileformat/), [FileFormat.PNG](/imaging/python-net/aspose.imaging/fileformat/), [FileFormat.APNG](/imaging/python-net/aspose.imaging/fileformat/),<br/>            [FileFormat.TIFF](/imaging/python-net/aspose.imaging/fileformat/), [FileFormat.BIG_TIFF](/imaging/python-net/aspose.imaging/fileformat/).<br/>            Effectively returns **False**, if [Image.is_indexed](/imaging/python-net/aspose.imaging/image/) is **False**. |
 | background_color | [Color](/imaging/python-net/aspose.imaging/color/) | r/w | Manage the background color of the GIF image with this property. You can set or<br/>            retrieve the background color to ensure consistency and enhance visual appeal. |
-| background_color_index | System.Byte | r/w | Control the background color index of the GIF image using this property. Set or<br/>            retrieve the index to maintain consistency or achieve desired visual effects. |
+| background_color_index | int | r/w | Control the background color index of the GIF image using this property. Set or<br/>            retrieve the index to maintain consistency or achieve desired visual effects. |
 | bits_per_pixel | int | r | Gets the image bits per pixel count. |
-| blocks | [IGifBlock[]](/imaging/python-net/aspose.imaging.fileformats.gif/igifblock/) | r | Gain access to the GIF blocks seamlessly with this property, facilitating easy<br/>            retrieval and manipulation of the image's underlying data structures. |
+| blocks | [IGifBlock](/imaging/python-net/aspose.imaging.fileformats.gif/igifblock/)[] | r | Gain access to the GIF blocks seamlessly with this property, facilitating easy<br/>            retrieval and manipulation of the image's underlying data structures. |
 | bounds | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | r | Gets the object bounds. |
 | buffer_size_hint | int | r/w | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
 | container | [Image](/imaging/python-net/aspose.imaging/image/) | r | Gets the [Image](/imaging/python-net/aspose.imaging/image/) container. |
@@ -49,9 +49,9 @@ url: /python-net/aspose.imaging.fileformats.gif/gifimage/
 | loop_count | int | r/w | Gets or sets the animation loop count. Default is 1. Negative or 0 for infinity looping. |
 | metadata | [ImageMetadata](/imaging/python-net/aspose.imaging.metadata/imagemetadata/) | r | Gets or sets XMP data from frame. |
 | page_count | int | r | Retrieve the total number of pages contained within the image with this<br/>            straightforward property. Ideal for quickly assessing the extent of the image content. |
-| pages | [Image[]](/imaging/python-net/aspose.imaging/image/) | r | Gain access to the pages within the image through this convenient property,<br/>            allowing seamless navigation and manipulation of individual pages as needed. |
+| pages | [Image](/imaging/python-net/aspose.imaging/image/)[] | r | Gain access to the pages within the image through this convenient property,<br/>            allowing seamless navigation and manipulation of individual pages as needed. |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
-| pixel_aspect_ratio | System.Byte | r/w | Manage the pixel aspect ratio of the GIF image with this property. Set or retrieve<br/>            the aspect ratio to ensure accurate rendering and maintain visual fidelity. |
+| pixel_aspect_ratio | int | r/w | Manage the pixel aspect ratio of the GIF image with this property. Set or retrieve<br/>            the aspect ratio to ensure accurate rendering and maintain visual fidelity. |
 | premultiply_components | bool | r/w | Gets or sets a value indicating whether the image components must be premultiplied. |
 | raw_custom_color_converter | [IColorConverter](/imaging/python-net/aspose.imaging/icolorconverter/) | r/w | Gets or sets the custom color converter |
 | raw_data_format | [PixelDataFormat](/imaging/python-net/aspose.imaging/pixeldataformat/) | r | Gets the raw data format. |
@@ -233,9 +233,9 @@ Get started effortlessly with the [GifImage](/imaging/python-net/aspose.imaging.
 | first_frame | [GifFrameBlock](/imaging/python-net/aspose.imaging.fileformats.gif.blocks/gifframeblock/) | The first frame to initialize gif image with. |
 | global_palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | The global palette to use. Note if both _firstFrame_ and _globalPalette_ are null then default global palette is used. |
 | is_palette_sorted | bool | if set to <c>true</c> the palette is sorted. Note the parameter is used when _globalPalette_ is not null. |
-| palette_color_resolution | System.Byte | The palette color resolution. Note the parameter is used when _globalPalette_ is not null. |
-| palette_background_color_index | System.Byte | The palette background color index. |
-| aspect_ratio | System.Byte | The aspect ratio. |
+| palette_color_resolution | int | The palette color resolution. Note the parameter is used when _globalPalette_ is not null. |
+| palette_background_color_index | int | The palette background color index. |
+| aspect_ratio | int | The aspect ratio. |
 | has_trailer | bool | if set to <c>true</c> the gif image has trailer otherwise no trailer written at the end of the stream. |
 
 ### Property: active_frame {#active_frame1}
@@ -286,7 +286,7 @@ Incorporate a new page seamlessly into the existing image, enhancing its content
 
 **See also:**
 
-**[Example # 1](#example_234)**: Create multipage GIF image using single page raster images.
+**[Example # 1](#example_236)**: Create multipage GIF image using single page raster images.
 
 
 ### Method: adjust_brightness(brightness) {#adjust_brightness_brightness_3}
@@ -307,7 +307,7 @@ Adjusts the brightness of the image according to the specified<br/>            _
 
 **See also:**
 
-**[Example # 1](#example_105)**: The following example performs brightness correction of a GIF image.
+**[Example # 1](#example_107)**: The following example performs brightness correction of a GIF image.
 
 
 ### Method: adjust_contrast(contrast) {#adjust_contrast_contrast_4}
@@ -328,7 +328,7 @@ Adjusts the contrast of the image, enhancing or reducing the difference in<br/> 
 
 **See also:**
 
-**[Example # 1](#example_106)**: The following example performs contrast correction of a GIF image.
+**[Example # 1](#example_108)**: The following example performs contrast correction of a GIF image.
 
 
 ### Method: adjust_gamma(gamma) {#adjust_gamma_gamma_5}
@@ -349,7 +349,7 @@ Enhance image quality by applying gamma correction. This method adjusts the colo
 
 **See also:**
 
-**[Example # 1](#example_103)**: The following example performs gamma-correction of a GIF image.
+**[Example # 1](#example_105)**: The following example performs gamma-correction of a GIF image.
 
 
 ### Method: adjust_gamma(gamma_red, gamma_green, gamma_blue) {#adjust_gamma_gamma_red_gamma_green_gamma_blue_6}
@@ -372,7 +372,7 @@ Gamma-correction of an image applies a nonlinear adjustment to the pixel values,
 
 **See also:**
 
-**[Example # 1](#example_104)**: The following example performs gamma-correction of a GIF image applying diffe...
+**[Example # 1](#example_106)**: The following example performs gamma-correction of a GIF image applying diffe...
 
 
 ### Method: analyze_percentage_digital_signature(password) {#analyze_percentage_digital_signature_password_7}
@@ -534,12 +534,12 @@ Binarization of an image with a predefined threshold converts a grayscale or col
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| threshold | System.Byte | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of 255 will be assigned to it, 0 otherwise. |
+| threshold | int | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of 255 will be assigned to it, 0 otherwise. |
 
 
 **See also:**
 
-**[Example # 1](#example_100)**: The following example binarizes a GIF image with the predefined threshold. Bi...
+**[Example # 1](#example_102)**: The following example binarizes a GIF image with the predefined threshold. Bi...
 
 
 ### Method: blend(origin, overlay, overlay_alpha) {#blend_origin_overlay_overlay_alpha_17}
@@ -557,7 +557,7 @@ Blends this image instance with the _overlay_ image.
 | :- | :- | :- |
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: blend(origin, overlay, overlay_area, overlay_alpha) {#blend_origin_overlay_overlay_area_overlay_alpha_18}
 
@@ -575,7 +575,7 @@ Blends this image instance with the _overlay_ image.
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
 | overlay_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The overlay area. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: can_load(file_path)  [static] {#can_load_file_path_19}
 
@@ -864,7 +864,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -886,7 +886,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1023,7 +1023,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -1045,7 +1045,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1091,7 +1091,7 @@ Crop the image using a specified rectangle area. This operation removes the oute
 
 **See also:**
 
-**[Example # 1](#example_99)**: The following example crops a GIF image. The cropping area is be specified vi...
+**[Example # 1](#example_101)**: The following example crops a GIF image. The cropping area is be specified vi...
 
 
 ### Method: dither(dithering_method, bits_count) {#dither_dithering_method_bits_count_42}
@@ -1130,7 +1130,7 @@ Apply dithering to the current image. This process enhances image quality by<br/
 
 **See also:**
 
-**[Example # 1](#example_98)**: The following example loads a GIF image and performs threshold and floyd dith...
+**[Example # 1](#example_100)**: The following example loads a GIF image and performs threshold and floyd dith...
 
 
 ### Method: embed_digital_signature(password) {#embed_digital_signature_password_44}
@@ -1222,7 +1222,7 @@ Gets the default options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -1284,7 +1284,7 @@ Gets the default raw data array.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The default raw data array. |
+| int[] | The default raw data array. |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_52}
@@ -1421,7 +1421,7 @@ Gets the datetime value the image was last modified.
 
 | Type | Description |
 | :- | :- |
-| System.DateTime | datetime or min date value in case the value is absent or a parsing error occured. |
+| datetime | datetime or min date value in case the value is absent or a parsing error occured. |
 
 
 ### Method: get_original_options() {#get_original_options__58}
@@ -1765,7 +1765,7 @@ Loads pixels in CMYK format.<br/>            This method is deprecated. Please u
 
 | Type | Description |
 | :- | :- |
-| [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The loaded CMYK pixels array. |
+| [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The loaded CMYK pixels array. |
 
 
 ### Method: load_partial_argb_32_pixels(rectangle, partial_pixel_loader) {#load_partial_argb_32_pixels_rectangle_partial_pixel_loader_74}
@@ -1835,7 +1835,7 @@ Loads pixels.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The loaded pixels array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The loaded pixels array. |
 
 
 ### Method: load_raw_data(rectangle, dest_image_bounds, raw_data_settings, raw_data_loader) {#load_raw_data_rectangle_dest_image_bounds_raw_data_settings_raw_data_loader_78}
@@ -1998,7 +1998,7 @@ Reads the whole scan line by the specified scan line index.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The scan line pixel color values array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The scan line pixel color values array. |
 
 
 ### Method: remove_block(block) {#remove_block_block_86}
@@ -2030,7 +2030,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_color(old_color, old_color_diff, new_color) {#replace_color_old_color_old_color_diff_new_color_88}
@@ -2047,7 +2047,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color | [Color](/imaging/python-net/aspose.imaging/color/) |  |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color | [Color](/imaging/python-net/aspose.imaging/color/) |  |
 
 ### Method: replace_color(old_color_argb, old_color_diff, new_color_argb) {#replace_color_old_color_argb_old_color_diff_new_color_argb_89}
@@ -2064,7 +2064,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_non_transparent_colors(new_color) {#replace_non_transparent_colors_new_color_90}
@@ -2130,6 +2130,12 @@ Resizes this [Image](/imaging/python-net/aspose.imaging/image/) instance.
 | new_height | int | The new height. |
 | resize_type | [ResizeType](/imaging/python-net/aspose.imaging/resizetype/) | The resize type. |
 
+
+**See also:**
+
+**[Example # 1](#example_98)**: This example loads a GIF image and resizes it using various resizing methods.
+
+
 ### Method: resize(new_width, new_height, settings) {#resize_new_width_new_height_settings_94}
 
 
@@ -2150,7 +2156,7 @@ Resizes this [Image](/imaging/python-net/aspose.imaging/image/) instance.
 
 **See also:**
 
-**[Example # 1](#example_107)**: This example loads a GIF image and resizes it using various resizing settings.
+**[Example # 1](#example_109)**: This example loads a GIF image and resizes it using various resizing settings.
 
 
 ### Method: resize_by_settings(new_width, new_height, settings) {#resize_by_settings_new_width_new_height_settings_95}
@@ -2397,7 +2403,7 @@ Perform rotation, flipping, or both on the active frame exclusively. This operat
 
 **See also:**
 
-**[Example # 1](#example_97)**: This example loads a GIF image, rotates it by 90 degrees clockwise and option...
+**[Example # 1](#example_99)**: This example loads a GIF image, rotates it by 90 degrees clockwise and option...
 
 
 ### Method: rotate_flip_all(rotate_flip) {#rotate_flip_all_rotate_flip_110}
@@ -2573,7 +2579,7 @@ Saves the pixels.<br/>            This method is deprecated. Please use more eff
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The CMYK pixels array. |
+| pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The CMYK pixels array. |
 
 ### Method: save_pixels(rectangle, pixels) {#save_pixels_rectangle_pixels_121}
 
@@ -2589,7 +2595,7 @@ Saves the pixels internal main.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The pixels. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The pixels. |
 
 ### Method: save_raw_data(data, data_offset, rectangle, raw_data_settings) {#save_raw_data_data_data_offset_rectangle_raw_data_settings_122}
 
@@ -2604,7 +2610,7 @@ Saves the raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The raw data. |
+| data | int[] | The raw data. |
 | data_offset | int | The starting raw data offset. |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The raw data rectangle. |
 | raw_data_settings | [RawDataSettings](/imaging/python-net/aspose.imaging/rawdatasettings/) | The raw data settings the data is in. |
@@ -2823,7 +2829,7 @@ Writes the whole scan line to the specified scan line index.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | scan_line_index | int | Zero based index of the scan line. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The pixel colors array to write. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The pixel colors array to write. |
 
 ## **Examples**
 ### This example shows how to create a GIF image and save it to a file. {#example_93}
@@ -2913,7 +2919,39 @@ with GifFrameBlock(100, 100) as firstBlock:
 
 ```
 
-### This example loads a GIF image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_97}
+### This example loads a GIF image and resizes it using various resizing methods. {#example_98}
+``` python
+
+from os.path import join
+import aspose.pycore as aspycore
+from aspose.imaging import Image, ResizeType
+from aspose.imaging.fileformats.gif import GifImage
+
+dir_: str = "c:\\temp"
+with aspycore.as_of(Image.load(join(dir_, "sample.gif")), GifImage) as image:
+	# Scale up by 2 times using Nearest Neighbour resampling.
+	image.resize(image.width * 2, image.height * 2, ResizeType.NEAREST_NEIGHBOUR_RESAMPLE)
+	image.save(join(dir_, "upsample.nearestneighbour.gif"))
+
+with aspycore.as_of(Image.load(join(dir_, "sample.gif")), GifImage) as image:
+	# Scale down by 2 times using Nearest Neighbour resampling.
+	image.resize(image.width // 2, image.height // 2, ResizeType.NEAREST_NEIGHBOUR_RESAMPLE)
+	image.save(join(dir_, "downsample.nearestneighbour.gif"))
+
+with aspycore.as_of(Image.load(join(dir_, "sample.gif")), GifImage) as image:
+	# Scale up by 2 times using Bilinear resampling.
+	image.resize(image.width * 2, image.height * 2, ResizeType.BILINEAR_RESAMPLE)
+	image.save(join(dir_, "upsample.bilinear.gif"))
+
+with aspycore.as_of(Image.load(join(dir_, "sample.gif")), GifImage) as image:
+	# Scale down by 2 times using Bilinear resampling.
+	image.resize(image.width // 2, image.height // 2, ResizeType.BILINEAR_RESAMPLE)
+	image.save(join(dir_, "downsample.bilinear.gif"))
+
+
+```
+
+### This example loads a GIF image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_99}
 ``` python
 
 from os.path import join
@@ -2933,7 +2971,7 @@ for rotate_flip_type in rotate_flip_types:
 
 ```
 
-### The following example loads a GIF image and performs threshold and floyd dithering using different palette depth. {#example_98}
+### The following example loads a GIF image and performs threshold and floyd dithering using different palette depth. {#example_100}
 ``` python
 
 from os.path import join as path_join
@@ -2962,7 +3000,7 @@ with Image.load(path_join(dir_, "sample.gif")) as image:
 
 ```
 
-### The following example crops a GIF image. The cropping area is be specified via aspose.imaging.Rectangle. {#example_99}
+### The following example crops a GIF image. The cropping area is be specified via aspose.imaging.Rectangle. {#example_101}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image, Rectangle
@@ -2983,7 +3021,7 @@ with Image.load(join(dir_, "sample.gif")) as image:
 
 ```
 
-### The following example binarizes a GIF image with the predefined threshold. Binarized images contain only 2 colors - black and white. {#example_100}
+### The following example binarizes a GIF image with the predefined threshold. Binarized images contain only 2 colors - black and white. {#example_102}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3003,7 +3041,7 @@ with Image.load(join(dir_, "sample.gif")) as image:
 
 ```
 
-### The following example performs gamma-correction of a GIF image. {#example_103}
+### The following example performs gamma-correction of a GIF image. {#example_105}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image
@@ -3021,7 +3059,7 @@ with Image.load(join(dir_, "sample.gif")) as image:
 
 ```
 
-### The following example performs gamma-correction of a GIF image applying different coefficients for color components. {#example_104}
+### The following example performs gamma-correction of a GIF image applying different coefficients for color components. {#example_106}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3040,7 +3078,7 @@ with Image.load(join(dir_, "sample.gif")) as image:
 
 ```
 
-### The following example performs brightness correction of a GIF image. {#example_105}
+### The following example performs brightness correction of a GIF image. {#example_107}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3059,7 +3097,7 @@ with Image.load(join(dir_, "sample.gif")) as image:
 
 ```
 
-### The following example performs contrast correction of a GIF image. {#example_106}
+### The following example performs contrast correction of a GIF image. {#example_108}
 ``` python
 
 
@@ -3093,7 +3131,7 @@ with Image.load(join(dir_, "sample.gif")) as image:
 
 ```
 
-### This example loads a GIF image and resizes it using various resizing settings. {#example_107}
+### This example loads a GIF image and resizes it using various resizing settings. {#example_109}
 ``` python
 
 from os.path import join as path_join
@@ -3125,7 +3163,7 @@ with Image.load(path_join(dir_, "sample.gif")) as image:
 
 ```
 
-### Create multipage GIF image using single page raster images. {#example_234}
+### Create multipage GIF image using single page raster images. {#example_236}
 ``` python
 from aspose.imaging import Image, RasterImage
 from aspose.pycore import as_of
@@ -3158,7 +3196,7 @@ for it in frames:
 
 ```
 
-### Export of part of animation from GIF image based on time interval. {#example_241}
+### Export of part of animation from GIF image based on time interval. {#example_243}
 ``` python
 from aspose.imaging import Image
 from aspose.imaging.imageoptions import GifOptions, MultiPageOptions, MultiPageMode, TimeInterval

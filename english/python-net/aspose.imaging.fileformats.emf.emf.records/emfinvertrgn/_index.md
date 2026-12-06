@@ -21,7 +21,7 @@ url: /python-net/aspose.imaging.fileformats.emf.emf.records/emfinvertrgn/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounds | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | r/w | Gets or sets a 128-bit WMF RectL object, specified in [MS-WMF] section 2.2.2.19,<br/>            which specifies the bounding rectangle. |
-| rgn_data | System.Byte | r/w | Gets or sets a RgnDataSize length array of bytes that specifies a RegionData object, in logical units. |
+| rgn_data | int[] | r/w | Gets or sets a RgnDataSize length array of bytes that specifies a RegionData object, in logical units. |
 | rgn_data_size | int | r/w | Gets or sets a 32-bit unsigned integer that specifies the size of region data, in bytes. |
 | size | int | r/w | Gets or sets the size of the record |
 | type | [EmfRecordType](/imaging/python-net/aspose.imaging.fileformats.emf.emf.consts/emfrecordtype/) | r/w | Gets or sets the type. |

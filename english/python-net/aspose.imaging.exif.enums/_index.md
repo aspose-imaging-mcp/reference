@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.exif.enums
 type: docs
-weight: 80
+weight: 100
 url: /python-net/aspose.imaging.exif.enums/
 ---
 

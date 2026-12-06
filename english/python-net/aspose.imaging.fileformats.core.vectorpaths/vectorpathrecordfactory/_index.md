@@ -43,7 +43,7 @@ Produces the path record.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The record data. |
+| data | int[] | The record data. |
 
 **Returns**
 

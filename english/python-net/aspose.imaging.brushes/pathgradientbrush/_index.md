@@ -33,8 +33,8 @@ url: /python-net/aspose.imaging.brushes/pathgradientbrush/
 | interpolation_colors | [ColorBlend](/imaging/python-net/aspose.imaging/colorblend/) | r/w | Gets or sets a [ColorBlend](/imaging/python-net/aspose.imaging/colorblend/) that defines a multicolor linear gradient. |
 | is_transform_changed | bool | r | Gets a value indicating whether transformations were changed in some way. For example setting the transformation matrix or<br/>            calling any of the methods altering the transformation matrix. The property is introduced for backward compatibility with GDI+. |
 | opacity | float | r/w | Gets or sets the brush opacity. The value should be between 0 and 1. Value of 0 means that brush is fully visible, value of 1 means the brush is fully opaque. |
-| path_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the path points this brush was build upon. |
-| surround_colors | [Color[]](/imaging/python-net/aspose.imaging/color/) | r/w | Gets or sets an array of colors that correspond to the points in the path this [PathGradientBrush](/imaging/python-net/aspose.imaging.brushes/pathgradientbrush/) fills. |
+| path_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | r | Gets the path points this brush was build upon. |
+| surround_colors | [Color](/imaging/python-net/aspose.imaging/color/)[] | r/w | Gets or sets an array of colors that correspond to the points in the path this [PathGradientBrush](/imaging/python-net/aspose.imaging.brushes/pathgradientbrush/) fills. |
 | transform | [Matrix](/imaging/python-net/aspose.imaging/matrix/) | r/w | Gets or sets a copy [Matrix](/imaging/python-net/aspose.imaging/matrix/) that defines a local geometric transform for this [TransformBrush](/imaging/python-net/aspose.imaging.brushes/transformbrush/). |
 | wrap_mode | [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) | r/w | Gets or sets a [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) enumeration that indicates the wrap mode for this [TransformBrush](/imaging/python-net/aspose.imaging.brushes/transformbrush/). |
 ## **Methods**
@@ -89,7 +89,7 @@ Initializes a new instance of the PathGradientBrush class
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) |  |
+| path_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] |  |
 
 ### Constructor: PathGradientBrush(path_points) {#PathGradientBrush_path_points_3}
 
@@ -104,7 +104,7 @@ Initializes a new instance of the PathGradientBrush class
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path_points | [Point[]](/imaging/python-net/aspose.imaging/point/) |  |
+| path_points | [Point](/imaging/python-net/aspose.imaging/point/)[] |  |
 
 ### Constructor: PathGradientBrush(path_points, wrap_mode) {#PathGradientBrush_path_points_wrap_mode_4}
 
@@ -119,7 +119,7 @@ Initializes a new instance of the PathGradientBrush class
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) |  |
+| path_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] |  |
 | wrap_mode | [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) |  |
 
 ### Constructor: PathGradientBrush(path_points, wrap_mode) {#PathGradientBrush_path_points_wrap_mode_5}
@@ -135,7 +135,7 @@ Initializes a new instance of the PathGradientBrush class
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path_points | [Point[]](/imaging/python-net/aspose.imaging/point/) |  |
+| path_points | [Point](/imaging/python-net/aspose.imaging/point/)[] |  |
 | wrap_mode | [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) |  |
 
 ### Method: create_with_path(path)  [static] {#create_with_path_path_1}
@@ -173,7 +173,7 @@ Initializes a new instance of the [PathGradientBrush](/imaging/python-net/aspose
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points that make up the vertices of the path. |
+| path_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points that make up the vertices of the path. |
 
 **Returns**
 
@@ -195,7 +195,7 @@ Initializes a new instance of the [PathGradientBrush](/imaging/python-net/aspose
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points that make up the vertices of the path. |
+| path_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points that make up the vertices of the path. |
 
 **Returns**
 
@@ -217,7 +217,7 @@ Initializes a new instance of the [PathGradientBrush](/imaging/python-net/aspose
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points that make up the vertices of the path. |
+| path_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points that make up the vertices of the path. |
 | wrap_mode | [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) | A [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) that specifies how fills drawn with this [PathGradientBrush](/imaging/python-net/aspose.imaging.brushes/pathgradientbrush/) are tiled. |
 
 **Returns**
@@ -240,7 +240,7 @@ Initializes a new instance of the [PathGradientBrush](/imaging/python-net/aspose
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | An array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represents the points that make up the vertices of the path. |
+| path_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | An array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represents the points that make up the vertices of the path. |
 | wrap_mode | [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) | A [WrapMode](/imaging/python-net/aspose.imaging/wrapmode/) that specifies how fills drawn with this [PathGradientBrush](/imaging/python-net/aspose.imaging.brushes/pathgradientbrush/) are tiled. |
 
 **Returns**

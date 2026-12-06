@@ -30,7 +30,7 @@ url: /python-net/aspose.imaging.fileformats.djvu/djvuimage/
 | container | [Image](/imaging/python-net/aspose.imaging/image/) | r | Gets the [Image](/imaging/python-net/aspose.imaging/image/) container. |
 | data_stream_container | [StreamContainer](/imaging/python-net/aspose.imaging/streamcontainer/) | r | Gets the object's data stream. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
-| djvu_pages | [DjvuPage[]](/imaging/python-net/aspose.imaging.fileformats.djvu/djvupage/) | r | Quickly retrieve all the pages contained within your DjVu document using this<br/>            property. Simplify your document processing workflow by easily accessing and<br/>            managing individual pages within your DjVu files. Improve efficiency and<br/>            streamline your tasks with convenient page retrieval. |
+| djvu_pages | [DjvuPage](/imaging/python-net/aspose.imaging.fileformats.djvu/djvupage/)[] | r | Quickly retrieve all the pages contained within your DjVu document using this<br/>            property. Simplify your document processing workflow by easily accessing and<br/>            managing individual pages within your DjVu files. Improve efficiency and<br/>            streamline your tasks with convenient page retrieval. |
 | exif_data | [ExifData](/imaging/python-net/aspose.imaging.exif/exifdata/) | r/w | Gets or sets Exif instance. |
 | file_format | [FileFormat](/imaging/python-net/aspose.imaging/fileformat/) | r | Obtain the file format information associated with your DjVu image file. Quickly<br/>            determine the format of your file for seamless integration into your workflow. |
 | first_page | [DjvuPage](/imaging/python-net/aspose.imaging.fileformats.djvu/djvupage/) | r | Access the first page of your DjVu document with this property. Quickly retrieve<br/>            the initial page to begin viewing or processing your document efficiently. |
@@ -49,7 +49,7 @@ url: /python-net/aspose.imaging.fileformats.djvu/djvuimage/
 | metadata | [ImageMetadata](/imaging/python-net/aspose.imaging.metadata/imagemetadata/) | r | Gets or sets XMP data from frame. |
 | next_page | [DjvuPage](/imaging/python-net/aspose.imaging.fileformats.djvu/djvupage/) | r | Navigate through your DjVu document by accessing the next page with this<br/>            convenient property. Quickly move forward in your document viewing or<br/>            processing tasks. |
 | page_count | int | r | Retrieve the total number of pages in your DjVu image collection with this property.<br/>            Ideal for quickly assessing the extent of your document or book stored in DjVu format.<br/>            Improve your workflow efficiency with accurate page count information. |
-| [pages](#pages1) | [Image[]](/imaging/python-net/aspose.imaging/image/) | r | Access the individual pages of your DjVu image collection with this property.<br/>            Simplify navigation and manipulation of your document or book stored in DjVu format<br/>            by accessing each page directly. Improve your workflow efficiency with easy<br/>            page retrieval. |
+| [pages](#pages1) | [Image](/imaging/python-net/aspose.imaging/image/)[] | r | Access the individual pages of your DjVu image collection with this property.<br/>            Simplify navigation and manipulation of your document or book stored in DjVu format<br/>            by accessing each page directly. Improve your workflow efficiency with easy<br/>            page retrieval. |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
 | premultiply_components | bool | r/w | Gets or sets a value indicating whether the image components must be premultiplied. |
 | previous_page | [DjvuPage](/imaging/python-net/aspose.imaging.fileformats.djvu/djvupage/) | r | Quickly move backward in your DjVu document viewing or processing tasks by<br/>            accessing the previous page with this convenient property. Efficiently navigate<br/>            through your document with ease. |
@@ -228,7 +228,7 @@ Start working with DjVu images by initializing a new instance of the<br/>       
 
 **See also:**
 
-**[Example # 1](#example_154)**: This example shows how to load a DJVU image from a file stream.
+**[Example # 1](#example_156)**: This example shows how to load a DJVU image from a file stream.
 
 
 ### Constructor: DjvuImage(stream, load_options) {#DjvuImage_stream_load_options_2}
@@ -250,7 +250,7 @@ Start working with DjVu images seamlessly with this constructor, which<br/>     
 
 **See also:**
 
-**[Example # 1](#example_155)**: This example shows how to load a DJVU image from a file stream to stay within...
+**[Example # 1](#example_157)**: This example shows how to load a DJVU image from a file stream to stay within...
 
 
 ### Property: pages {#pages1}
@@ -259,7 +259,7 @@ Access the individual pages of your DjVu image collection with this property.<br
 
 **See also:**
 
-**[Example # 1](#example_154)**: This example shows how to load a DJVU image from a file stream.
+**[Example # 1](#example_156)**: This example shows how to load a DJVU image from a file stream.
 
 
 ### Method: adjust_brightness(brightness) {#adjust_brightness_brightness_1}
@@ -280,7 +280,7 @@ Adjust the _brightness_ of an image using a specified parameter, <br/>          
 
 **See also:**
 
-**[Example # 1](#example_166)**: The following example performs brightness correction of a DJVU image.
+**[Example # 1](#example_168)**: The following example performs brightness correction of a DJVU image.
 
 
 ### Method: adjust_contrast(contrast) {#adjust_contrast_contrast_2}
@@ -301,7 +301,7 @@ Enhance [Image](/imaging/python-net/aspose.imaging/image/) contrast to improve v
 
 **See also:**
 
-**[Example # 1](#example_167)**: The following example performs contrast correction of a DJVU image.
+**[Example # 1](#example_169)**: The following example performs contrast correction of a DJVU image.
 
 
 ### Method: adjust_gamma(gamma) {#adjust_gamma_gamma_3}
@@ -322,7 +322,7 @@ Gamma correction, specifically for the red, green, and blue channels, involves a
 
 **See also:**
 
-**[Example # 1](#example_164)**: The following example performs gamma-correction of a DJVU image.
+**[Example # 1](#example_166)**: The following example performs gamma-correction of a DJVU image.
 
 
 ### Method: adjust_gamma(gamma_red, gamma_green, gamma_blue) {#adjust_gamma_gamma_red_gamma_green_gamma_blue_4}
@@ -345,7 +345,7 @@ Gamma correction is applied to an image with customizable parameters for the red
 
 **See also:**
 
-**[Example # 1](#example_165)**: The following example performs gamma-correction of a DJVU image applying diff...
+**[Example # 1](#example_167)**: The following example performs gamma-correction of a DJVU image applying diff...
 
 
 ### Method: analyze_percentage_digital_signature(password) {#analyze_percentage_digital_signature_password_5}
@@ -497,7 +497,7 @@ Binarization using Bradley's adaptive thresholding algorithm with integral image
 
 **See also:**
 
-**[Example # 1](#example_162)**: The following example binarizes a DJVU image with Bradley's adaptive threshol...
+**[Example # 1](#example_164)**: The following example binarizes a DJVU image with Bradley's adaptive threshol...
 
 
 ### Method: binarize_fixed(threshold) {#binarize_fixed_threshold_14}
@@ -513,12 +513,12 @@ Binarization with a predefined threshold simplifies complex images into binary<b
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| threshold | System.Byte | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of<br/>            255 will be assigned to it, 0 otherwise. |
+| threshold | int | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of<br/>            255 will be assigned to it, 0 otherwise. |
 
 
 **See also:**
 
-**[Example # 1](#example_160)**: The following example binarizes a DJVU image with the predefined threshold. B...
+**[Example # 1](#example_162)**: The following example binarizes a DJVU image with the predefined threshold. B...
 
 
 ### Method: blend(origin, overlay, overlay_alpha) {#blend_origin_overlay_overlay_alpha_15}
@@ -536,7 +536,7 @@ Blends this image instance with the _overlay_ image.
 | :- | :- | :- |
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: blend(origin, overlay, overlay_area, overlay_alpha) {#blend_origin_overlay_overlay_area_overlay_alpha_16}
 
@@ -554,7 +554,7 @@ Blends this image instance with the _overlay_ image.
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
 | overlay_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The overlay area. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: can_load(file_path)  [static] {#can_load_file_path_17}
 
@@ -843,7 +843,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -865,7 +865,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1002,7 +1002,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -1024,7 +1024,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1070,7 +1070,7 @@ Crop with shifts allows you to precisely adjust the position and dimensions of t
 
 **See also:**
 
-**[Example # 1](#example_159)**: The following example crops a DJVU image. The cropping area is be specified v...
+**[Example # 1](#example_161)**: The following example crops a DJVU image. The cropping area is be specified v...
 
 
 ### Method: dither(dithering_method, bits_count) {#dither_dithering_method_bits_count_40}
@@ -1109,7 +1109,7 @@ The "Dither" function applies a dithering effect to your image, enhancing its vi
 
 **See also:**
 
-**[Example # 1](#example_158)**: The following example loads a DJVU image and performs threshold and floyd dit...
+**[Example # 1](#example_160)**: The following example loads a DJVU image and performs threshold and floyd dit...
 
 
 ### Method: embed_digital_signature(password) {#embed_digital_signature_password_42}
@@ -1201,7 +1201,7 @@ Gets the default options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -1263,7 +1263,7 @@ Gets the default raw data array.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The default raw data array. |
+| int[] | The default raw data array. |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_50}
@@ -1400,7 +1400,7 @@ Gets the datetime value the image was last modified.
 
 | Type | Description |
 | :- | :- |
-| System.DateTime | datetime or min date value in case the value is absent or a parsing error occured. |
+| datetime | datetime or min date value in case the value is absent or a parsing error occured. |
 
 
 ### Method: get_original_options() {#get_original_options__56}
@@ -1728,7 +1728,7 @@ Loads pixels in CMYK format.<br/>            This method is deprecated. Please u
 
 | Type | Description |
 | :- | :- |
-| [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The loaded CMYK pixels array. |
+| [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The loaded CMYK pixels array. |
 
 
 ### Method: load_document(stream)  [static] {#load_document_stream_71}
@@ -1843,7 +1843,7 @@ Loads pixels.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The loaded pixels array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The loaded pixels array. |
 
 
 ### Method: load_raw_data(rectangle, dest_image_bounds, raw_data_settings, raw_data_loader) {#load_raw_data_rectangle_dest_image_bounds_raw_data_settings_raw_data_loader_77}
@@ -2006,7 +2006,7 @@ Reads the whole scan line by the specified scan line index.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The scan line pixel color values array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The scan line pixel color values array. |
 
 
 ### Method: replace_argb(old_color_argb, old_color_diff, new_color_argb) {#replace_argb_old_color_argb_old_color_diff_new_color_argb_85}
@@ -2023,7 +2023,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_color(old_color, old_color_diff, new_color) {#replace_color_old_color_old_color_diff_new_color_86}
@@ -2040,7 +2040,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color | [Color](/imaging/python-net/aspose.imaging/color/) |  |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color | [Color](/imaging/python-net/aspose.imaging/color/) |  |
 
 ### Method: replace_color(old_color_argb, old_color_diff, new_color_argb) {#replace_color_old_color_argb_old_color_diff_new_color_argb_87}
@@ -2057,7 +2057,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_non_transparent_colors(new_color) {#replace_non_transparent_colors_new_color_88}
@@ -2143,7 +2143,7 @@ Resize the image to the specified width and height while applying additional set
 
 **See also:**
 
-**[Example # 1](#example_168)**: This example loads a DJVU image and resizes it using various resizing settings.
+**[Example # 1](#example_170)**: This example loads a DJVU image and resizes it using various resizing settings.
 
 
 ### Method: resize_by_settings(new_width, new_height, settings) {#resize_by_settings_new_width_new_height_settings_93}
@@ -2356,7 +2356,7 @@ The `RotateFlip` method offers versatile manipulation options for your image, al
 
 **See also:**
 
-**[Example # 1](#example_156)**: This example loads a DJVU image, rotates it by 90 degrees clockwise and optio...
+**[Example # 1](#example_158)**: This example loads a DJVU image, rotates it by 90 degrees clockwise and optio...
 
 
 ### Method: rotate_flip_all(rotate_flip) {#rotate_flip_all_rotate_flip_106}
@@ -2532,7 +2532,7 @@ Saves the pixels.<br/>            This method is deprecated. Please use more eff
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The CMYK pixels array. |
+| pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The CMYK pixels array. |
 
 ### Method: save_pixels(rectangle, pixels) {#save_pixels_rectangle_pixels_117}
 
@@ -2548,7 +2548,7 @@ Saves pixels (format specific method).
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The 32-bit ARGB pixels array. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The 32-bit ARGB pixels array. |
 
 ### Method: save_raw_data(data, data_offset, rectangle, raw_data_settings) {#save_raw_data_data_data_offset_rectangle_raw_data_settings_118}
 
@@ -2563,7 +2563,7 @@ Saves the raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The raw data. |
+| data | int[] | The raw data. |
 | data_offset | int | The starting raw data offset. |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The raw data rectangle. |
 | raw_data_settings | [RawDataSettings](/imaging/python-net/aspose.imaging/rawdatasettings/) | The raw data settings the data is in. |
@@ -2767,10 +2767,10 @@ Writes the whole scan line to the specified scan line index.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | scan_line_index | int | Zero based index of the scan line. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The pixel colors array to write. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The pixel colors array to write. |
 
 ## **Examples**
-### This example shows how to load a DJVU image from a file stream. {#example_154}
+### This example shows how to load a DJVU image from a file stream. {#example_156}
 ``` python
 from os.path import join
 from aspose.imaging.fileformats.djvu import DjvuImage
@@ -2789,7 +2789,7 @@ with open(join(dir_, "sample.djvu"), "rb") as stream:
 
 ```
 
-### This example shows how to load a DJVU image from a file stream to stay within the specified memory limit. {#example_155}
+### This example shows how to load a DJVU image from a file stream to stay within the specified memory limit. {#example_157}
 ``` python
 from aspose.imaging.fileformats.djvu import DjvuImage
 from aspose.imaging.imageoptions import PngOptions
@@ -2812,7 +2812,7 @@ with open(join(dir_, "sample.djvu"), "rb") as stream:
 
 ```
 
-### This example loads a DJVU image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_156}
+### This example loads a DJVU image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_158}
 ``` python
 
 from os.path import join
@@ -2832,7 +2832,7 @@ for rotate_flip_type in rotate_flip_types:
 
 ```
 
-### The following example loads a DJVU image and performs threshold and floyd dithering using different palette depth. {#example_158}
+### The following example loads a DJVU image and performs threshold and floyd dithering using different palette depth. {#example_160}
 ``` python
 
 from os.path import join as path_join
@@ -2861,7 +2861,7 @@ with Image.load(path_join(dir_, "sample.djvu")) as image:
 
 ```
 
-### The following example crops a DJVU image. The cropping area is be specified via aspose.imaging.Rectangle. {#example_159}
+### The following example crops a DJVU image. The cropping area is be specified via aspose.imaging.Rectangle. {#example_161}
 ``` python
 
 from aspose.pycore import as_of
@@ -2880,7 +2880,7 @@ with Image.load("sample.djvu") as image:
 
 ```
 
-### The following example binarizes a DJVU image with the predefined threshold. Binarized images contain only 2 colors - black and white. {#example_160}
+### The following example binarizes a DJVU image with the predefined threshold. Binarized images contain only 2 colors - black and white. {#example_162}
 ``` python
 
 import aspose.pycore as aspycore
@@ -2900,7 +2900,7 @@ with Image.load(join(dir_, "sample.djvu")) as image:
 
 ```
 
-### The following example binarizes a DJVU image with Bradley's adaptive thresholding algorithm with the specified window size. Binarized images contain only 2 colors - black and white. {#example_162}
+### The following example binarizes a DJVU image with Bradley's adaptive thresholding algorithm with the specified window size. Binarized images contain only 2 colors - black and white. {#example_164}
 ``` python
 from os.path import join
 import aspose.pycore as aspycore
@@ -2918,7 +2918,7 @@ with Image.load(join(dir_, "sample.djvu")) as image:
 
 ```
 
-### The following example performs gamma-correction of a DJVU image. {#example_164}
+### The following example performs gamma-correction of a DJVU image. {#example_166}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image
@@ -2936,7 +2936,7 @@ with Image.load(join(dir_, "sample.djvu")) as image:
 
 ```
 
-### The following example performs gamma-correction of a DJVU image applying different coefficients for color components. {#example_165}
+### The following example performs gamma-correction of a DJVU image applying different coefficients for color components. {#example_167}
 ``` python
 
 import aspose.pycore as aspycore
@@ -2955,7 +2955,7 @@ with Image.load(join(dir_, "sample.djvu")) as image:
 
 ```
 
-### The following example performs brightness correction of a DJVU image. {#example_166}
+### The following example performs brightness correction of a DJVU image. {#example_168}
 ``` python
 
 import aspose.pycore as aspycore
@@ -2974,7 +2974,7 @@ with Image.load(join(dir_, "sample.djvu")) as image:
 
 ```
 
-### The following example performs contrast correction of a DJVU image. {#example_167}
+### The following example performs contrast correction of a DJVU image. {#example_169}
 ``` python
 
 import aspose.pycore as aspycore
@@ -2993,7 +2993,7 @@ with Image.load(join(dir_, "sample.djvu")) as image:
 
 ```
 
-### This example loads a DJVU image and resizes it using various resizing settings. {#example_168}
+### This example loads a DJVU image and resizes it using various resizing settings. {#example_170}
 ``` python
 
 from os.path import join as path_join

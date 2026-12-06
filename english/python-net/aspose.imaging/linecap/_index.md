@@ -1,7 +1,7 @@
 ---
 title: LineCap Enumeration
 type: docs
-weight: 10830
+weight: 10930
 url: /python-net/aspose.imaging/linecap/
 ---
 

@@ -14,6 +14,6 @@ url: /python-net/aspose.imaging.fileformats.cmx.objectmodel/icmxcontainer/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| elements | System.Collections.Generic.IList`1[[Aspose.Imaging.FileFormats.Cmx.ObjectModel.ICmxDocElement]] | r | Gets the elements. |
+| elements | list[[ICmxDocElement](/imaging/python-net/aspose.imaging.fileformats.cmx.objectmodel/icmxdocelement/)] | r | Gets the elements. |
 
 

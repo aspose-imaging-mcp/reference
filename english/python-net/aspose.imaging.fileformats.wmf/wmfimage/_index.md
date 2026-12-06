@@ -465,7 +465,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -487,7 +487,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -601,7 +601,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -623,7 +623,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -679,7 +679,7 @@ Gets the default image options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -701,7 +701,7 @@ Gets the embedded images.
 
 | Type | Description |
 | :- | :- |
-| [EmbeddedImage[]](/imaging/python-net/aspose.imaging/embeddedimage/) | Array of images |
+| [EmbeddedImage](/imaging/python-net/aspose.imaging/embeddedimage/)[] | Array of images |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_26}
@@ -1164,7 +1164,7 @@ Resizes the specified new width.
 
 **See also:**
 
-**[Example # 1](#example_187)**: This example loads a WMF image and resizes it using various resizing methods.
+**[Example # 1](#example_189)**: This example loads a WMF image and resizes it using various resizing methods.
 
 
 ### Method: resize(new_width, new_height, settings) {#resize_new_width_new_height_settings_48}
@@ -1621,7 +1621,7 @@ Tries to set a _metadata_ instance, if this [Image](/imaging/python-net/aspose.i
 
 
 ## **Examples**
-### This example shows how to load a WMF image from a file and convert it to SVG using WmfRasterizationOptions. {#example_186}
+### This example shows how to load a WMF image from a file and convert it to SVG using WmfRasterizationOptions. {#example_188}
 ``` python
 
 from aspose.pycore import as_of, cast
@@ -1647,7 +1647,7 @@ with as_of(Image.load("test.wmf") as image:
 
 ```
 
-### This example loads a WMF image and resizes it using various resizing methods. {#example_187}
+### This example loads a WMF image and resizes it using various resizing methods. {#example_189}
 ``` python
 
 import aspose.pycore as aspycore
@@ -1675,7 +1675,7 @@ with aspycore.as_of(Image.load(path_join(dir_, "sample.wmf")), WmfImage) as imag
 
 ```
 
-### The following example shows how to convert compressed images (*.emz,*.wmz, *.svgz) to a raster format {#example_205}
+### The following example shows how to convert compressed images (*.emz,*.wmz, *.svgz) to a raster format {#example_207}
 ``` python
 from aspose.imaging import Image, Color
 from aspose.imaging.imageoptions import PngOptions, VectorRasterizationOptions
@@ -1696,7 +1696,7 @@ for file in files:
 
 ```
 
-### The following example shows how to convert a wmz images to wmf fromat {#example_207}
+### The following example shows how to convert a wmz images to wmf fromat {#example_209}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image, SizeF
@@ -1717,7 +1717,7 @@ with Image.load(input_file) as image:
 
 ```
 
-### The following example shows how to convert a wmf images to wmz format {#example_210}
+### The following example shows how to convert a wmf images to wmz format {#example_212}
 ``` python
 
 from os.path import join as path_combine

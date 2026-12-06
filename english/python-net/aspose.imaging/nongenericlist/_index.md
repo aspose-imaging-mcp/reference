@@ -1,7 +1,7 @@
 ---
 title: NonGenericList Class
 type: docs
-weight: 6230
+weight: 6300
 url: /python-net/aspose.imaging/nongenericlist/
 ---
 

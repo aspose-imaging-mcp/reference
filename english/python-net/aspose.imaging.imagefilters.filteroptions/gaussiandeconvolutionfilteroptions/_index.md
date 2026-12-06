@@ -19,7 +19,7 @@ url: /python-net/aspose.imaging.imagefilters.filteroptions/gaussiandeconvolution
 | brightness | float | r/w | Gets or sets the brightness.<br/>            recommended range 1 - 1.5<br/>            default value = 1.15 |
 | grayscale | bool | r/w | Gets or sets a value indicating whether this [DeconvolutionFilterOptions](/imaging/python-net/aspose.imaging.imagefilters.filteroptions/deconvolutionfilteroptions/) is grayscale.<br/>            Return grayscale mode or RGB mode. |
 | is_partial_loaded | bool | r | Gets a value indicating whether this instance is partial loaded. |
-| kernel_data | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | r | Gets the kernel. |
+| kernel_data | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | r | Gets the kernel. |
 | radius | int | r/w | Gets the radius of Gausseian [ISquareConvolutionKernel](/imaging/python-net/aspose.imaging.imagefilters.convolution/isquareconvolutionkernel/). |
 | sigma | float | r/w | Gets the Gaussian kernel sigma (smoothing). Must be a positive non-zero value. |
 | size | int | r/w | Gets the Gaussian kernel size. Must be a positive non-zero odd value. |
@@ -44,7 +44,7 @@ Initializes a new instance of the [DeconvolutionFilterOptions](/imaging/python-n
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| kernel | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The Complex[] kernel. |
+| kernel | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The Complex[] kernel. |
 
 **Returns**
 

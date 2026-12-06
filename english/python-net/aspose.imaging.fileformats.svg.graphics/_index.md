@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.svg.graphics
 type: docs
-weight: 660
+weight: 680
 url: /python-net/aspose.imaging.fileformats.svg.graphics/
 ---
 

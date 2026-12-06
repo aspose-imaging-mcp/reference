@@ -24,8 +24,8 @@ url: /python-net/aspose.imaging.fileformats.cdr.objects/cdrarrow/
 | document | [CdrDocument](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrdocument/) | r/w | Gets or sets the document. |
 | id | int | r/w | Gets or sets the identifier. |
 | parent | [CdrObjectContainer](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrobjectcontainer/) | r/w | Gets or sets the parent. |
-| point_types | System.Byte | r/w | Gets or sets the point types. |
-| points | [PointD[]](/imaging/python-net/aspose.imaging.fileformats.cdr.types/pointd/) | r/w | Gets or sets the points. |
+| point_types | int[] | r/w | Gets or sets the point types. |
+| points | [PointD](/imaging/python-net/aspose.imaging.fileformats.cdr.types/pointd/)[] | r/w | Gets or sets the points. |
 
 
 ### Constructor: CdrArrow() {#CdrArrow__1}

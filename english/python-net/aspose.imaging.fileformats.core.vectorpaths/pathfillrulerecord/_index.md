@@ -46,5 +46,5 @@ Initializes a new instance of the [PathFillRuleRecord](/imaging/python-net/aspos
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The record data. |
+| data | int[] | The record data. |
 

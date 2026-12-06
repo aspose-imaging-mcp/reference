@@ -21,7 +21,7 @@ url: /python-net/aspose.imaging.imageoptions/jpegoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bits_per_channel | System.Byte | r/w | Gets or sets bits per channel for lossless jpeg image. Now we support from 2 to 8 bits per channel. |
+| bits_per_channel | int | r/w | Gets or sets bits per channel for lossless jpeg image. Now we support from 2 to 8 bits per channel. |
 | buffer_size_hint | int | r/w | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
 | cmyk_color_profile | [StreamSource](/imaging/python-net/aspose.imaging.sources/streamsource/) | r/w | The destination CMYK color profile for CMYK jpeg images. Use for saving images. Must be in pair with RGBColorProfile for correct color conversion. |
 | color_type | [JpegCompressionColorMode](/imaging/python-net/aspose.imaging.fileformats.jpeg/jpegcompressioncolormode/) | r/w | Gets or sets the color type for jpeg image. |
@@ -31,7 +31,7 @@ url: /python-net/aspose.imaging.imageoptions/jpegoptions/
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | exif_data | [JpegExifData](/imaging/python-net/aspose.imaging.exif/jpegexifdata/) | r/w | Get or set Exif data container. |
 | full_frame | bool | r/w | Gets or sets a value indicating whether [full frame]. |
-| horizontal_sampling | System.Byte | r/w | Gets or sets the horizontal subsamplings for each component. |
+| horizontal_sampling | int[] | r/w | Gets or sets the horizontal subsamplings for each component. |
 | jfif | [JFIFData](/imaging/python-net/aspose.imaging.fileformats.jpeg/jfifdata/) | r/w | Gets or sets the jfif. |
 | jpeg_ls_allowed_lossy_error | int | r/w | Gets or sets the JPEG-LS difference bound for near-lossless coding (NEAR parameter from the JPEG-LS specification). |
 | jpeg_ls_interleave_mode | [JpegLsInterleaveMode](/imaging/python-net/aspose.imaging.fileformats.jpeg/jpeglsinterleavemode/) | r/w | Gets or sets the JPEG-LS interleave mode. |
@@ -49,7 +49,7 @@ url: /python-net/aspose.imaging.imageoptions/jpegoptions/
 | scaled_quality | int | r | The scaled quality. |
 | source | [Source](/imaging/python-net/aspose.imaging/source/) | r/w | Gets or sets the source to create image in. |
 | vector_rasterization_options | [VectorRasterizationOptions](/imaging/python-net/aspose.imaging.imageoptions/vectorrasterizationoptions/) | r/w | Gets or sets the vector rasterization options. |
-| vertical_sampling | System.Byte | r/w | Gets or sets the vertical subsamplings for each component. |
+| vertical_sampling | int[] | r/w | Gets or sets the vertical subsamplings for each component. |
 | xmp_data | [XmpPacketWrapper](/imaging/python-net/aspose.imaging.xmp/xmppacketwrapper/) | r/w | Gets or sets the XMP metadata container. |
 ## **Methods**
 | **Name** | **Description** |

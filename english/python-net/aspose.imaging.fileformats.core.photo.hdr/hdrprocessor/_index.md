@@ -30,7 +30,7 @@ Processes the specified images.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [RasterImage[]](/imaging/python-net/aspose.imaging/rasterimage/) | The images. |
+| images | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/)[] | The images. |
 | options | [HdrImageOptions](/imaging/python-net/aspose.imaging.fileformats.core.photo.hdr/hdrimageoptions/) | The options. |
 
 **Returns**
@@ -43,11 +43,11 @@ Processes the specified images.
 
 **See also:**
 
-**[Example # 1](#example_254)**: The example shows how HDR processing is carried out.
+**[Example # 1](#example_256)**: The example shows how HDR processing is carried out.
 
 
 ## **Examples**
-### The example shows how HDR processing is carried out. {#example_254}
+### The example shows how HDR processing is carried out. {#example_256}
 ``` python
 
 import aspose.pycore as aspycore

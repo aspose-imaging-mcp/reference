@@ -1,7 +1,7 @@
 ---
 title: FillMode Enumeration
 type: docs
-weight: 10620
+weight: 10720
 url: /python-net/aspose.imaging/fillmode/
 ---
 

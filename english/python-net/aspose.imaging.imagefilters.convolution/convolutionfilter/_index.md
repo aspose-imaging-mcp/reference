@@ -175,6 +175,6 @@ Converts _kernel_ to a [Complex](/imaging/python-net/aspose.imaging.imagefilters
 
 | Type | Description |
 | :- | :- |
-| [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | A [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) kernel. |
+| [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | A [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) kernel. |
 
 

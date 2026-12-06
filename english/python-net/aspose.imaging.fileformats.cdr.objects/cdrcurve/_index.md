@@ -26,8 +26,8 @@ url: /python-net/aspose.imaging.fileformats.cdr.objects/cdrcurve/
 | document | [CdrDocument](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrdocument/) | r/w | Gets or sets the document. |
 | height | float | r/w | Gets or sets the y. |
 | parent | [CdrObjectContainer](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrobjectcontainer/) | r/w | Gets or sets the parent. |
-| point_types | System.Byte | r/w | Gets or sets the point types. |
-| points | [PointD[]](/imaging/python-net/aspose.imaging.fileformats.cdr.types/pointd/) | r/w | Gets or sets the points. |
+| point_types | int[] | r/w | Gets or sets the point types. |
+| points | [PointD](/imaging/python-net/aspose.imaging.fileformats.cdr.types/pointd/)[] | r/w | Gets or sets the points. |
 | width | float | r/w | Gets or sets the x. |
 
 

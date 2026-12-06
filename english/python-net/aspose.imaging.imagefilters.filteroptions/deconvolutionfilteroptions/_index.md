@@ -24,7 +24,7 @@ url: /python-net/aspose.imaging.imagefilters.filteroptions/deconvolutionfilterop
 | brightness | float | r/w | Gets or sets the brightness.<br/>            recommended range 1 - 1.5<br/>            default value = 1.15 |
 | grayscale | bool | r/w | Gets or sets a value indicating whether this [DeconvolutionFilterOptions](/imaging/python-net/aspose.imaging.imagefilters.filteroptions/deconvolutionfilteroptions/) is grayscale.<br/>            Return grayscale mode or RGB mode. |
 | is_partial_loaded | bool | r | Gets a value indicating whether this instance is partial loaded. |
-| kernel_data | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | r | Gets the kernel. |
+| kernel_data | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | r | Gets the kernel. |
 | snr | float | r/w | Gets or sets the SNR(signal-to-noise ratio)<br/>            recommended range 0.002 - 0.009, default value = 0.007 |
 ## **Methods**
 | **Name** | **Description** |
@@ -61,7 +61,7 @@ Initializes a new instance of the [DeconvolutionFilterOptions](/imaging/python-n
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| kernel | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The kernel. |
+| kernel | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The kernel. |
 
 ### Method: create_with_complex(kernel)  [static] {#create_with_complex_kernel_1}
 
@@ -76,7 +76,7 @@ Initializes a new instance of the [DeconvolutionFilterOptions](/imaging/python-n
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| kernel | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The Complex[] kernel. |
+| kernel | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The Complex[] kernel. |
 
 **Returns**
 

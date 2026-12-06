@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.cdr.enum
 type: docs
-weight: 180
+weight: 200
 url: /python-net/aspose.imaging.fileformats.cdr.enum/
 ---
 

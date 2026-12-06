@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.palettehelper
 type: docs
-weight: 980
+weight: 1000
 url: /python-net/aspose.imaging.palettehelper/
 ---
 

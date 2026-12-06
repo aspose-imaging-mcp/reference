@@ -1,7 +1,7 @@
 ---
 title: Region Class
 type: docs
-weight: 7190
+weight: 7280
 url: /python-net/aspose.imaging/region/
 ---
 

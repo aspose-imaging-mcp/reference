@@ -1,7 +1,7 @@
 ---
 title: DashCap Enumeration
 type: docs
-weight: 9460
+weight: 9560
 url: /python-net/aspose.imaging/dashcap/
 ---
 

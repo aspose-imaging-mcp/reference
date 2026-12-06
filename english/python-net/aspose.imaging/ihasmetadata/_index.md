@@ -1,7 +1,7 @@
 ---
 title: IHasMetadata Class
 type: docs
-weight: 5290
+weight: 5310
 url: /python-net/aspose.imaging/ihasmetadata/
 ---
 

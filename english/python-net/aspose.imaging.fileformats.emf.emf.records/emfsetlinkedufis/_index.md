@@ -22,7 +22,7 @@ url: /python-net/aspose.imaging.fileformats.emf.emf.records/emfsetlinkedufis/
 | :- | :- | :- | :- |
 | size | int | r/w | Gets or sets the size of the record |
 | type | [EmfRecordType](/imaging/python-net/aspose.imaging.fileformats.emf.emf.consts/emfrecordtype/) | r/w | Gets or sets the type. |
-| ufis | [EmfUniversalFontId[]](/imaging/python-net/aspose.imaging.fileformats.emf.emf.objects/emfuniversalfontid/) | r/w | Gets or sets an array of uNumLinkedUFI elements of type UniversalFontId, which specifies<br/>            the identifiers of the linked fonts. |
+| ufis | [EmfUniversalFontId](/imaging/python-net/aspose.imaging.fileformats.emf.emf.objects/emfuniversalfontid/)[] | r/w | Gets or sets an array of uNumLinkedUFI elements of type UniversalFontId, which specifies<br/>            the identifiers of the linked fonts. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

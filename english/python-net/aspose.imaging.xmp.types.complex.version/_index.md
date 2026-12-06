@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.xmp.types.complex.version
 type: docs
-weight: 1240
+weight: 1260
 url: /python-net/aspose.imaging.xmp.types.complex.version/
 ---
 

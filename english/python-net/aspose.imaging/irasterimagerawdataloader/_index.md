@@ -1,7 +1,7 @@
 ---
 title: IRasterImageRawDataLoader Class
 type: docs
-weight: 5590
+weight: 5630
 url: /python-net/aspose.imaging/irasterimagerawdataloader/
 ---
 

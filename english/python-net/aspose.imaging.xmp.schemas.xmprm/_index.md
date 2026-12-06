@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.xmp.schemas.xmprm
 type: docs
-weight: 1140
+weight: 1160
 url: /python-net/aspose.imaging.xmp.schemas.xmprm/
 ---
 

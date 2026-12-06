@@ -47,7 +47,7 @@ Called when the image resource is ready for export.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image_data | System.Byte | The resource data. |
+| image_data | int[] | The resource data. |
 | image_type | [SvgImageType](/imaging/python-net/aspose.imaging.fileformats.svg/svgimagetype/) | Type of the image. |
 | suggested_file_name | string | Name of the suggested file. |
 | use_embedded_image | bool[] | if set to <c>true</c> the embedded image must be used. |
@@ -72,7 +72,7 @@ Called when the SVG document is ready for export.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| html_data | System.Byte | The SVG data. |
+| html_data | int[] | The SVG data. |
 | suggested_file_name | string | Name of the suggested file. |
 
 **Returns**

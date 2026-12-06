@@ -24,7 +24,7 @@ url: /python-net/aspose.imaging.fileformats.eps/epsimage/
 | bounds | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | r | Gets the object bounds. |
 | buffer_size_hint | int | r/w | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
 | container | [Image](/imaging/python-net/aspose.imaging/image/) | r | Gets the [Image](/imaging/python-net/aspose.imaging/image/) container. |
-| creation_date | System.DateTime | r | Retrieving the creation date from EPS Document Structuring Conventions (DSC) <br/>            comments, this property provides essential metadata indicating the EPS file's <br/>            inception. By accessing this information, users gain insights into the file's <br/>            origin and chronology, enhancing file management and organization. |
+| creation_date | datetime | r | Retrieving the creation date from EPS Document Structuring Conventions (DSC) <br/>            comments, this property provides essential metadata indicating the EPS file's <br/>            inception. By accessing this information, users gain insights into the file's <br/>            origin and chronology, enhancing file management and organization. |
 | creator | string | r | This property offers access to the creator information sourced from EPS Document <br/>            Structuring Conventions (DSC) comments found within the EPS file. Understanding the <br/>            creator details provides insights into the software or tool used to generate the <br/>            EPS file, facilitating compatibility assessment across various platforms and <br/>            applications. |
 | data_stream_container | [StreamContainer](/imaging/python-net/aspose.imaging/streamcontainer/) | r | Gets the object's data stream. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
@@ -42,7 +42,7 @@ url: /python-net/aspose.imaging.fileformats.eps/epsimage/
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
 | post_script_version | string | r | This property retrieves the PostScript version associated with the<br/>            [EpsImage](/imaging/python-net/aspose.imaging.fileformats.eps/epsimage/) instance. It offers insight into the specific PostScript <br/>            language version utilized within the EPS file, aiding in compatibility assessment <br/>            and facilitating seamless integration with PostScript-compatible environments. |
 | preview_image_count | int | r | Access the number of preview images available with ease. This property allows you <br/>            to effortlessly retrieve the count of preview images associated with your file, <br/>            enabling efficient management and navigation of your image previews. Ideal for <br/>            optimizing your workflow and organizing your image assets effectively. |
-| preview_images | [Image[]](/imaging/python-net/aspose.imaging/image/) | r | Retrieve the preview images associated with your file. This property provides <br/>            seamless access to the collection of preview images, allowing you to efficiently <br/>            browse and manage them as needed. Ideal for quickly previewing and selecting the <br/>            right image for your project. |
+| preview_images | [Image](/imaging/python-net/aspose.imaging/image/)[] | r | Retrieve the preview images associated with your file. This property provides <br/>            seamless access to the collection of preview images, allowing you to efficiently <br/>            browse and manage them as needed. Ideal for quickly previewing and selecting the <br/>            right image for your project. |
 | size | [Size](/imaging/python-net/aspose.imaging/size/) | r | Gets the object size. |
 | size_f | [SizeF](/imaging/python-net/aspose.imaging/sizef/) | r | Gets the object size, in inches. |
 | title | string | r | This property retrieves the title extracted from the EPS Document Structuring <br/>            Conventions (DSC) comments embedded within the EPS file. It provides valuable <br/>            metadata about the content of the EPS file, aiding in document organization and <br/>            identification within compatible software applications. |
@@ -417,7 +417,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -439,7 +439,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -553,7 +553,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -575,7 +575,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -631,7 +631,7 @@ Gets the default image options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -653,7 +653,7 @@ Gets the embedded images.
 
 | Type | Description |
 | :- | :- |
-| [EmbeddedImage[]](/imaging/python-net/aspose.imaging/embeddedimage/) | Array of images |
+| [EmbeddedImage](/imaging/python-net/aspose.imaging/embeddedimage/)[] | Array of images |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_25}
@@ -822,7 +822,7 @@ Accesses the preview images linked to the [EpsImage](/imaging/python-net/aspose.
 
 | Type | Description |
 | :- | :- |
-| System.Collections.Generic.IEnumerable`1[[Aspose.Imaging.Image]] | The preview images. |
+| Iterable[[Image](/imaging/python-net/aspose.imaging/image/)] | The preview images. |
 
 
 ### Method: get_proportional_height(width, height, new_width)  [static] {#get_proportional_height_width_height_new_width_33}
@@ -1106,7 +1106,7 @@ Resizes the specified new width.
 
 **See also:**
 
-**[Example # 1](#example_235)**: Resize EPS image and export it to PNG format.
+**[Example # 1](#example_237)**: Resize EPS image and export it to PNG format.
 
 
 ### Method: resize(new_width, new_height, settings) {#resize_new_width_new_height_settings_46}
@@ -1129,7 +1129,7 @@ Resizes the image with extended options.
 
 **See also:**
 
-**[Example # 1](#example_236)**: Resize EPS image using advanced settings.
+**[Example # 1](#example_238)**: Resize EPS image using advanced settings.
 
 
 ### Method: resize_by_settings(new_width, new_height, settings) {#resize_by_settings_new_width_new_height_settings_47}
@@ -1554,7 +1554,7 @@ Tries to set a _metadata_ instance, if this [Image](/imaging/python-net/aspose.i
 
 
 ## **Examples**
-### Convert EPS image to PNG using PostScript rendering. {#example_221}
+### Convert EPS image to PNG using PostScript rendering. {#example_223}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image
@@ -1574,7 +1574,7 @@ with aspycore.as_of(Image.load("Sample.eps"), EpsImage) as image:
 
 ```
 
-### Convert EPS image to PDF using PostScript rendering. {#example_222}
+### Convert EPS image to PDF using PostScript rendering. {#example_224}
 ``` python
 
 from aspose.imaging import Image, PdfComplianceVersion
@@ -1590,7 +1590,7 @@ with Image.load("Sample.eps") as image:
 
 ```
 
-### Resize EPS image and export it to PNG format. {#example_235}
+### Resize EPS image and export it to PNG format. {#example_237}
 ``` python
 
 from aspose.imaging import Image, ResizeType
@@ -1607,7 +1607,7 @@ with Image.load("AstrixObelix.eps") as image:
 
 ```
 
-### Resize EPS image using advanced settings. {#example_236}
+### Resize EPS image using advanced settings. {#example_238}
 ``` python
 
 import aspose.pycore as aspycore

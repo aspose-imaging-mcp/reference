@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.wmf.objects.escaperecords
 type: docs
-weight: 800
+weight: 820
 url: /python-net/aspose.imaging.fileformats.wmf.objects.escaperecords/
 ---
 

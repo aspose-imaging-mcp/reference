@@ -21,8 +21,8 @@ url: /python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odenhan
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | absolute_coordinates | bool | r/w | Gets or sets a value indicating whether [absolute coordinates]. |
-| enhanced_path | [OdGraphicObject[]](/imaging/python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odgraphicobject/) | r/w | Gets or sets the enhanced path. |
-| items | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.OpenDocument.OdObject]] | r | Gets the items. |
+| enhanced_path | [OdGraphicObject](/imaging/python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odgraphicobject/)[] | r/w | Gets or sets the enhanced path. |
+| items | list[[OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/)] | r | Gets the items. |
 | parent | [OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/) | r | Gets the parent object. |
 | type | string | r/w | Gets or sets the type. |
 | view_box | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | r/w | Gets or sets the view box. |

@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.dithering
 type: docs
-weight: 60
+weight: 80
 url: /python-net/aspose.imaging.dithering/
 ---
 

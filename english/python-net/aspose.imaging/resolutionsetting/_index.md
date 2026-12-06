@@ -1,7 +1,7 @@
 ---
 title: ResolutionSetting Class
 type: docs
-weight: 7230
+weight: 7320
 url: /python-net/aspose.imaging/resolutionsetting/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: IColorPalette Class
 type: docs
-weight: 5230
+weight: 5240
 url: /python-net/aspose.imaging/icolorpalette/
 ---
 
@@ -15,7 +15,7 @@ url: /python-net/aspose.imaging/icolorpalette/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | argb_32_entries | int[] | r | Gets an array of 32-bit ARGB structures. |
-| entries | [Color[]](/imaging/python-net/aspose.imaging/color/) | r | Gets an array of [Color](/imaging/python-net/aspose.imaging/color/) structures. |
+| entries | [Color](/imaging/python-net/aspose.imaging/color/)[] | r | Gets an array of [Color](/imaging/python-net/aspose.imaging/color/) structures. |
 | entries_count | int | r | Gets the entries count. |
 | is_compact_palette | bool | r | Gets a value indicating whether compact palette is used. |
 ## **Methods**

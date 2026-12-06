@@ -24,7 +24,7 @@ url: /python-net/aspose.imaging.fileformats.cdr.types/cdrgradient/
 | edge_offset | int | r/w | Gets or sets the edge offset. |
 | mid_point | float | r/w | Gets or sets the mid point. |
 | mode | int | r/w | Gets or sets the mode. |
-| stops | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.Cdr.Types.CdrGradientStop]] | r/w | Gets or sets the stops. |
+| stops | list[[CdrGradientStop](/imaging/python-net/aspose.imaging.fileformats.cdr.types/cdrgradientstop/)] | r/w | Gets or sets the stops. |
 | type | int | r/w | Gets or sets the type. |
 
 

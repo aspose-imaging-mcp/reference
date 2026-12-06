@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.tiff.pathresources
 type: docs
-weight: 730
+weight: 750
 url: /python-net/aspose.imaging.fileformats.tiff.pathresources/
 ---
 

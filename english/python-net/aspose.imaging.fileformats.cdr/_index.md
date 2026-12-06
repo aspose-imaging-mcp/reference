@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.cdr
 type: docs
-weight: 160
+weight: 180
 url: /python-net/aspose.imaging.fileformats.cdr/
 ---
 

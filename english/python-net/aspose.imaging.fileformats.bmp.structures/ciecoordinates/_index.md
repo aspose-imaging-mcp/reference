@@ -36,5 +36,5 @@ Initializes a new instance of the [CieCoordinates](/imaging/python-net/aspose.im
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| bytes | System.Byte | The array bytes. |
+| bytes | int[] | The array bytes. |
 

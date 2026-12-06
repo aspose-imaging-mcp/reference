@@ -1,7 +1,7 @@
 ---
 title: DisposableObject Class
 type: docs
-weight: 1460
+weight: 1470
 url: /python-net/aspose.imaging/disposableobject/
 ---
 

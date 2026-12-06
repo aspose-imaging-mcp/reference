@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.tiff.instancefactory
 type: docs
-weight: 720
+weight: 740
 url: /python-net/aspose.imaging.fileformats.tiff.instancefactory/
 ---
 

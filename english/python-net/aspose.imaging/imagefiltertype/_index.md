@@ -1,7 +1,7 @@
 ---
 title: ImageFilterType Enumeration
 type: docs
-weight: 10720
+weight: 10820
 url: /python-net/aspose.imaging/imagefiltertype/
 ---
 

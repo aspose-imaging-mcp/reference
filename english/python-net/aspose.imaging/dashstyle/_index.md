@@ -1,7 +1,7 @@
 ---
 title: DashStyle Enumeration
 type: docs
-weight: 9470
+weight: 9570
 url: /python-net/aspose.imaging/dashstyle/
 ---
 

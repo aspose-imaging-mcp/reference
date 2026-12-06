@@ -1,7 +1,7 @@
 ---
 title: ColorChannelFlag Enumeration
 type: docs
-weight: 9310
+weight: 9410
 url: /python-net/aspose.imaging/colorchannelflag/
 ---
 

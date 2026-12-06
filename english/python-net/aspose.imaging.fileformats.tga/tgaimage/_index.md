@@ -32,7 +32,7 @@ url: /python-net/aspose.imaging.fileformats.tga/tgaimage/
 | bytes_per_pixel | int | r | Obtain the bytes per pixel value, which denotes the amount of memory occupied by <br/>            each pixel in the image. This property serves as a crucial metric for memory <br/>            management and optimization, aiding developers in efficiently allocating resources <br/>            and processing image data |
 | container | [Image](/imaging/python-net/aspose.imaging/image/) | r | Gets the [Image](/imaging/python-net/aspose.imaging/image/) container. |
 | data_stream_container | [StreamContainer](/imaging/python-net/aspose.imaging/streamcontainer/) | r | Gets the object's data stream. |
-| [date_time_stamp](#date_time_stamp3) | System.Nullable`1[[System.DateTime]] | r/w | Gets or sets Date/Time Stamp.<br/>            This field defines the value for the date and time that the image was saved. <br/>            Even though operating systems typically time- and date-stamp files, this feature is<br/>            provided because the operating system may change the time and date stamp if the file is<br/>            copied. By using this area, you are guaranteed an unmodified region for date and time<br/>            recording. |
+| [date_time_stamp](#date_time_stamp3) | Optional[datetime] | r/w | Gets or sets Date/Time Stamp.<br/>            This field defines the value for the date and time that the image was saved. <br/>            Even though operating systems typically time- and date-stamp files, this feature is<br/>            provided because the operating system may change the time and date stamp if the file is<br/>            copied. By using this area, you are guaranteed an unmodified region for date and time<br/>            recording. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | exif_data | [ExifData](/imaging/python-net/aspose.imaging.exif/exifdata/) | r/w | Gets or sets Exif instance. |
 | file_format | [FileFormat](/imaging/python-net/aspose.imaging/fileformat/) | r | Get crucial information about the file format of the image represented by this <br/>            instance of [TgaImage](/imaging/python-net/aspose.imaging.fileformats.tga/tgaimage/). Understanding the file format is essential for <br/>            compatibility checks and ensuring seamless integration within software systems, <br/>            enabling efficient processing and manipulation of images. |
@@ -52,7 +52,7 @@ url: /python-net/aspose.imaging.fileformats.tga/tgaimage/
 | is_indexed | bool | r | Gets a value indicating whether the image uses palette. |
 | is_raw_data_available | bool | r | Gets a value indicating whether raw data loading is supported. |
 | [job_name_or_id](#job_name_or_id5) | string | r/w | Retrieves or sets the job name or ID associated with the image. This property <br/>            enables you to access or modify metadata related to the specific job or project <br/>            associated with the image. By utilizing the Job Name/ID property, users can easily <br/>            identify the project or task to which the image pertains, facilitating <br/>            organization and management of image assets within larger workflows or projects. |
-| [job_time](#job_time6) | System.Nullable`1[[System.TimeSpan]] | r/w | Retrieves or sets the timestamp indicating the job time associated with the image. <br/>            This property allows developers to access or modify the time metadata related to <br/>            the specific job or project associated with the image. |
+| [job_time](#job_time6) | Optional[datetime] | r/w | Retrieves or sets the timestamp indicating the job time associated with the image. <br/>            This property allows developers to access or modify the time metadata related to <br/>            the specific job or project associated with the image. |
 | metadata | [ImageMetadata](/imaging/python-net/aspose.imaging.metadata/imagemetadata/) | r | Gets the image metadata. |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
 | pixel_aspect_ratio_denominator | int | r | Retrieves the denominator part of the Pixel Aspect Ratio, a crucial factor in <br/>            determining the visual aspect of pixels within the image. This value is essential <br/>            for preserving accurate pixel representation and aspect ratios throughout various <br/>            image rendering and processing operations, ensuring high-quality visual output. |
@@ -67,7 +67,7 @@ url: /python-net/aspose.imaging.fileformats.tga/tgaimage/
 | size | [Size](/imaging/python-net/aspose.imaging/size/) | r | Gets the object size. |
 | [software_id](#software_id7) | string | r/w | Manages the software identification (ID) associated with the image, allowing for <br/>            up to 40 ASCII characters. This property serves as a means to uniquely identify <br/>            the software utilized in creating or processing the image, providing valuable <br/>            metadata for organizational and informational purposes. |
 | [software_version](#software_version8) | string | r/w | Retrieves or sets the software version associated with the image. The accepted <br/>            length for the version string is typically 3 to 4 characters. This property is <br/>            useful for tracking the software used to create or manipulate the image and can <br/>            provide valuable context for image processing and compatibility checks. |
-| [software_version_letter](#software_version_letter9) | System.Char | r/w | Retrieves or sets the letter component of the software version associated with the <br/>            image. This property represents an additional detail within the software version <br/>            string and can be useful for finer version differentiation. |
+| [software_version_letter](#software_version_letter9) | str | r/w | Retrieves or sets the letter component of the software version associated with the <br/>            image. This property represents an additional detail within the software version <br/>            string and can be useful for finer version differentiation. |
 | [software_version_number](#software_version_number10) | int | r/w | Retrieves or sets the numeric component of the software version associated with <br/>            the image. This property represents the numerical part of the software version <br/>            string, providing important information about the version of the software used to <br/>            create or modify the image. |
 | [transparent_color](#transparent_color11) | [Color](/imaging/python-net/aspose.imaging/color/) | r/w | Retrieves or sets the key color associated with the image. This property allows <br/>            you to access or modify the color designated as the key color for specific image <br/>            processing tasks or effects. Utilizing the Key Color property enables users to <br/>            apply color-based operations such as chroma keying or color replacement, enhancing <br/>            image manipulation capabilities and creative possibilities.<br/>            <br/>The Key Color can be thought of as the ‘background color’ or ‘transparent color’.<br/>            This is the color of the ‘non image’ area of the screen, and the same color that the<br/>            screen would be cleared to if erased in the application.<br/> |
 | update_modified_date | bool | r/w | Gets or sets a value indicating whether to update this [Image](/imaging/python-net/aspose.imaging/image/) instance last modification datetime metadata on saving.<br/>            Modified date related [aspose.imaging.metadata](/imaging/python-net/aspose.imaging.metadata/) properties and internal image settings will be updated to the datetime of [DataStreamSupporter.save(stream)](/imaging/python-net/aspose.imaging/datastreamsupporter/) execution. |
@@ -255,7 +255,7 @@ Create a new instance of the [TgaImage](/imaging/python-net/aspose.imaging.filef
 
 **See also:**
 
-**[Example # 1](#example_232)**: Loading of the PNG image, conversion of it to the TgaImage and saving as a TG...
+**[Example # 1](#example_234)**: Loading of the PNG image, conversion of it to the TgaImage and saving as a TG...
 
 
 ### Constructor: TgaImage(stream) {#TgaImage_stream_3}
@@ -279,7 +279,7 @@ Retrieves or sets the comments provided by the author of the image. These commen
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: author_name {#author_name2}
@@ -288,7 +288,7 @@ Retrieves or sets the name of the author associated with the image. This propert
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: date_time_stamp {#date_time_stamp3}
@@ -297,7 +297,7 @@ Gets or sets Date/Time Stamp.<br/>            This field defines the value for t
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: image_id {#image_id4}
@@ -306,7 +306,7 @@ Gets or sets the unique identifier associated with the image. This ID serves as 
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: job_name_or_id {#job_name_or_id5}
@@ -315,7 +315,7 @@ Retrieves or sets the job name or ID associated with the image. This property <b
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: job_time {#job_time6}
@@ -324,7 +324,7 @@ Retrieves or sets the timestamp indicating the job time associated with the imag
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: software_id {#software_id7}
@@ -333,7 +333,7 @@ Manages the software identification (ID) associated with the image, allowing for
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: software_version {#software_version8}
@@ -342,7 +342,7 @@ Retrieves or sets the software version associated with the image. The accepted <
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: software_version_letter {#software_version_letter9}
@@ -351,7 +351,7 @@ Retrieves or sets the letter component of the software version associated with t
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: software_version_number {#software_version_number10}
@@ -360,7 +360,7 @@ Retrieves or sets the numeric component of the software version associated with 
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: transparent_color {#transparent_color11}
@@ -369,7 +369,7 @@ Retrieves or sets the key color associated with the image. This property allows 
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: x_origin {#x_origin12}
@@ -378,7 +378,7 @@ Gets or sets absolute horizontal coordinate for the lower left corner of the ima
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Property: y_origin {#y_origin13}
@@ -387,7 +387,7 @@ Gets or sets absolute vertical coordinate for the lower left corner of the image
 
 **See also:**
 
-**[Example # 1](#example_233)**: Updating public properties of the loaded TGA image.
+**[Example # 1](#example_235)**: Updating public properties of the loaded TGA image.
 
 
 ### Method: adjust_brightness(brightness) {#adjust_brightness_brightness_1}
@@ -611,7 +611,7 @@ Binarization of an image with predefined threshold
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| threshold | System.Byte | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of 255 will be assigned to it, 0 otherwise. |
+| threshold | int | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of 255 will be assigned to it, 0 otherwise. |
 
 ### Method: blend(origin, overlay, overlay_alpha) {#blend_origin_overlay_overlay_alpha_15}
 
@@ -628,7 +628,7 @@ Blends this image instance with the _overlay_ image.
 | :- | :- | :- |
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: blend(origin, overlay, overlay_area, overlay_alpha) {#blend_origin_overlay_overlay_area_overlay_alpha_16}
 
@@ -646,7 +646,7 @@ Blends this image instance with the _overlay_ image.
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
 | overlay_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The overlay area. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: can_load(file_path)  [static] {#can_load_file_path_17}
 
@@ -966,7 +966,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -988,7 +988,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1147,7 +1147,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -1169,7 +1169,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1356,7 +1356,7 @@ Gets the default options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -1418,7 +1418,7 @@ Gets the default raw data array.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The default raw data array. |
+| int[] | The default raw data array. |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_54}
@@ -1555,7 +1555,7 @@ Gets the datetime value the image was last modified.
 
 | Type | Description |
 | :- | :- |
-| System.DateTime | datetime or min date value in case the value is absent or a parsing error occured. |
+| datetime | datetime or min date value in case the value is absent or a parsing error occured. |
 
 
 ### Method: get_original_options() {#get_original_options__60}
@@ -1883,7 +1883,7 @@ Loads pixels in CMYK format.<br/>            This method is deprecated. Please u
 
 | Type | Description |
 | :- | :- |
-| [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The loaded CMYK pixels array. |
+| [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The loaded CMYK pixels array. |
 
 
 ### Method: load_partial_argb_32_pixels(rectangle, partial_pixel_loader) {#load_partial_argb_32_pixels_rectangle_partial_pixel_loader_75}
@@ -1953,7 +1953,7 @@ Loads pixels.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The loaded pixels array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The loaded pixels array. |
 
 
 ### Method: load_raw_data(rectangle, dest_image_bounds, raw_data_settings, raw_data_loader) {#load_raw_data_rectangle_dest_image_bounds_raw_data_settings_raw_data_loader_79}
@@ -2116,7 +2116,7 @@ Reads the whole scan line by the specified scan line index.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The scan line pixel color values array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The scan line pixel color values array. |
 
 
 ### Method: replace_argb(old_color_argb, old_color_diff, new_color_argb) {#replace_argb_old_color_argb_old_color_diff_new_color_argb_87}
@@ -2133,7 +2133,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_color(old_color, old_color_diff, new_color) {#replace_color_old_color_old_color_diff_new_color_88}
@@ -2150,7 +2150,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color | [Color](/imaging/python-net/aspose.imaging/color/) | Old color to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color | [Color](/imaging/python-net/aspose.imaging/color/) | New color to replace old color with. |
 
 ### Method: replace_color(old_color_argb, old_color_diff, new_color_argb) {#replace_color_old_color_argb_old_color_diff_new_color_argb_89}
@@ -2167,7 +2167,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_non_transparent_colors(new_color) {#replace_non_transparent_colors_new_color_90}
@@ -2615,7 +2615,7 @@ Saves the pixels.<br/>            This method is deprecated. Please use more eff
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The CMYK pixels array. |
+| pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The CMYK pixels array. |
 
 ### Method: save_pixels(rectangle, pixels) {#save_pixels_rectangle_pixels_118}
 
@@ -2631,7 +2631,7 @@ Saves pixels (format specific method).
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The 32-bit ARGB pixels array. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The 32-bit ARGB pixels array. |
 
 ### Method: save_raw_data(data, data_offset, rectangle, raw_data_settings) {#save_raw_data_data_data_offset_rectangle_raw_data_settings_119}
 
@@ -2646,7 +2646,7 @@ Saves the raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The raw data. |
+| data | int[] | The raw data. |
 | data_offset | int | The starting raw data offset. |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The raw data rectangle. |
 | raw_data_settings | [RawDataSettings](/imaging/python-net/aspose.imaging/rawdatasettings/) | The raw data settings the data is in. |
@@ -2850,10 +2850,10 @@ Writes the whole scan line to the specified scan line index.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | scan_line_index | int | Zero based index of the scan line. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The pixel colors array to write. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The pixel colors array to write. |
 
 ## **Examples**
-### Saving of the JPG image as a TGA image. {#example_231}
+### Saving of the JPG image as a TGA image. {#example_233}
 ``` python
 
 from aspose.imaging import Image
@@ -2865,7 +2865,7 @@ with Image.load("test.jpg") as image:
 
 ```
 
-### Loading of the PNG image, conversion of it to the TgaImage and saving as a TGA image. {#example_232}
+### Loading of the PNG image, conversion of it to the TgaImage and saving as a TGA image. {#example_234}
 ``` python
 from aspose.pycore import as_of
 from aspose.imaging import Image, RasterImage
@@ -2878,7 +2878,7 @@ with as_of(Image.load("test.png"), RasterImage) as image:
 
 ```
 
-### Updating public properties of the loaded TGA image. {#example_233}
+### Updating public properties of the loaded TGA image. {#example_235}
 ``` python
 
 import aspose.pycore as aspycore

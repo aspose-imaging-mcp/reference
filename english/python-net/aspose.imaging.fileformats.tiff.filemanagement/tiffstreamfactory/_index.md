@@ -32,7 +32,7 @@ Gets the tiff stream reader.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| bytes | System.Byte | The bytes. |
+| bytes | int[] | The bytes. |
 | bytes_offset | int | The bytes offset. |
 | data_length | int | Length of the data. |
 | byte_order | [TiffByteOrder](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tiffbyteorder/) | The byte order. |

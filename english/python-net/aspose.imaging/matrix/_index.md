@@ -1,7 +1,7 @@
 ---
 title: Matrix Class
 type: docs
-weight: 6090
+weight: 6150
 url: /python-net/aspose.imaging/matrix/
 ---
 
@@ -117,7 +117,7 @@ Initializes a new instance of the [Matrix](/imaging/python-net/aspose.imaging/ma
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | A [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structure that represents the rectangle to be transformed. |
-| plgpts | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | An array of three [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
+| plgpts | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | An array of three [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
 
 ### Constructor: Matrix(rect, plgpts) {#Matrix_rect_plgpts_5}
 
@@ -133,7 +133,7 @@ Initializes a new instance of the [Matrix](/imaging/python-net/aspose.imaging/ma
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | A [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structure that represents the rectangle to be transformed. |
-| plgpts | [Point[]](/imaging/python-net/aspose.imaging/point/) | An array of three [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
+| plgpts | [Point](/imaging/python-net/aspose.imaging/point/)[] | An array of three [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
 
 ### Method: create_with_rect(rect, plgpts)  [static] {#create_with_rect_rect_plgpts_1}
 
@@ -149,7 +149,7 @@ Initializes a new instance of the [Matrix](/imaging/python-net/aspose.imaging/ma
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | A [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structure that represents the rectangle to be transformed. |
-| plgpts | [Point[]](/imaging/python-net/aspose.imaging/point/) | An array of three [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
+| plgpts | [Point](/imaging/python-net/aspose.imaging/point/)[] | An array of three [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
 
 **Returns**
 
@@ -172,7 +172,7 @@ Initializes a new instance of the [Matrix](/imaging/python-net/aspose.imaging/ma
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | A [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structure that represents the rectangle to be transformed. |
-| plgpts | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | An array of three [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
+| plgpts | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | An array of three [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
 
 **Returns**
 
@@ -338,7 +338,7 @@ Applies the geometric transform represented by this [Matrix](/imaging/python-net
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | The points. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | The points. |
 
 ### Method: translate(offset_x, offset_y, order) {#translate_offset_x_offset_y_order_13}
 

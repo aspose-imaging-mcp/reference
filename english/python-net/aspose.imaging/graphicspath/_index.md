@@ -1,7 +1,7 @@
 ---
 title: GraphicsPath Class
 type: docs
-weight: 5060
+weight: 5070
 url: /python-net/aspose.imaging/graphicspath/
 ---
 
@@ -24,7 +24,7 @@ url: /python-net/aspose.imaging/graphicspath/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bounds | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | r | Gets or sets the object's bounds. |
-| figures | [Figure[]](/imaging/python-net/aspose.imaging/figure/) | r | Gets the path figures. |
+| figures | [Figure](/imaging/python-net/aspose.imaging/figure/)[] | r | Gets the path figures. |
 | fill_mode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | r/w | Gets or sets a [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines how the interiors of shapes in this [GraphicsPath](/imaging/python-net/aspose.imaging/graphicspath/) are filled. |
 ## **Methods**
 | **Name** | **Description** |
@@ -113,7 +113,7 @@ Initializes a new instance of the [GraphicsPath](/imaging/python-net/aspose.imag
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figures | [Figure[]](/imaging/python-net/aspose.imaging/figure/) | The figures to initialize from. |
+| figures | [Figure](/imaging/python-net/aspose.imaging/figure/)[] | The figures to initialize from. |
 
 ### Constructor: GraphicsPath(figures, fill_mode) {#GraphicsPath_figures_fill_mode_3}
 
@@ -128,7 +128,7 @@ Initializes a new instance of the [GraphicsPath](/imaging/python-net/aspose.imag
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figures | [Figure[]](/imaging/python-net/aspose.imaging/figure/) | The figures to initialize from. |
+| figures | [Figure](/imaging/python-net/aspose.imaging/figure/)[] | The figures to initialize from. |
 | fill_mode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | The fill mode. |
 
 ### Constructor: GraphicsPath(fill_mode) {#GraphicsPath_fill_mode_4}
@@ -180,7 +180,7 @@ Adds new figures.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figures | [Figure[]](/imaging/python-net/aspose.imaging/figure/) | The figures to add. |
+| figures | [Figure](/imaging/python-net/aspose.imaging/figure/)[] | The figures to add. |
 
 
 **See also:**
@@ -1091,7 +1091,7 @@ Removes figures.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figures | [Figure[]](/imaging/python-net/aspose.imaging/figure/) | The figures to remove. |
+| figures | [Figure](/imaging/python-net/aspose.imaging/figure/)[] | The figures to remove. |
 
 ### Method: transform(transform) {#transform_transform_44}
 
@@ -1121,7 +1121,7 @@ Applies a warp transform, defined by a rectangle and a parallelogram, to this [G
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define a parallelogram to which the rectangle defined by _srcRect_ is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define a parallelogram to which the rectangle defined by _srcRect_ is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | A [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by _destPoints_. |
 
 ### Method: warp(dest_points, src_rect, matrix) {#warp_dest_points_src_rect_matrix_46}
@@ -1137,7 +1137,7 @@ Applies a warp transform, defined by a rectangle and a parallelogram, to this [G
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define a parallelogram to which the rectangle defined by _srcRect_ is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define a parallelogram to which the rectangle defined by _srcRect_ is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | A [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by _destPoints_. |
 | matrix | [Matrix](/imaging/python-net/aspose.imaging/matrix/) | A [Matrix](/imaging/python-net/aspose.imaging/matrix/) that specifies a geometric transform to apply to the path. |
 
@@ -1154,7 +1154,7 @@ Applies a warp transform, defined by a rectangle and a parallelogram, to this [G
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that defines a parallelogram to which the rectangle defined by _srcRect_ is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that defines a parallelogram to which the rectangle defined by _srcRect_ is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | A [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by _destPoints_. |
 | matrix | [Matrix](/imaging/python-net/aspose.imaging/matrix/) | A [Matrix](/imaging/python-net/aspose.imaging/matrix/) that specifies a geometric transform to apply to the path. |
 | warp_mode | [WarpMode](/imaging/python-net/aspose.imaging/warpmode/) | A [WarpMode](/imaging/python-net/aspose.imaging/warpmode/) enumeration that specifies whether this warp operation uses perspective or bilinear mode. |
@@ -1172,7 +1172,7 @@ Applies a warp transform, defined by a rectangle and a parallelogram, to this [G
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define a parallelogram to which the rectangle defined by _srcRect_ is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | An array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define a parallelogram to which the rectangle defined by _srcRect_ is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | A [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by _destPoints_. |
 | matrix | [Matrix](/imaging/python-net/aspose.imaging/matrix/) | A [Matrix](/imaging/python-net/aspose.imaging/matrix/) that specifies a geometric transform to apply to the path. |
 | warp_mode | [WarpMode](/imaging/python-net/aspose.imaging/warpmode/) | A [WarpMode](/imaging/python-net/aspose.imaging/warpmode/) enumeration that specifies whether this warp operation uses perspective or bilinear mode. |

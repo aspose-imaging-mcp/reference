@@ -1,7 +1,7 @@
 ---
 title: PdfComplianceVersion Enumeration
 type: docs
-weight: 11010
+weight: 11110
 url: /python-net/aspose.imaging/pdfcomplianceversion/
 ---
 

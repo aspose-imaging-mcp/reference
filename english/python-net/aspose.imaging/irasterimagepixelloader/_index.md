@@ -1,7 +1,7 @@
 ---
 title: IRasterImagePixelLoader Class
 type: docs
-weight: 5580
+weight: 5620
 url: /python-net/aspose.imaging/irasterimagepixelloader/
 ---
 

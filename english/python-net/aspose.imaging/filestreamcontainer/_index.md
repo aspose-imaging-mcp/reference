@@ -1,7 +1,7 @@
 ---
 title: FileStreamContainer Class
 type: docs
-weight: 4830
+weight: 4840
 url: /python-net/aspose.imaging/filestreamcontainer/
 ---
 
@@ -28,7 +28,7 @@ url: /python-net/aspose.imaging/filestreamcontainer/
 | length | int | r/w | Gets or sets the stream length in bytes. This value is less than the  by the starting stream position passed in the StreamContainer constructor. |
 | position | int | r/w | Gets or sets the current position within the stream. This value represents offset from the starting stream position passed in the StreamContainer constructor. |
 | stream | _io.BufferedRandom | r | Gets the data stream. |
-| sync_root | System.Object | r | Gets an object that can be used to synchronize access to the synchronized resource. |
+| sync_root | object | r | Gets an object that can be used to synchronize access to the synchronized resource. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -118,7 +118,7 @@ Reads a sequence of bytes from the current stream and advances the position with
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| buffer | System.Byte | An array of bytes. When this method returns, the buffer contains the specified byte array with the values between _offset_ and (_offset_ + _count_ - 1) replaced by the bytes read from the current source. |
+| buffer | int[] | An array of bytes. When this method returns, the buffer contains the specified byte array with the values between _offset_ and (_offset_ + _count_ - 1) replaced by the bytes read from the current source. |
 | offset | int | The zero-based byte offset in _buffer_ at which to begin storing the data read from the current stream. |
 | count | int | The maximum number of bytes to be read from the current stream. |
 
@@ -142,7 +142,7 @@ Reads bytes to fill the specified bytes buffer.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| bytes | System.Byte | The bytes to fill. |
+| bytes | int[] | The bytes to fill. |
 
 **Returns**
 
@@ -380,7 +380,7 @@ Converts the stream data to the int array.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The stream data converted to the int array. |
+| int[] | The stream data converted to the int array. |
 
 
 ### Method: to_bytes(position, bytes_count) {#to_bytes_position_bytes_count_19}
@@ -403,7 +403,7 @@ Converts the stream data to the int array.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The stream data converted to the int array. |
+| int[] | The stream data converted to the int array. |
 
 
 ### Method: write(buffer, offset, count) {#write_buffer_offset_count_20}
@@ -419,7 +419,7 @@ Writes a sequence of bytes to the current stream and advances the current positi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| buffer | System.Byte | An array of bytes. This method copies _count_ bytes from _buffer_ to the current stream. |
+| buffer | int[] | An array of bytes. This method copies _count_ bytes from _buffer_ to the current stream. |
 | offset | int | The zero-based byte offset in _buffer_ at which to begin copying bytes to the current stream. |
 | count | int | The number of bytes to be written to the current stream. |
 
@@ -436,7 +436,7 @@ Writes all of the specified bytes to the stream.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| bytes | System.Byte | The bytes to write. |
+| bytes | int[] | The bytes to write. |
 
 ### Method: write_byte(value) {#write_byte_value_22}
 
@@ -451,7 +451,7 @@ Writes a byte to the current position in the stream and advances the position wi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| value | System.Byte | The byte to write to the stream. |
+| value | int | The byte to write to the stream. |
 
 ### Method: write_to(stream_container) {#write_to_stream_container_23}
 

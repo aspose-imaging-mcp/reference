@@ -1,7 +1,7 @@
 ---
 title: RawDataSettings Class
 type: docs
-weight: 7120
+weight: 7210
 url: /python-net/aspose.imaging/rawdatasettings/
 ---
 

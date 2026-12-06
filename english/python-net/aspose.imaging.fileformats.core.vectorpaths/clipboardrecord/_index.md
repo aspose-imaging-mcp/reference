@@ -48,5 +48,5 @@ Initializes a new instance of the [ClipboardRecord](/imaging/python-net/aspose.i
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The record data. |
+| data | int[] | The record data. |
 

@@ -1,7 +1,7 @@
 ---
 title: ResizeType Enumeration
 type: docs
-weight: 11140
+weight: 11240
 url: /python-net/aspose.imaging/resizetype/
 ---
 

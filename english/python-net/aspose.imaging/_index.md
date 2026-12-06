@@ -67,6 +67,7 @@ The module is the core for nested modules and the most basic objects used for As
 | [ImageExportersRegistry](/imaging/python-net/aspose.imaging/imageexportersregistry/) | Represents the image exporters registry. |
 | [ImageLoadersRegistry](/imaging/python-net/aspose.imaging/imageloadersregistry/) | Represents the image loaders registry. |
 | [ImageOptionsBase](/imaging/python-net/aspose.imaging/imageoptionsbase/) | The image base options. |
+| [ImagePipeline](/imaging/python-net/aspose.imaging/imagepipeline/) | Represents a deferred image processing pipeline. |
 | [ImageResizeSettings](/imaging/python-net/aspose.imaging/imageresizesettings/) | Image resize settings class |
 | [IntRange](/imaging/python-net/aspose.imaging/intrange/) | Class for representing sequence of elements |
 | [License](/imaging/python-net/aspose.imaging/license/) | Provides methods to license the component. |

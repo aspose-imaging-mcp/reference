@@ -21,9 +21,9 @@ url: /python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odimage
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | absolute_coordinates | bool | r/w | Gets or sets a value indicating whether [absolute coordinates]. |
-| bitmap | System.Byte | r/w | Gets or sets the bitmap. |
+| bitmap | int[] | r/w | Gets or sets the bitmap. |
 | image_link | string | r/w | Gets or sets the image link. |
-| items | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.OpenDocument.OdObject]] | r | Gets the items. |
+| items | list[[OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/)] | r | Gets the items. |
 | parent | [OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/) | r | Gets the parent object. |
 | rectangle | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | r/w | Gets or sets the rectangle. |
 

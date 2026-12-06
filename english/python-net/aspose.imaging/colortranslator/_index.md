@@ -1,7 +1,7 @@
 ---
 title: ColorTranslator Class
 type: docs
-weight: 1220
+weight: 1230
 url: /python-net/aspose.imaging/colortranslator/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.apng
 type: docs
-weight: 110
+weight: 130
 url: /python-net/aspose.imaging.fileformats.apng/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Point Class
 type: docs
-weight: 6980
+weight: 7050
 url: /python-net/aspose.imaging/point/
 ---
 

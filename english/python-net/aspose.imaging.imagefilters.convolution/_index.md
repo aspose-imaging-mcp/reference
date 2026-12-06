@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.imagefilters.convolution
 type: docs
-weight: 830
+weight: 850
 url: /python-net/aspose.imaging.imagefilters.convolution/
 ---
 

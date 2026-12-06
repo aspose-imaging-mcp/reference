@@ -1,7 +1,7 @@
 ---
 title: EmbeddedImage Class
 type: docs
-weight: 1570
+weight: 1580
 url: /python-net/aspose.imaging/embeddedimage/
 ---
 

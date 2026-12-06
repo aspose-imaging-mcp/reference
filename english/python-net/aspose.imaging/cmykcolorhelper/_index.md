@@ -1,7 +1,7 @@
 ---
 title: CmykColorHelper Class
 type: docs
-weight: 1150
+weight: 1160
 url: /python-net/aspose.imaging/cmykcolorhelper/
 ---
 
@@ -304,7 +304,7 @@ Gets the cyan component value.
 
 **See also:**
 
-**[Example # 1](#example_192)**: The following example shows how to convert RGB colors to their CMYK counterpa...
+**[Example # 1](#example_194)**: The following example shows how to convert RGB colors to their CMYK counterpa...
 
 
 ### Method: get_k(cmyk)  [static] {#get_k_cmyk_11}
@@ -332,7 +332,7 @@ Gets the black component value.
 
 **See also:**
 
-**[Example # 1](#example_192)**: The following example shows how to convert RGB colors to their CMYK counterpa...
+**[Example # 1](#example_194)**: The following example shows how to convert RGB colors to their CMYK counterpa...
 
 
 ### Method: get_m(cmyk)  [static] {#get_m_cmyk_12}
@@ -360,7 +360,7 @@ Gets the magenta component value.
 
 **See also:**
 
-**[Example # 1](#example_192)**: The following example shows how to convert RGB colors to their CMYK counterpa...
+**[Example # 1](#example_194)**: The following example shows how to convert RGB colors to their CMYK counterpa...
 
 
 ### Method: get_y(cmyk)  [static] {#get_y_cmyk_13}
@@ -388,7 +388,7 @@ Gets the yellow component value.
 
 **See also:**
 
-**[Example # 1](#example_192)**: The following example shows how to convert RGB colors to their CMYK counterpa...
+**[Example # 1](#example_194)**: The following example shows how to convert RGB colors to their CMYK counterpa...
 
 
 ### Method: to_argb(cmyk_pixel)  [static] {#to_argb_cmyk_pixel_14}
@@ -432,7 +432,7 @@ The conversion from CMYK colors to ARGB colors.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 
 
 ### Method: to_argb32(cmyk_pixels)  [static] {#to_argb32_cmyk_pixels_16}
@@ -567,7 +567,7 @@ The conversion from CMYK colors to ARGB colors.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 
 
 ### Method: to_argb_colors_with_def_icc(cmyk_pixels)  [static] {#to_argb_colors_with_def_icc_cmyk_pixels_22}
@@ -589,7 +589,7 @@ The conversion from CMYK colors to ARGB colors using Icc conversion with default
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 
 
 ### Method: to_argb_colors_with_icc(cmyk_pixels, cmyk_icc_stream, rgb_icc_stream)  [static] {#to_argb_colors_with_icc_cmyk_pixels_cmyk_icc_stream_rgb_icc_stream_23}
@@ -613,7 +613,7 @@ The conversion from CMYK colors to ARGB colors using Icc conversion with custom 
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 
 
 ### Method: to_argb_icc(cmyk_pixel)  [static] {#to_argb_icc_cmyk_pixel_24}
@@ -681,7 +681,7 @@ The conversion from CMYK colors to ARGB colors using Icc conversion with default
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 
 
 ### Method: to_argb_icc(cmyk_pixels, cmyk_icc_stream, rgb_icc_stream)  [static] {#to_argb_icc_cmyk_pixels_cmyk_icc_stream_rgb_icc_stream_27}
@@ -705,7 +705,7 @@ The conversion from CMYK colors to ARGB colors using Icc conversion with custom 
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 
 
 ### Method: to_cmyk(argb_pixel)  [static] {#to_cmyk_argb_pixel_28}
@@ -755,7 +755,7 @@ The conversion from ARGB colors to CMYK colors.
 
 **See also:**
 
-**[Example # 1](#example_192)**: The following example shows how to convert RGB colors to their CMYK counterpa...
+**[Example # 1](#example_194)**: The following example shows how to convert RGB colors to their CMYK counterpa...
 
 
 ### Method: to_cmyk(pixel)  [static] {#to_cmyk_pixel_30}
@@ -799,7 +799,7 @@ The conversion from ARGB colors to CMYK colors.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) |  |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] |  |
 
 **Returns**
 
@@ -843,7 +843,7 @@ The conversion from ARGB colors to CMYK colors using Icc conversion with default
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 
 **Returns**
 
@@ -865,7 +865,7 @@ The conversion from ARGB colors to CMYK colors using Icc conversion with custom 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 | rgb_icc_stream | _io.BufferedRandom | The stream containing RGB Icc profile. |
 | cmyk_icc_stream | _io.BufferedRandom | The stream containing CMYK Icc profile. |
 
@@ -897,7 +897,7 @@ Converts ARGB to CMYK.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The CMYK colors presented as a byte array. |
+| int[] | The CMYK colors presented as a byte array. |
 
 
 ### Method: to_cmyk_color(pixel)  [static] {#to_cmyk_color_pixel_36}
@@ -935,7 +935,7 @@ The conversion from ARGB colors to CMYK colors.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 
 **Returns**
 
@@ -1049,7 +1049,7 @@ The conversion from ARGB colors to CMYK colors using Icc conversion with default
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 
 **Returns**
 
@@ -1093,7 +1093,7 @@ The conversion from ARGB colors to CMYK colors using Icc conversion with custom 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The ARGB colors. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The ARGB colors. |
 | rgb_icc_stream | _io.BufferedRandom | The stream containing RGB Icc profile. |
 | cmyk_icc_stream | _io.BufferedRandom | The stream containing CMYK Icc profile. |
 
@@ -1151,7 +1151,7 @@ Converts RGB to CMYK using custom ICC profiles.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The CMYK colors presented as a byte array. |
+| int[] | The CMYK colors presented as a byte array. |
 
 
 ### Method: to_cmyk_with_def_icc(pixel)  [static] {#to_cmyk_with_def_icc_pixel_47}
@@ -1221,7 +1221,7 @@ Converts ARGB to CMYKA (with transparency).
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The CMYK colors presented as a byte array. |
+| int[] | The CMYK colors presented as a byte array. |
 
 
 ### Method: to_cmyka_icc_bytes(pixels, start_index, length, rgb_icc_stream, cmyk_icc_stream)  [static] {#to_cmyka_icc_bytes_pixels_start_index_length_rgb_icc_stream_cmyk_icc_stream_50}
@@ -1247,7 +1247,7 @@ Converts RGB to CMYKA (with alpha) using custom ICC profiles.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The CMYK colors presented as a byte array. |
+| int[] | The CMYK colors presented as a byte array. |
 
 
 ### Method: to_psd_cmyk_icc(argb)  [static] {#to_psd_cmyk_icc_argb_51}
@@ -1367,7 +1367,7 @@ with Image.load(join_path(directory, "sample.png")) as image:
 
 ```
 
-### The following example shows how to convert RGB colors to their CMYK counterparts without applying ICC profiles. {#example_192}
+### The following example shows how to convert RGB colors to their CMYK counterparts without applying ICC profiles. {#example_194}
 ``` python
 
 from aspose.imaging import Color, CmykColorHelper

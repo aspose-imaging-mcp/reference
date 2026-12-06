@@ -35,9 +35,9 @@ url: /python-net/aspose.imaging.fileformats.opendocument/odimage/
 | is_indexed | bool | r | Gets a value indicating whether the image has indexed pixel type and uses a color palette. |
 | metadata | [OdMetadata](/imaging/python-net/aspose.imaging.fileformats.opendocument.objects/odmetadata/) | r | Retrieves metadata specific to OpenDocument files. This property allows access to <br/>            essential information embedded within OD files, facilitating various operations such <br/>            as extraction, modification, or analysis of metadata. |
 | page_count | int | r | Retrieves the total count of pages within the image. This property is essential for <br/>            applications managing multi-page images, enabling them to accurately determine the <br/>            number of pages available for processing or display. |
-| pages | [Image[]](/imaging/python-net/aspose.imaging/image/) | r | Gets the pages. |
+| pages | [Image](/imaging/python-net/aspose.imaging/image/)[] | r | Gets the pages. |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
-| records | [OdObject[]](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/) | r | Retrieves the OpenDocument records stored within the image. This property grants <br/>            access to specific structured data elements embedded within OpenDocument files, <br/>            facilitating retrieval or manipulation of relevant information for further processing <br/>            or analysis. |
+| records | [OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/)[] | r | Retrieves the OpenDocument records stored within the image. This property grants <br/>            access to specific structured data elements embedded within OpenDocument files, <br/>            facilitating retrieval or manipulation of relevant information for further processing <br/>            or analysis. |
 | size | [Size](/imaging/python-net/aspose.imaging/size/) | r | Gets the object size. |
 | size_f | [SizeF](/imaging/python-net/aspose.imaging/sizef/) | r | Gets the object size, in inches. |
 | width | int | r | Gets the image width. |
@@ -409,7 +409,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -431,7 +431,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -545,7 +545,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -567,7 +567,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -623,7 +623,7 @@ Gets the default image options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -645,7 +645,7 @@ Gets the embedded images.
 
 | Type | Description |
 | :- | :- |
-| [EmbeddedImage[]](/imaging/python-net/aspose.imaging/embeddedimage/) | Array of images |
+| [EmbeddedImage](/imaging/python-net/aspose.imaging/embeddedimage/)[] | Array of images |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_25}

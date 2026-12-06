@@ -1,7 +1,7 @@
 ---
 title: ColorMatrixFlag Enumeration
 type: docs
-weight: 9340
+weight: 9440
 url: /python-net/aspose.imaging/colormatrixflag/
 ---
 

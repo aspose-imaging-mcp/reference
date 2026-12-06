@@ -20,7 +20,7 @@ url: /python-net/aspose.imaging.fileformats.tiff.pathresources/pathresource/
 | :- | :- | :- | :- |
 | block_id | int | r/w | Gets or sets the block identifier. |
 | name | string | r/w | Gets or sets the name. |
-| records | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.Core.VectorPaths.VectorPathRecord]] | r/w | Gets or sets the records. |
+| records | list[[VectorPathRecord](/imaging/python-net/aspose.imaging.fileformats.core.vectorpaths/vectorpathrecord/)] | r/w | Gets or sets the records. |
 
 
 ### Constructor: PathResource() {#PathResource__1}
@@ -33,7 +33,7 @@ url: /python-net/aspose.imaging.fileformats.tiff.pathresources/pathresource/
 Initializes a new instance of the PathResource class
 
 ## **Examples**
-### The following example shows how to create Clipping Path in TIFF image. In order to do that you need to create an instance of PathResource class. The following code demonstrates the way how you can create an empty path in TIFF image. {#example_218}
+### The following example shows how to create Clipping Path in TIFF image. In order to do that you need to create an instance of PathResource class. The following code demonstrates the way how you can create an empty path in TIFF image. {#example_220}
 ``` python
 
 import aspose.pycore as aspycore
@@ -55,7 +55,7 @@ with TiffImage(frame) as image:
 
 ```
 
-### Transfer Clipping Paths during export from TIFF to PSD image. {#example_220}
+### Transfer Clipping Paths during export from TIFF to PSD image. {#example_222}
 ``` python
 
 from aspose.imaging import Image
@@ -66,7 +66,7 @@ with Image.load("Sample.tif") as image:
 
 ```
 
-### Create Graphics Path from Path Resources in TIFF image. {#example_226}
+### Create Graphics Path from Path Resources in TIFF image. {#example_228}
 ``` python
 
 import aspose.pycore as aspycore

@@ -1,7 +1,7 @@
 ---
 title: IMultipageImageExt Class
 type: docs
-weight: 5480
+weight: 5520
 url: /python-net/aspose.imaging/imultipageimageext/
 ---
 

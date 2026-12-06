@@ -1,7 +1,7 @@
 ---
 title: Pen Class
 type: docs
-weight: 6910
+weight: 6980
 url: /python-net/aspose.imaging/pen/
 ---
 

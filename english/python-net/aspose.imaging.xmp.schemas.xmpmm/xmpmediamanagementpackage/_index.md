@@ -21,7 +21,7 @@ url: /python-net/aspose.imaging.xmp.schemas.xmpmm/xmpmediamanagementpackage/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | count | int | r | Gets the XMP key count. |
-| keys | System.Collections.Generic.ICollection`1[[System.String]] | r | Gets the keys in XMP package. |
+| keys | list[string] | r | Gets the keys in XMP package. |
 | namespace_uri | string | r | Gets the namespace URI. |
 | prefix | string | r | Gets the prefix. |
 | xml_namespace | string | r | Gets the XML namespace. |
@@ -90,7 +90,7 @@ Adds string property.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | key | string | The string representation of key that is identified with added value. |
-| value | System.Object | The string value. |
+| value | object | The string value. |
 
 ### Method: contains_key(key) {#contains_key_key_3}
 
@@ -186,7 +186,7 @@ Sets the document identifier.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| guid | System.Guid | The unique identifier. |
+| guid | str | The unique identifier. |
 
 ### Method: set_document_id(guid) {#set_document_id_guid_8}
 
@@ -216,7 +216,7 @@ Sets the document identifier.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| guid | System.Guid | The unique identifier. |
+| guid | str | The unique identifier. |
 
 ### Method: set_instance_id(guid) {#set_instance_id_guid_10}
 
@@ -231,7 +231,7 @@ Sets instance id.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| guid | System.Guid | The unique identifier. |
+| guid | str | The unique identifier. |
 
 ### Method: set_instance_id(guid) {#set_instance_id_guid_11}
 
@@ -261,7 +261,7 @@ Sets instance id.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| guid | System.Guid | The unique identifier. |
+| guid | str | The unique identifier. |
 
 ### Method: set_original_document_id(guid) {#set_original_document_id_guid_13}
 
@@ -276,7 +276,7 @@ Sets the original document id.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| guid | System.Guid | The unique identifier. |
+| guid | str | The unique identifier. |
 
 ### Method: set_original_document_id(guid) {#set_original_document_id_guid_14}
 
@@ -306,7 +306,7 @@ Sets the original document id.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| guid | System.Guid | The unique identifier. |
+| guid | str | The unique identifier. |
 
 ### Method: set_str_value(key, value) {#set_str_value_key_value_16}
 
@@ -386,7 +386,7 @@ Gets the value by the _key_.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | key | string | The XMP element key. |
-| value | [XmpValue[]](/imaging/python-net/aspose.imaging.xmp.types/xmpvalue/) | The XMP value. |
+| value | [XmpValue](/imaging/python-net/aspose.imaging.xmp.types/xmpvalue/)[] | The XMP value. |
 
 **Returns**
 

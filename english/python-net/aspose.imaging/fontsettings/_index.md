@@ -1,7 +1,7 @@
 ---
 title: FontSettings Class
 type: docs
-weight: 4870
+weight: 4880
 url: /python-net/aspose.imaging/fontsettings/
 ---
 

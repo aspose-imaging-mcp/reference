@@ -1,7 +1,7 @@
 ---
 title: IImageExporterDescriptor Class
 type: docs
-weight: 5350
+weight: 5390
 url: /python-net/aspose.imaging/iimageexporterdescriptor/
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.cmx.objectmodel.styles
 type: docs
-weight: 250
+weight: 270
 url: /python-net/aspose.imaging.fileformats.cmx.objectmodel.styles/
 ---
 

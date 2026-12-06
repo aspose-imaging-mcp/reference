@@ -1,7 +1,7 @@
 ---
 title: OpenTypeFontsCache Class
 type: docs
-weight: 6770
+weight: 6840
 url: /python-net/aspose.imaging/opentypefontscache/
 ---
 

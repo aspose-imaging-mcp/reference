@@ -1,7 +1,7 @@
 ---
 title: CmykColor Class
 type: docs
-weight: 1140
+weight: 1150
 url: /python-net/aspose.imaging/cmykcolor/
 ---
 
@@ -18,12 +18,12 @@ url: /python-net/aspose.imaging/cmykcolor/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| c | System.Byte | r | Gets the cyan component value of this [Color](/imaging/python-net/aspose.imaging/color/) structure. |
+| c | int | r | Gets the cyan component value of this [Color](/imaging/python-net/aspose.imaging/color/) structure. |
 | empty [static] | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/) | r | Gets the empty. |
 | is_empty | bool | r | Gets a value indicating whether this [Color](/imaging/python-net/aspose.imaging/color/) structure is uninitialized. |
-| k | System.Byte | r | Gets the black component value of this [Color](/imaging/python-net/aspose.imaging/color/) structure. |
-| m | System.Byte | r | Gets the magenta component value of this [Color](/imaging/python-net/aspose.imaging/color/) structure. |
-| y | System.Byte | r | Gets the yellow component value of this [Color](/imaging/python-net/aspose.imaging/color/) structure. |
+| k | int | r | Gets the black component value of this [Color](/imaging/python-net/aspose.imaging/color/) structure. |
+| m | int | r | Gets the magenta component value of this [Color](/imaging/python-net/aspose.imaging/color/) structure. |
+| y | int | r | Gets the yellow component value of this [Color](/imaging/python-net/aspose.imaging/color/) structure. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -94,7 +94,7 @@ The conversion from CMYKColor to 32-bit ARGB Color using icc conversion  with de
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The pixels of CMYKColor type in CMYK format. |
+| cmyk_pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The pixels of CMYKColor type in CMYK format. |
 
 **Returns**
 
@@ -144,7 +144,7 @@ The conversion from 32-bit ARGB color to CMYKColor.<br/>            This method 
 
 | Type | Description |
 | :- | :- |
-| [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/). |
+| [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/). |
 
 
 ### Method: to_cmyk_color(argb_pixel)  [static] {#to_cmyk_color_argb_pixel_5}
@@ -188,7 +188,7 @@ The conversion from 32-bit ARGB color to CMYKColor.<br/>            This method 
 
 | Type | Description |
 | :- | :- |
-| [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/). |
+| [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/). |
 
 
 ### Method: to_color(cmyk_pixel)  [static] {#to_color_cmyk_pixel_7}
@@ -226,13 +226,13 @@ The conversion from CMYKColor to Color using icc conversion  with default profil
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The pixels of CMYKColor type in CMYK format. |
+| cmyk_pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The pixels of CMYKColor type in CMYK format. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The array of the ARGB colors. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The array of the ARGB colors. |
 
 
 ### Method: to_color_icc(cmyk_pixel)  [static] {#to_color_icc_cmyk_pixel_9}
@@ -294,13 +294,13 @@ The conversion from CMYKColor to Color using icc conversion with default profile
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The pixels of CMYKColor type in CMYK format. |
+| cmyk_pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The pixels of CMYKColor type in CMYK format. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The [Color[]](/imaging/python-net/aspose.imaging/color/). |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The [Color[]](/imaging/python-net/aspose.imaging/color/). |
 
 
 ### Method: to_color_icc(cmyk_pixels, cmyk_icc_stream, rgb_icc_stream)  [static] {#to_color_icc_cmyk_pixels_cmyk_icc_stream_rgb_icc_stream_12}
@@ -316,7 +316,7 @@ The conversion from CMYKColor to Color using icc conversion.<br/>            Thi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The pixels of CMYKColor type in CMYK format. |
+| cmyk_pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The pixels of CMYKColor type in CMYK format. |
 | cmyk_icc_stream | _io.BufferedRandom | The stream containing icc cmyk profile. |
 | rgb_icc_stream | _io.BufferedRandom | The stream containing icc rgb profile. |
 
@@ -324,7 +324,7 @@ The conversion from CMYKColor to Color using icc conversion.<br/>            Thi
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The [Color[]](/imaging/python-net/aspose.imaging/color/). |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The [Color[]](/imaging/python-net/aspose.imaging/color/). |
 
 
 ### Method: to_color_with_def_icc(cmyk_pixels)  [static] {#to_color_with_def_icc_cmyk_pixels_13}
@@ -386,13 +386,13 @@ The conversion from CMYKColor to Color using icc conversion  with default profil
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The pixels of CMYKColor type in CMYK format. |
+| cmyk_pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The pixels of CMYKColor type in CMYK format. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The array of the ARGB colors. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The array of the ARGB colors. |
 
 
 ### Method: to_colors_with_def_icc(cmyk_pixels)  [static] {#to_colors_with_def_icc_cmyk_pixels_16}
@@ -408,13 +408,13 @@ The conversion from CMYKColor to Color using icc conversion with default profile
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The pixels of CMYKColor type in CMYK format. |
+| cmyk_pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The pixels of CMYKColor type in CMYK format. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The [Color[]](/imaging/python-net/aspose.imaging/color/). |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The [Color[]](/imaging/python-net/aspose.imaging/color/). |
 
 
 ### Method: to_colors_with_icc(cmyk_pixels, cmyk_icc_stream, rgb_icc_stream)  [static] {#to_colors_with_icc_cmyk_pixels_cmyk_icc_stream_rgb_icc_stream_17}
@@ -430,7 +430,7 @@ The conversion from CMYKColor to Color using icc conversion.<br/>            Thi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The pixels of CMYKColor type in CMYK format. |
+| cmyk_pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The pixels of CMYKColor type in CMYK format. |
 | cmyk_icc_stream | _io.BufferedRandom | The stream containing icc cmyk profile. |
 | rgb_icc_stream | _io.BufferedRandom | The stream containing icc rgb profile. |
 
@@ -438,7 +438,7 @@ The conversion from CMYKColor to Color using icc conversion.<br/>            Thi
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The [Color[]](/imaging/python-net/aspose.imaging/color/). |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The [Color[]](/imaging/python-net/aspose.imaging/color/). |
 
 
 ### Method: to_value() {#to_value__18}

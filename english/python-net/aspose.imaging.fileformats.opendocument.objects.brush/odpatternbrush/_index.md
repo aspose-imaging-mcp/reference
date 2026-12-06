@@ -21,7 +21,7 @@ url: /python-net/aspose.imaging.fileformats.opendocument.objects.brush/odpattern
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | brush_style | [OdBrushStyle](/imaging/python-net/aspose.imaging.fileformats.opendocument.objects.brush/odbrushstyle/) | r | Gets the style. |
-| pattern | System.Byte | r/w | Gets or sets the pattern. |
+| pattern | int[] | r/w | Gets or sets the pattern. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -50,6 +50,6 @@ Clone this instance.
 
 | Type | Description |
 | :- | :- |
-| System.Object | The return new instance of source brush |
+| object | The return new instance of source brush |
 
 

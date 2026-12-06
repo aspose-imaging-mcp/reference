@@ -1,7 +1,7 @@
 ---
 title: CacheType Enumeration
 type: docs
-weight: 9240
+weight: 9340
 url: /python-net/aspose.imaging/cachetype/
 ---
 

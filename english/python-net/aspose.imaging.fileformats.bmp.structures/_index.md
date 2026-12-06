@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.bmp.structures
 type: docs
-weight: 150
+weight: 170
 url: /python-net/aspose.imaging.fileformats.bmp.structures/
 ---
 

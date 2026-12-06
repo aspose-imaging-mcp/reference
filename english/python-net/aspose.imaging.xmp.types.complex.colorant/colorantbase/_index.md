@@ -41,7 +41,7 @@ Clones this instance.
 
 | Type | Description |
 | :- | :- |
-| System.Object | A shallow clone. |
+| object | A shallow clone. |
 
 
 ### Method: get_xmp_representation() {#get_xmp_representation__2}

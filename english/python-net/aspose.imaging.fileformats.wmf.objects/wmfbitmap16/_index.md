@@ -20,10 +20,10 @@ url: /python-net/aspose.imaging.fileformats.wmf.objects/wmfbitmap16/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bits | System.Byte | r/w | Gets or sets the bits. |
-| bits_pixel | System.Byte | r/w | Gets or sets the bits pixel. |
+| bits | int[] | r/w | Gets or sets the bits. |
+| bits_pixel | int | r/w | Gets or sets the bits pixel. |
 | height | int | r/w | Gets or sets the height. |
-| planes | System.Byte | r/w | Gets or sets the planes. |
+| planes | int | r/w | Gets or sets the planes. |
 | type | int | r/w | Gets or sets the type. |
 | width | int | r/w | Gets or sets the width. |
 | width_bytes | int | r/w | Gets or sets the width bytes. |

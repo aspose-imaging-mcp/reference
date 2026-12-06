@@ -23,7 +23,7 @@ url: /python-net/aspose.imaging.fileformats.cdr.objects/cdroutline/
 | aangle | float | r/w | Gets or sets the angle. |
 | caps_type | int | r/w | Gets or sets the type of the caps. |
 | color | [CdrColor](/imaging/python-net/aspose.imaging.fileformats.cdr.types/cdrcolor/) | r/w | Gets or sets the color. |
-| dash_array | System.Collections.Generic.List`1[[System.Int32]] | r/w | Gets or sets the dash array. |
+| dash_array | list[int] | r/w | Gets or sets the dash array. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | document | [CdrDocument](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrdocument/) | r/w | Gets or sets the document. |
 | end_marker_id | int | r/w | Gets or sets the end marker identifier. |

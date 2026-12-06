@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.avif
 type: docs
-weight: 120
+weight: 140
 url: /python-net/aspose.imaging.fileformats.avif/
 ---
 

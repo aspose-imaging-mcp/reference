@@ -1,7 +1,7 @@
 ---
 title: HotkeyPrefix Enumeration
 type: docs
-weight: 10710
+weight: 10810
 url: /python-net/aspose.imaging/hotkeyprefix/
 ---
 

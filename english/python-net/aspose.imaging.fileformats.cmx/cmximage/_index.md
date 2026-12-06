@@ -41,7 +41,7 @@ url: /python-net/aspose.imaging.fileformats.cmx/cmximage/
 | is_indexed | bool | r | Gets a value indicating whether the image has indexed pixel type and uses a color palette. |
 | metadata | [ImageMetadata](/imaging/python-net/aspose.imaging.metadata/imagemetadata/) | r | Gets the image metadata. |
 | page_count | int | r | Retrieve the total page count of the image with this intuitive property.<br/>            Ideal for developers seeking to manage multi-page images dynamically,<br/>            ensuring efficient navigation and manipulation of image content. |
-| [pages](#pages1) | [Image[]](/imaging/python-net/aspose.imaging/image/) | r | Retrieve the pages of the image seamlessly with this intuitive property.<br/>            Ideal for developers seeking to access and manipulate individual pages<br/>            within multi-page images, ensuring efficient navigation and processing. |
+| [pages](#pages1) | [Image](/imaging/python-net/aspose.imaging/image/)[] | r | Retrieve the pages of the image seamlessly with this intuitive property.<br/>            Ideal for developers seeking to access and manipulate individual pages<br/>            within multi-page images, ensuring efficient navigation and processing. |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
 | size | [Size](/imaging/python-net/aspose.imaging/size/) | r | Gets the object size. |
 | size_f | [SizeF](/imaging/python-net/aspose.imaging/sizef/) | r | Gets the object size, in inches. |
@@ -149,7 +149,7 @@ Retrieve the pages of the image seamlessly with this intuitive property.<br/>   
 
 **See also:**
 
-**[Example # 1](#example_191)**: The following example shows how to cache all pages of a CMX image.
+**[Example # 1](#example_193)**: The following example shows how to cache all pages of a CMX image.
 
 
 ### Method: can_load(file_path)  [static] {#can_load_file_path_1}
@@ -439,7 +439,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -461,7 +461,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -575,7 +575,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -597,7 +597,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -653,7 +653,7 @@ Gets the default image options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -675,7 +675,7 @@ Gets the embedded images.
 
 | Type | Description |
 | :- | :- |
-| [EmbeddedImage[]](/imaging/python-net/aspose.imaging/embeddedimage/) | Array of images |
+| [EmbeddedImage](/imaging/python-net/aspose.imaging/embeddedimage/)[] | Array of images |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_25}
@@ -1526,7 +1526,7 @@ Tries to set a _metadata_ instance, if this [Image](/imaging/python-net/aspose.i
 
 
 ## **Examples**
-### The following example shows how to cache all pages of a CMX image. {#example_191}
+### The following example shows how to cache all pages of a CMX image. {#example_193}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image

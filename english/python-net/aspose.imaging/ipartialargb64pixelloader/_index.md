@@ -1,7 +1,7 @@
 ---
 title: IPartialArgb64PixelLoader Class
 type: docs
-weight: 5530
+weight: 5570
 url: /python-net/aspose.imaging/ipartialargb64pixelloader/
 ---
 

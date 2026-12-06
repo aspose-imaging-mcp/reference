@@ -18,7 +18,7 @@ url: /python-net/aspose.imaging.fileformats.cdr.types/cdrimagefill/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| flags | System.Byte | r/w | Gets or sets the flags. |
+| flags | int | r/w | Gets or sets the flags. |
 | height | float | r/w | Gets or sets the height. |
 | id | int | r/w | Gets or sets the identifier. |
 | is_relative | bool | r/w | Gets or sets a value indicating whether this instance is relative. |
@@ -48,5 +48,5 @@ Initializes a new instance of the [CdrImageFill](/imaging/python-net/aspose.imag
 | x_offset | float | The x offset. |
 | y_offset | float | The y offset. |
 | rcp_offset | float | The RPC offset. |
-| flags | System.Byte | The flags. |
+| flags | int | The flags. |
 

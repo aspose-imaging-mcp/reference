@@ -18,7 +18,7 @@ url: /python-net/aspose.imaging.fileformats.cmx.objectmodel.styles/cmximagefill/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| images | [CmxRasterImage[]](/imaging/python-net/aspose.imaging.fileformats.cmx.objectmodel.specs/cmxrasterimage/) | r/w | Gets or sets the images. |
+| images | [CmxRasterImage](/imaging/python-net/aspose.imaging.fileformats.cmx.objectmodel.specs/cmxrasterimage/)[] | r/w | Gets or sets the images. |
 | is_relative | bool | r/w | Gets or sets a value indicating whether patterns size values is relative. |
 | offset_type | [TileOffsetTypes](/imaging/python-net/aspose.imaging.fileformats.cmx.objectmodel.enums/tileoffsettypes/) | r/w | Gets or sets the type of the offset between adjacent tiles. |
 | pattern_height | float | r/w | Gets or sets the height of the pattern.<br/>            Uses common document distance measure unit in case if [CmxImageFill.is_relative](/imaging/python-net/aspose.imaging.fileformats.cmx.objectmodel.styles/cmximagefill/) is <c>false</c>,<br/>            otherwise has the dimension of the image pixel height fraction. |

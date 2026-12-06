@@ -1,7 +1,7 @@
 ---
 title: RectangleF Class
 type: docs
-weight: 7150
+weight: 7240
 url: /python-net/aspose.imaging/rectanglef/
 ---
 

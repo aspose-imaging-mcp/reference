@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.dng
 type: docs
-weight: 320
+weight: 340
 url: /python-net/aspose.imaging.fileformats.dng/
 ---
 

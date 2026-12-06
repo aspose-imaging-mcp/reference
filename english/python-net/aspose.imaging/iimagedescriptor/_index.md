@@ -1,7 +1,7 @@
 ---
 title: IImageDescriptor Class
 type: docs
-weight: 5330
+weight: 5370
 url: /python-net/aspose.imaging/iimagedescriptor/
 ---
 

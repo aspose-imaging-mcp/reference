@@ -1,7 +1,7 @@
 ---
 title: ColorPalette Class
 type: docs
-weight: 1200
+weight: 1210
 url: /python-net/aspose.imaging/colorpalette/
 ---
 
@@ -24,7 +24,7 @@ url: /python-net/aspose.imaging/colorpalette/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | argb_32_entries | int[] | r | Gets an array of 32-bit ARGB structures. |
-| entries | [Color[]](/imaging/python-net/aspose.imaging/color/) | r | Gets an array of [Color](/imaging/python-net/aspose.imaging/color/) structures. |
+| entries | [Color](/imaging/python-net/aspose.imaging/color/)[] | r | Gets an array of [Color](/imaging/python-net/aspose.imaging/color/) structures. |
 | entries_count | int | r | Gets the entries count. |
 | is_compact_palette | bool | r | Gets or sets a value indicating whether compact palette is used. |
 ## **Methods**
@@ -87,7 +87,7 @@ Initializes a new instance of the [ColorPalette](/imaging/python-net/aspose.imag
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| entries | [Color[]](/imaging/python-net/aspose.imaging/color/) |  |
+| entries | [Color](/imaging/python-net/aspose.imaging/color/)[] |  |
 
 ### Constructor: ColorPalette(entries, is_compact_palette) {#ColorPalette_entries_is_compact_palette_4}
 
@@ -102,7 +102,7 @@ Initializes a new instance of the [ColorPalette](/imaging/python-net/aspose.imag
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| entries | [Color[]](/imaging/python-net/aspose.imaging/color/) |  |
+| entries | [Color](/imaging/python-net/aspose.imaging/color/)[] |  |
 | is_compact_palette | bool | Indicating whether compact it palette. |
 
 ### Method: copy_palette(color_palette)  [static] {#copy_palette_color_palette_1}
@@ -208,7 +208,7 @@ Initializes a new instance of the [ColorPalette](/imaging/python-net/aspose.imag
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| entries | [Color[]](/imaging/python-net/aspose.imaging/color/) | The color palette entries. |
+| entries | [Color](/imaging/python-net/aspose.imaging/color/)[] | The color palette entries. |
 
 **Returns**
 
@@ -230,7 +230,7 @@ Initializes a new instance of the [ColorPalette](/imaging/python-net/aspose.imag
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| entries | [Color[]](/imaging/python-net/aspose.imaging/color/) | The color palette entries. |
+| entries | [Color](/imaging/python-net/aspose.imaging/color/)[] | The color palette entries. |
 | is_compact_palette | bool | Indicating whether compact it palette. |
 
 **Returns**

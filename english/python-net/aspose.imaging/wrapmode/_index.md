@@ -1,7 +1,7 @@
 ---
 title: WrapMode Enumeration
 type: docs
-weight: 11800
+weight: 11900
 url: /python-net/aspose.imaging/wrapmode/
 ---
 

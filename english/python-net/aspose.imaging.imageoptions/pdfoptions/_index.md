@@ -90,7 +90,7 @@ Tries to set a _metadata_ instance, if this [Image](/imaging/python-net/aspose.i
 
 
 ## **Examples**
-### The following example shows how to convert a multipage vector image to PDF format in general way without referencing to a particular image type. {#example_204}
+### The following example shows how to convert a multipage vector image to PDF format in general way without referencing to a particular image type. {#example_206}
 ``` python
 from os.path import join as path_join
 import aspose.pycore as aspycore

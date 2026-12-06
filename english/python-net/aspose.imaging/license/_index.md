@@ -1,7 +1,7 @@
 ---
 title: License Class
 type: docs
-weight: 5970
+weight: 6030
 url: /python-net/aspose.imaging/license/
 ---
 

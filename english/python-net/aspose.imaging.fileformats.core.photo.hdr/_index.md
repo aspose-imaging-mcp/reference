@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.core.photo.hdr
 type: docs
-weight: 280
+weight: 300
 url: /python-net/aspose.imaging.fileformats.core.photo.hdr/
 ---
 

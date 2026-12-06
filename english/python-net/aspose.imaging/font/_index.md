@@ -1,7 +1,7 @@
 ---
 title: Font Class
 type: docs
-weight: 4850
+weight: 4860
 url: /python-net/aspose.imaging/font/
 ---
 

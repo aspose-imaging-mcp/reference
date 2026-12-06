@@ -1,7 +1,7 @@
 ---
 title: FontStyle Enumeration
 type: docs
-weight: 10660
+weight: 10760
 url: /python-net/aspose.imaging/fontstyle/
 ---
 

@@ -74,7 +74,7 @@ Creates a MemoryStream with a given array inside.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| array | System.Byte | The array for wrapping. |
+| array | int[] | The array for wrapping. |
 
 **Returns**
 
@@ -125,7 +125,7 @@ Reads a string.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | string |
+| int[] | string |
 
 
 ### Method: read_utf_8_string(stream, length)  [static] {#read_utf_8_string_stream_length_6}

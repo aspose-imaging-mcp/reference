@@ -1,7 +1,7 @@
 ---
 title: CustomLineCap Class
 type: docs
-weight: 1370
+weight: 1380
 url: /python-net/aspose.imaging/customlinecap/
 ---
 
@@ -97,8 +97,8 @@ Gets the caps used to start and end lines that make up this custom cap.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| start_cap | [LineCap[]](/imaging/python-net/aspose.imaging/linecap/) | The [LineCap](/imaging/python-net/aspose.imaging/linecap/) enumeration used at the beginning of a line within this cap. |
-| end_cap | [LineCap[]](/imaging/python-net/aspose.imaging/linecap/) | The [LineCap](/imaging/python-net/aspose.imaging/linecap/) enumeration used at the end of a line within this cap. |
+| start_cap | [LineCap](/imaging/python-net/aspose.imaging/linecap/)[] | The [LineCap](/imaging/python-net/aspose.imaging/linecap/) enumeration used at the beginning of a line within this cap. |
+| end_cap | [LineCap](/imaging/python-net/aspose.imaging/linecap/)[] | The [LineCap](/imaging/python-net/aspose.imaging/linecap/) enumeration used at the end of a line within this cap. |
 
 ### Method: set_stroke_caps(start_cap, end_cap) {#set_stroke_caps_start_cap_end_cap_2}
 

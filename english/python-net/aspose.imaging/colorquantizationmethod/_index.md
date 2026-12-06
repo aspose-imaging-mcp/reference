@@ -1,7 +1,7 @@
 ---
 title: ColorQuantizationMethod Enumeration
 type: docs
-weight: 9390
+weight: 9490
 url: /python-net/aspose.imaging/colorquantizationmethod/
 ---
 

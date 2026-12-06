@@ -33,7 +33,7 @@ url: /python-net/aspose.imaging.fileformats.tiff/tiffimage/
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | exif_data | [ExifData](/imaging/python-net/aspose.imaging.exif/exifdata/) | r/w | Gets or sets Exif instance. |
 | file_format | [FileFormat](/imaging/python-net/aspose.imaging/fileformat/) | r | Retrieve the file format value associated with the image. This property serves as<br/>            a critical aspect of image metadata retrieval, allowing software applications to<br/>            identify and interpret the format of the image data efficiently. |
-| frames | [TiffFrame[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/) | r | Retrieve an array of [TiffFrame](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/) instances, enabling comprehensive<br/>            access and manipulation of individual frames within the TIFF image. Harness the<br/>            power of this array to streamline image processing workflows, ensuring precise<br/>            control and optimization of visual content. |
+| frames | [TiffFrame](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/)[] | r | Retrieve an array of [TiffFrame](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/) instances, enabling comprehensive<br/>            access and manipulation of individual frames within the TIFF image. Harness the<br/>            power of this array to streamline image processing workflows, ensuring precise<br/>            control and optimization of visual content. |
 | [has_alpha](#has_alpha1) | bool | r | Determine whether the image has an alpha channel, providing crucial information<br/>            for rendering and compositing operations. Integrate this feature to optimize<br/>            visual processing workflows, ensuring accurate representation and manipulation of<br/>            transparent elements. |
 | has_background_color | bool | r/w | Gets or sets a value indicating whether image has background color. |
 | has_transparent_color | bool | r/w | Gets a value indicating whether the image has a transparent color. |
@@ -46,7 +46,7 @@ url: /python-net/aspose.imaging.fileformats.tiff/tiffimage/
 | is_raw_data_available | bool | r | Gets a value indicating whether raw data loading is supported. |
 | metadata | [ImageMetadata](/imaging/python-net/aspose.imaging.metadata/imagemetadata/) | r | Gets or sets XMP data from frame. |
 | page_count | int | r | Retrieve the total count of pages within the specified document, facilitating<br/>            efficient navigation and management of multi-page content. Incorporate this<br/>            functionality to enhance user experience, enabling seamless access to<br/>            comprehensive document structures. |
-| pages | [Image[]](/imaging/python-net/aspose.imaging/image/) | r | Access the pages of the document seamlessly, enabling dynamic navigation and<br/>            manipulation within the content structure. Empower your application with efficient<br/>            access to individual pages, facilitating streamlined document processing and<br/>            enhanced user interaction. |
+| pages | [Image](/imaging/python-net/aspose.imaging/image/)[] | r | Access the pages of the document seamlessly, enabling dynamic navigation and<br/>            manipulation within the content structure. Empower your application with efficient<br/>            access to individual pages, facilitating streamlined document processing and<br/>            enhanced user interaction. |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
 | premultiply_components | bool | r/w | Indicate if components necessitate premultiplication, ensuring efficient handling<br/>            of visual elements. Enhance rendering processes by toggling this property,<br/>            streamlining graphic workflows for optimized performance. |
 | raw_custom_color_converter | [IColorConverter](/imaging/python-net/aspose.imaging/icolorconverter/) | r/w | Gets or sets the custom color converter |
@@ -245,7 +245,7 @@ Create a new instance of the [TiffImage](/imaging/python-net/aspose.imaging.file
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| frames | [TiffFrame[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/) | The frames. |
+| frames | [TiffFrame](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/)[] | The frames. |
 
 ### Property: has_alpha {#has_alpha1}
 
@@ -253,7 +253,7 @@ Determine whether the image has an alpha channel, providing crucial information<
 
 **See also:**
 
-**[Example # 1](#example_123)**: The following example loads a TIFF image and prints information about raw dat...
+**[Example # 1](#example_125)**: The following example loads a TIFF image and prints information about raw dat...
 
 
 ### Method: add(image) {#add_image_1}
@@ -299,7 +299,7 @@ Integrate the array of frames seamlessly into the image, enriching its content a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| frames | [TiffFrame[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/) | The frames array to add |
+| frames | [TiffFrame](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/)[] | The frames array to add |
 
 ### Method: add_page(page) {#add_page_page_4}
 
@@ -334,7 +334,7 @@ Implement _brightness_ adjustment for the image, allowing the<br/>            mo
 
 **See also:**
 
-**[Example # 1](#example_133)**: The following example performs brightness correction of a TIFF image.
+**[Example # 1](#example_135)**: The following example performs brightness correction of a TIFF image.
 
 
 ### Method: adjust_contrast(contrast) {#adjust_contrast_contrast_6}
@@ -355,7 +355,7 @@ Enhance the contrast of the [Image](/imaging/python-net/aspose.imaging/image/) i
 
 **See also:**
 
-**[Example # 1](#example_134)**: The following example performs contrast correction of a TIFF image.
+**[Example # 1](#example_136)**: The following example performs contrast correction of a TIFF image.
 
 
 ### Method: adjust_gamma(gamma) {#adjust_gamma_gamma_7}
@@ -376,7 +376,7 @@ Apply gamma correction to the image, adjusting pixel intensities to achieve<br/>
 
 **See also:**
 
-**[Example # 1](#example_131)**: The following example performs gamma-correction of a TIFF image.
+**[Example # 1](#example_133)**: The following example performs gamma-correction of a TIFF image.
 
 
 ### Method: adjust_gamma(gamma_red, gamma_green, gamma_blue) {#adjust_gamma_gamma_red_gamma_green_gamma_blue_8}
@@ -399,7 +399,7 @@ Perform gamma correction on the image using individual coefficients for red,<br/
 
 **See also:**
 
-**[Example # 1](#example_132)**: The following example performs gamma-correction of a TIFF image applying diff...
+**[Example # 1](#example_134)**: The following example performs gamma-correction of a TIFF image applying diff...
 
 
 ### Method: analyze_percentage_digital_signature(password) {#analyze_percentage_digital_signature_password_9}
@@ -551,7 +551,7 @@ Implement binarization on the image employing Bradley's adaptive thresholding<br
 
 **See also:**
 
-**[Example # 1](#example_129)**: The following example binarizes a TIFF image with Bradley's adaptive threshol...
+**[Example # 1](#example_131)**: The following example binarizes a TIFF image with Bradley's adaptive threshol...
 
 
 ### Method: binarize_fixed(threshold) {#binarize_fixed_threshold_18}
@@ -567,12 +567,12 @@ Apply binarization to the image using a predefined threshold, converting it into
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| threshold | System.Byte | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of<br/>            255 will be assigned to it, 0 otherwise. |
+| threshold | int | Threshold value. If corresponding gray value of a pixel is greater than threshold, a value of<br/>            255 will be assigned to it, 0 otherwise. |
 
 
 **See also:**
 
-**[Example # 1](#example_127)**: The following example binarizes a TIFF image with the predefined threshold. B...
+**[Example # 1](#example_129)**: The following example binarizes a TIFF image with the predefined threshold. B...
 
 
 ### Method: blend(origin, overlay, overlay_alpha) {#blend_origin_overlay_overlay_alpha_19}
@@ -590,7 +590,7 @@ Blends this image instance with the _overlay_ image.
 | :- | :- | :- |
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: blend(origin, overlay, overlay_area, overlay_alpha) {#blend_origin_overlay_overlay_area_overlay_alpha_20}
 
@@ -608,7 +608,7 @@ Blends this image instance with the _overlay_ image.
 | origin | [Point](/imaging/python-net/aspose.imaging/point/) | The background image blending origin. |
 | overlay | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | The overlay image. |
 | overlay_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The overlay area. |
-| overlay_alpha | System.Byte | The overlay alpha. |
+| overlay_alpha | int | The overlay alpha. |
 
 ### Method: can_load(file_path)  [static] {#can_load_file_path_21}
 
@@ -897,7 +897,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -919,7 +919,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1056,7 +1056,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -1078,7 +1078,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -1123,7 +1123,7 @@ Initializes a new instance of the [TiffImage](/imaging/python-net/aspose.imaging
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| frames | [TiffFrame[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/) | The frames. |
+| frames | [TiffFrame](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffframe/)[] | The frames. |
 
 **Returns**
 
@@ -1153,7 +1153,7 @@ Perform cropping on the image by specifying shifts in the left, right, top, and<
 
 **See also:**
 
-**[Example # 1](#example_126)**: The following example crops a TIFF image. The cropping area is specified via ...
+**[Example # 1](#example_128)**: The following example crops a TIFF image. The cropping area is specified via ...
 
 
 ### Method: crop(rectangle) {#crop_rectangle_45}
@@ -1174,7 +1174,7 @@ Crop the image using a specified rectangular region, allowing precise selection 
 
 **See also:**
 
-**[Example # 1](#example_125)**: The following example crops a TIFF image. The cropping area is be specified v...
+**[Example # 1](#example_127)**: The following example crops a TIFF image. The cropping area is be specified v...
 
 
 ### Method: dither(dithering_method, bits_count) {#dither_dithering_method_bits_count_46}
@@ -1213,7 +1213,7 @@ Execute dithering on the current image to enhance its visual quality and reduce<
 
 **See also:**
 
-**[Example # 1](#example_124)**: The following example loads a TIFF image and performs threshold and floyd dit...
+**[Example # 1](#example_126)**: The following example loads a TIFF image and performs threshold and floyd dit...
 
 
 ### Method: embed_digital_signature(password) {#embed_digital_signature_password_48}
@@ -1305,7 +1305,7 @@ Gets the default options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -1367,7 +1367,7 @@ Gets the default raw data array.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The default raw data array. |
+| int[] | The default raw data array. |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_56}
@@ -1504,7 +1504,7 @@ Gets the datetime value the image was last modified.
 
 | Type | Description |
 | :- | :- |
-| System.DateTime | datetime or min date value in case the value is absent or a parsing error occured. |
+| datetime | datetime or min date value in case the value is absent or a parsing error occured. |
 
 
 ### Method: get_original_options() {#get_original_options__62}
@@ -1848,7 +1848,7 @@ Loads pixels in CMYK format.<br/>            This method is deprecated. Please u
 
 | Type | Description |
 | :- | :- |
-| [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The loaded CMYK pixels array. |
+| [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The loaded CMYK pixels array. |
 
 
 ### Method: load_partial_argb_32_pixels(rectangle, partial_pixel_loader) {#load_partial_argb_32_pixels_rectangle_partial_pixel_loader_78}
@@ -1918,7 +1918,7 @@ Loads pixels.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The loaded pixels array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The loaded pixels array. |
 
 
 ### Method: load_raw_data(rectangle, dest_image_bounds, raw_data_settings, raw_data_loader) {#load_raw_data_rectangle_dest_image_bounds_raw_data_settings_raw_data_loader_82}
@@ -2081,7 +2081,7 @@ Reads the whole scan line by the specified scan line index.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/imaging/python-net/aspose.imaging/color/) | The scan line pixel color values array. |
+| [Color](/imaging/python-net/aspose.imaging/color/)[] | The scan line pixel color values array. |
 
 
 ### Method: remove_frame(frame) {#remove_frame_frame_90}
@@ -2157,7 +2157,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_color(old_color, old_color_diff, new_color) {#replace_color_old_color_old_color_diff_new_color_94}
@@ -2174,7 +2174,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color | [Color](/imaging/python-net/aspose.imaging/color/) |  |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color | [Color](/imaging/python-net/aspose.imaging/color/) |  |
 
 ### Method: replace_color(old_color_argb, old_color_diff, new_color_argb) {#replace_color_old_color_argb_old_color_diff_new_color_argb_95}
@@ -2191,7 +2191,7 @@ Replaces one color to another with allowed difference and preserves original alp
 | Parameter | Type | Description |
 | :- | :- | :- |
 | old_color_argb | int | Old color ARGB value to be replaced. |
-| old_color_diff | System.Byte | Allowed difference in old color to be able to widen replaced color tone. |
+| old_color_diff | int | Allowed difference in old color to be able to widen replaced color tone. |
 | new_color_argb | int | New color ARGB value to replace old color with. |
 
 ### Method: replace_frame(index, new_frame) {#replace_frame_index_new_frame_96}
@@ -2300,7 +2300,7 @@ Adjust the size of the image based on specified settings, allowing for precise<b
 
 **See also:**
 
-**[Example # 1](#example_137)**: This example loads a TIFF image and resizes it using various resizing settings.
+**[Example # 1](#example_139)**: This example loads a TIFF image and resizes it using various resizing settings.
 
 
 ### Method: resize_by_settings(new_width, new_height, settings) {#resize_by_settings_new_width_new_height_settings_102}
@@ -2530,7 +2530,7 @@ Perform rotation, flipping, or a combination of both operations exclusively on t
 
 **See also:**
 
-**[Example # 1](#example_122)**: This example loads a TIFF image, rotates it by 90 degrees clockwise and optio...
+**[Example # 1](#example_124)**: This example loads a TIFF image, rotates it by 90 degrees clockwise and optio...
 
 
 ### Method: rotate_flip_all(rotate_flip) {#rotate_flip_all_rotate_flip_116}
@@ -2706,7 +2706,7 @@ Saves the pixels.<br/>            This method is deprecated. Please use more eff
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle to save pixels to. |
-| pixels | [CmykColor[]](/imaging/python-net/aspose.imaging/cmykcolor/) | The CMYK pixels array. |
+| pixels | [CmykColor](/imaging/python-net/aspose.imaging/cmykcolor/)[] | The CMYK pixels array. |
 
 ### Method: save_pixels(rectangle, pixels) {#save_pixels_rectangle_pixels_127}
 
@@ -2722,7 +2722,7 @@ Saves the pixels internal main.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The rectangle. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The pixels. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The pixels. |
 
 ### Method: save_raw_data(data, data_offset, rectangle, raw_data_settings) {#save_raw_data_data_data_offset_rectangle_raw_data_settings_128}
 
@@ -2737,7 +2737,7 @@ Saves the raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The raw data. |
+| data | int[] | The raw data. |
 | data_offset | int | The starting raw data offset. |
 | rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The raw data rectangle. |
 | raw_data_settings | [RawDataSettings](/imaging/python-net/aspose.imaging/rawdatasettings/) | The raw data settings the data is in. |
@@ -2941,10 +2941,10 @@ Writes the whole scan line to the specified scan line index.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | scan_line_index | int | Zero based index of the scan line. |
-| pixels | [Color[]](/imaging/python-net/aspose.imaging/color/) | The pixel colors array to write. |
+| pixels | [Color](/imaging/python-net/aspose.imaging/color/)[] | The pixel colors array to write. |
 
 ## **Examples**
-### This example loads a TIFF image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_122}
+### This example loads a TIFF image, rotates it by 90 degrees clockwise and optionally flips the image horizontally and(or) vertically. {#example_124}
 ``` python
 
 from os.path import join
@@ -2964,7 +2964,7 @@ for rotate_flip_type in rotate_flip_types:
 
 ```
 
-### The following example loads a TIFF image and prints information about raw data format and alpha channel. {#example_123}
+### The following example loads a TIFF image and prints information about raw data format and alpha channel. {#example_125}
 ``` python
 
 import aspose.pycore as aspycore
@@ -2992,7 +2992,7 @@ with Image.load(file_name) as image:
 
 ```
 
-### The following example loads a TIFF image and performs threshold and floyd dithering using different palette depth. {#example_124}
+### The following example loads a TIFF image and performs threshold and floyd dithering using different palette depth. {#example_126}
 ``` python
 
 from os.path import join as path_join
@@ -3021,7 +3021,7 @@ with Image.load(path_join(dir_, "sample.tif")) as image:
 
 ```
 
-### The following example crops a TIFF image. The cropping area is be specified via aspose.imaging.Rectangle. {#example_125}
+### The following example crops a TIFF image. The cropping area is be specified via aspose.imaging.Rectangle. {#example_127}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image, Rectangle
@@ -3042,7 +3042,7 @@ with Image.load(join(dir_, "sample.tif")) as image:
 
 ```
 
-### The following example crops a TIFF image. The cropping area is specified via Left, Top, Right, Bottom margins. {#example_126}
+### The following example crops a TIFF image. The cropping area is specified via Left, Top, Right, Bottom margins. {#example_128}
 ``` python
 from os.path import join
 import aspose.pycore as aspycore
@@ -3063,7 +3063,7 @@ with Image.load(join(dir_, "sample.tif")) as image:
 
 ```
 
-### The following example binarizes a TIFF image with the predefined threshold. Binarized images contain only 2 colors - black and white. {#example_127}
+### The following example binarizes a TIFF image with the predefined threshold. Binarized images contain only 2 colors - black and white. {#example_129}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3083,7 +3083,7 @@ with Image.load(join(dir_, "sample.tif")) as image:
 
 ```
 
-### The following example binarizes a TIFF image with Bradley's adaptive thresholding algorithm with the specified window size. Binarized images contain only 2 colors - black and white. {#example_129}
+### The following example binarizes a TIFF image with Bradley's adaptive thresholding algorithm with the specified window size. Binarized images contain only 2 colors - black and white. {#example_131}
 ``` python
 from os.path import join
 import aspose.pycore as aspycore
@@ -3101,7 +3101,7 @@ with Image.load(join(dir_, "sample.tif")) as image:
 
 ```
 
-### The following example performs gamma-correction of a TIFF image. {#example_131}
+### The following example performs gamma-correction of a TIFF image. {#example_133}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image
@@ -3119,7 +3119,7 @@ with Image.load(join(dir_, "sample.tif")) as image:
 
 ```
 
-### The following example performs gamma-correction of a TIFF image applying different coefficients for color components. {#example_132}
+### The following example performs gamma-correction of a TIFF image applying different coefficients for color components. {#example_134}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3138,7 +3138,7 @@ with Image.load(join(dir_, "sample.tif")) as image:
 
 ```
 
-### The following example performs brightness correction of a TIFF image. {#example_133}
+### The following example performs brightness correction of a TIFF image. {#example_135}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3157,7 +3157,7 @@ with Image.load(join(dir_, "sample.tif")) as image:
 
 ```
 
-### The following example performs contrast correction of a TIFF image. {#example_134}
+### The following example performs contrast correction of a TIFF image. {#example_136}
 ``` python
 
 import aspose.pycore as aspycore
@@ -3176,7 +3176,7 @@ with Image.load(join(dir_, "sample.tif")) as image:
 
 ```
 
-### This example loads a TIFF image and resizes it using various resizing settings. {#example_137}
+### This example loads a TIFF image and resizes it using various resizing settings. {#example_139}
 ``` python
 
 from os.path import join as path_join
@@ -3208,7 +3208,7 @@ with Image.load(path_join(dir_, "sample.tif")) as image:
 
 ```
 
-### Create Graphics Path from Path Resources in TIFF image. {#example_226}
+### Create Graphics Path from Path Resources in TIFF image. {#example_228}
 ``` python
 
 import aspose.pycore as aspycore

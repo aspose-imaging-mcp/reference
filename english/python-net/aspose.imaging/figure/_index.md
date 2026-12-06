@@ -1,7 +1,7 @@
 ---
 title: Figure Class
 type: docs
-weight: 4790
+weight: 4800
 url: /python-net/aspose.imaging/figure/
 ---
 
@@ -22,8 +22,8 @@ url: /python-net/aspose.imaging/figure/
 | :- | :- | :- | :- |
 | bounds | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | r | Gets or sets the object's bounds. |
 | is_closed | bool | r/w | Gets or sets a value indicating whether this figure is closed. A closed figure will make a difference only in case where<br/>            the first and the last figure's shapes are continuous shapes. In such case the first point of the first shape will be<br/>            connected by a straight line from the last point of the last shape. |
-| segments | [ShapeSegment[]](/imaging/python-net/aspose.imaging/shapesegment/) | r | Gets the whole figure segments. |
-| shapes | [Shape[]](/imaging/python-net/aspose.imaging/shape/) | r | Gets the shapes. |
+| segments | [ShapeSegment](/imaging/python-net/aspose.imaging/shapesegment/)[] | r | Gets the whole figure segments. |
+| shapes | [Shape](/imaging/python-net/aspose.imaging/shape/)[] | r | Gets the shapes. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -82,7 +82,7 @@ Adds a range of shapes to the figure.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| shapes | [Shape[]](/imaging/python-net/aspose.imaging/shape/) | The shapes to add. |
+| shapes | [Shape](/imaging/python-net/aspose.imaging/shape/)[] | The shapes to add. |
 
 ### Method: get_bounds(matrix) {#get_bounds_matrix_3}
 
@@ -157,7 +157,7 @@ Removes a range of shapes from the figure.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| shapes | [Shape[]](/imaging/python-net/aspose.imaging/shape/) | The shapes range to remove. |
+| shapes | [Shape](/imaging/python-net/aspose.imaging/shape/)[] | The shapes range to remove. |
 
 ### Method: transform(transform) {#transform_transform_7}
 

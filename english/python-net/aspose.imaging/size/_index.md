@@ -1,7 +1,7 @@
 ---
 title: Size Class
 type: docs
-weight: 7300
+weight: 7400
 url: /python-net/aspose.imaging/size/
 ---
 

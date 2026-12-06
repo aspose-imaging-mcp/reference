@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.emf.emf.objects
 type: docs
-weight: 390
+weight: 410
 url: /python-net/aspose.imaging.fileformats.emf.emf.objects/
 ---
 

@@ -21,7 +21,7 @@ url: /python-net/aspose.imaging.fileformats.tiff.filemanagement.bigtiff/bigtiffw
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | position | int | r/w | Gets or sets the stream position. |
-| sync_root | System.Object | r | Gets an object that can be used to synchronize access to the synchronized resource. |
+| sync_root | object | r | Gets an object that can be used to synchronize access to the synchronized resource. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -104,7 +104,7 @@ Writes BigTiff offset.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The stream position. |
+| data | int[] | The stream position. |
 
 ### Method: write(data) {#write_data_2}
 
@@ -209,7 +209,7 @@ Writes BigTiff offset.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | The stream position. |
+| data | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | The stream position. |
 
 ### Method: write(data) {#write_data_9}
 
@@ -224,7 +224,7 @@ Writes BigTiff offset.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | [TiffSRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffsrational/) | The stream position. |
+| data | [TiffSRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffsrational/)[] | The stream position. |
 
 ### Method: write(data) {#write_data_10}
 
@@ -239,7 +239,7 @@ Writes BigTiff offset.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.SByte | The stream position. |
+| data | int | The stream position. |
 
 ### Method: write(data) {#write_data_11}
 
@@ -254,7 +254,7 @@ Writes BigTiff offset.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.SByte | The stream position. |
+| data | int[] | The stream position. |
 
 ### Method: write(data) {#write_data_12}
 
@@ -329,7 +329,7 @@ Writes BigTiff offset.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The stream position. |
+| data | int | The stream position. |
 
 ### Method: write(data) {#write_data_17}
 
@@ -464,7 +464,7 @@ Writes the specified data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The data to write. |
+| data | int[] | The data to write. |
 | offset | int | The data offset. |
 | data_length | int | Length of the data to writer. |
 
@@ -481,7 +481,7 @@ Writes the specified data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The data to write. |
+| data | int | The data to write. |
 
 ### Method: write_bytes(data) {#write_bytes_data_27}
 
@@ -496,7 +496,7 @@ Writes the specified data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The data to write. |
+| data | int[] | The data to write. |
 
 ### Method: write_double(data) {#write_double_data_28}
 
@@ -646,7 +646,7 @@ Writes an array of unsigned rational values to the stream.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | The array to write. |
+| data | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | The array to write. |
 
 ### Method: write_s_byte(data) {#write_s_byte_data_38}
 
@@ -661,7 +661,7 @@ Writes a single signed byte value to the stream.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.SByte | The value to write. |
+| data | int | The value to write. |
 
 ### Method: write_s_bytes(data) {#write_s_bytes_data_39}
 
@@ -676,7 +676,7 @@ Writes an array of signed byte values to the stream.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.SByte | The array to write. |
+| data | int[] | The array to write. |
 
 ### Method: write_s_rational(data) {#write_s_rational_data_40}
 
@@ -706,7 +706,7 @@ Writes an array of signed rational values to the stream.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | [TiffSRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffsrational/) | The array to write. |
+| data | [TiffSRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffsrational/)[] | The array to write. |
 
 ### Method: write_short(data) {#write_short_data_42}
 

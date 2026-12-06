@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.tga
 type: docs
-weight: 670
+weight: 690
 url: /python-net/aspose.imaging.fileformats.tga/
 ---
 

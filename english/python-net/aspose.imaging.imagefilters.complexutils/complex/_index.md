@@ -145,7 +145,7 @@ Adds _a_ and _b_.
 | :- | :- | :- |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
 | b | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The b complex. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: add(a, s)  [static] {#add_a_s_3}
 
@@ -185,7 +185,7 @@ Adds _a_ and _s_.
 | :- | :- | :- |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
 | s | float | The s value. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: approx_equal(a, b)  [static] {#approx_equal_a_b_5}
 
@@ -310,7 +310,7 @@ Divides _a_ by _b_.
 | :- | :- | :- |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
 | b | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The b complex. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: divide(a, s)  [static] {#divide_a_s_11}
 
@@ -350,7 +350,7 @@ Divides _a_ by _s_.
 | :- | :- | :- |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
 | s | float | The s value. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: divide(s, a)  [static] {#divide_s_a_13}
 
@@ -390,7 +390,7 @@ Divides _s_ by _a_.
 | :- | :- | :- |
 | s | float | The s value. |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: exp(a)  [static] {#exp_a_15}
 
@@ -474,7 +474,7 @@ Multiplies _a_ by _b_.
 | :- | :- | :- |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
 | b | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The b complex. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: multiply(a, s)  [static] {#multiply_a_s_19}
 
@@ -514,7 +514,7 @@ Multiplies _a_ by _s_.
 | :- | :- | :- |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
 | s | float | The s value. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: negate(a)  [static] {#negate_a_21}
 
@@ -642,7 +642,7 @@ Subtracts _b_ from _a_.
 | :- | :- | :- |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
 | b | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The b complex. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: subtract(a, s)  [static] {#subtract_a_s_27}
 
@@ -682,7 +682,7 @@ Subtracts _s_ from _a_.
 | :- | :- | :- |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
 | s | float | The s value. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: subtract(s, a)  [static] {#subtract_s_a_29}
 
@@ -722,7 +722,7 @@ Subtracts _a_ from _s_.
 | :- | :- | :- |
 | s | float | The s value. |
 | a | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The a complex. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 ### Method: tan(a)  [static] {#tan_a_31}
 
@@ -760,7 +760,7 @@ Tries to parse the specified _s_ into a [Complex](/imaging/python-net/aspose.ima
 | Parameter | Type | Description |
 | :- | :- | :- |
 | s | string | The s value. |
-| result | [Complex[]](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/) | The result. |
+| result | [Complex](/imaging/python-net/aspose.imaging.imagefilters.complexutils/complex/)[] | The result. |
 
 **Returns**
 

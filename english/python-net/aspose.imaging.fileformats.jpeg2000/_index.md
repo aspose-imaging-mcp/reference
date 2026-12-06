@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.jpeg2000
 type: docs
-weight: 540
+weight: 560
 url: /python-net/aspose.imaging.fileformats.jpeg2000/
 ---
 

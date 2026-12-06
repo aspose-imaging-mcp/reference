@@ -21,24 +21,24 @@ url: /python-net/aspose.imaging.imageoptions/gifoptions/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| alpha_threshold | System.Byte | r/w | Gets or sets the alpha threshold. |
+| alpha_threshold | int | r/w | Gets or sets the alpha threshold. |
 | background_color | [Color](/imaging/python-net/aspose.imaging/color/) | r/w | Gets or sets the background color. |
-| background_color_index | System.Byte | r/w | Gets or sets the GIF background color index. |
+| background_color_index | int | r/w | Gets or sets the GIF background color index. |
 | buffer_size_hint | int | r/w | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
-| color_resolution | System.Byte | r/w | Gets or sets the GIF color resolution. Allowed range: 1-7. |
+| [color_resolution](#color_resolution1) | int | r/w | Gets or sets the GIF color resolution. Allowed range: 1-7. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | exif_data | [ExifData](/imaging/python-net/aspose.imaging.exif/exifdata/) | r/w | Gets or sets the Exif data. |
 | full_frame | bool | r/w | Gets or sets a value indicating whether [full frame]. |
 | has_trailer | bool | r/w | Gets or sets a value indicating whether GIF has trailer. |
-| has_transparent_color | System.Nullable`1[[System.Boolean]] | r/w | Gets or sets a value indicating whether a GIF image has transparent color.<br/>            If the return value is **None**, this property is overridden by the source image context. |
+| has_transparent_color | Optional[bool] | r/w | Gets or sets a value indicating whether a GIF image has transparent color.<br/>            If the return value is **None**, this property is overridden by the source image context. |
 | is_interlaced | bool | r/w | Gets or sets a value whether to interlace image. |
 | is_palette_sorted | bool | r/w | Gets or sets a value indicating whether palette entries are sorted. |
 | keep_metadata | bool | r/w | Gets a value whether to keep the original image metadata on export. |
 | loop_count | int | r/w | Gets or sets the animation loop count. Default is 1, 0 for infinite looping. |
-| max_diff | int | r/w | Gets or sets the maximum allowed pixel difference. If greater than zero, lossy compression will be used.<br/>            The allowed range of is [0, 1000]. Optimal value is below 200. |
+| [max_diff](#max_diff2) | int | r/w | Gets or sets the maximum allowed pixel difference. If greater than zero, lossy compression will be used.<br/>            The allowed range of is [0, 1000]. Optimal value is below 200. |
 | multi_page_options | [MultiPageOptions](/imaging/python-net/aspose.imaging.imageoptions/multipageoptions/) | r/w | The multipage options |
 | palette | [IColorPalette](/imaging/python-net/aspose.imaging/icolorpalette/) | r/w | Gets or sets the color palette. Maximum palette length is 256.<br/>            [GifOptions.color_resolution](/imaging/python-net/aspose.imaging.imageoptions/gifoptions/) will be overwritten when less than Ceiling(Log2(paletteLength))). |
-| pixel_aspect_ratio | System.Byte | r/w | Gets or sets the GIF pixel aspect ratio. |
+| pixel_aspect_ratio | int | r/w | Gets or sets the GIF pixel aspect ratio. |
 | resolution_settings | [ResolutionSetting](/imaging/python-net/aspose.imaging/resolutionsetting/) | r/w | Gets or sets the resolution settings. |
 | source | [Source](/imaging/python-net/aspose.imaging/source/) | r/w | Gets or sets the source to create image in. |
 | vector_rasterization_options | [VectorRasterizationOptions](/imaging/python-net/aspose.imaging.imageoptions/vectorrasterizationoptions/) | r/w | Gets or sets the vector rasterization options. |
@@ -73,6 +73,24 @@ Initializes a new instance of the [GifOptions](/imaging/python-net/aspose.imagin
 | Parameter | Type | Description |
 | :- | :- | :- |
 | gif_options | [GifOptions](/imaging/python-net/aspose.imaging.imageoptions/gifoptions/) | The GIF Options. |
+
+### Property: color_resolution {#color_resolution1}
+
+Gets or sets the GIF color resolution. Allowed range: 1-7.
+
+**See also:**
+
+**[Example # 1](#example_97)**: This example shows how to save a BMP image to GIF format using various options.
+
+
+### Property: max_diff {#max_diff2}
+
+Gets or sets the maximum allowed pixel difference. If greater than zero, lossy compression will be used.<br/>            The allowed range of is [0, 1000]. Optimal value is below 200.
+
+**See also:**
+
+**[Example # 1](#example_97)**: This example shows how to save a BMP image to GIF format using various options.
+
 
 ### Method: clone() {#clone__1}
 
@@ -177,6 +195,48 @@ with Image.load(path_join(directory, "sample.gif")) as image:
 	image.save(path_join(directory, "output.png"), PngOptions())
 	# Export to TIFF file format using the default options
 	image.save(path_join(directory, "output.tif"), TiffOptions(TiffExpectedFormat.DEFAULT))
+
+
+```
+
+### This example shows how to save a BMP image to GIF format using various options. {#example_97}
+``` python
+from os.path import join
+import aspose.pycore as aspycore
+from aspose.imaging.fileformats.bmp import BmpImage
+from aspose.imaging.brushes import LinearGradientBrush
+from aspose.imaging import Point, Color, Graphics
+from aspose.imaging.imageoptions import GifOptions
+
+dir_: str = "c:\\temp"
+with BmpImage(1000, 1000) as bmp_image:
+	# Fill the entire image with the blue-yellow gradient.
+	gradient_brush = LinearGradientBrush(Point(0, 0), Point(bmp_image.width, bmp_image.height), Color.blue, Color.yellow)
+	graphics = Graphics(bmp_image)
+	graphics.fill_rectangle(gradient_brush, bmp_image.bounds)
+	save_options = GifOptions()
+	# The number of bits required to store a color, minus 1.
+	save_options.color_resolution = 7
+	# Load a GIF image in a progressive way.
+	# An interlaced GIF doesn't display its scan-lines linearly from top to bottom, but instead reorders it
+	# so the content of the GIF becomes clear even before it finishes loading.
+	save_options.is_interlaced = True
+	# Save as a lossless GIF.
+	with open(join(dir_, "output.gif"), "wb") as stream:
+		bmp_image.save(stream, save_options)
+		print("The size of the lossless GIF:",stream.tell(), "bytes.")
+
+	# Set the maximum allowed pixel difference. If greater than zero, lossy compression will be used.
+	# The recommended value for optimal lossy compression is 80. 30 is very light compression, 200 is heavy.
+	save_options.max_diff = 80
+	# Save as a lossy GIF.
+	with open(join(dir_, "output.lossy.gif"), "wb") as stream:
+		bmp_image.save(stream, save_options)
+		print("The size of the lossy GIF:",stream.tell(), "bytes.")
+
+# The output may look like this:
+# The size of the lossless GIF: 212816 bytes.
+# The size of the lossy GIF: 89726 bytes.
 
 
 ```

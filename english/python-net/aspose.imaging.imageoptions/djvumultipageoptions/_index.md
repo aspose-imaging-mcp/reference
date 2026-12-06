@@ -32,7 +32,7 @@ url: /python-net/aspose.imaging.imageoptions/djvumultipageoptions/
 | merge_layers | bool | r/w | Gets or sets a value indicating whether [merege layers]. |
 | mode | [MultiPageMode](/imaging/python-net/aspose.imaging.imageoptions/multipagemode/) | r/w | Gets or sets the mode. |
 | output_layers_names | string[] | r/w | Gets or sets the output layers names(Works if export format supports layers naming, for example for Psd) |
-| page_rasterization_options | [VectorRasterizationOptions[]](/imaging/python-net/aspose.imaging.imageoptions/vectorrasterizationoptions/) | r/w | Gets or sets the page rasterization options. |
+| page_rasterization_options | [VectorRasterizationOptions](/imaging/python-net/aspose.imaging.imageoptions/vectorrasterizationoptions/)[] | r/w | Gets or sets the page rasterization options. |
 | page_titles | string[] | r/w | Gets or sets the page titles. |
 | pages | int[] | r/w | Gets or sets the pages. |
 | time_interval | [TimeInterval](/imaging/python-net/aspose.imaging.imageoptions/timeinterval/) | r/w | Gets or sets the time interval. |
@@ -167,7 +167,7 @@ Initializes a new instance of the [DjvuMultiPageOptions](/imaging/python-net/asp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| ranges | [IntRange[]](/imaging/python-net/aspose.imaging/intrange/) | The range. |
+| ranges | [IntRange](/imaging/python-net/aspose.imaging/intrange/)[] | The range. |
 
 ### Constructor: DjvuMultiPageOptions(ranges, export_area) {#DjvuMultiPageOptions_ranges_export_area_9}
 
@@ -182,7 +182,7 @@ Initializes a new instance of the [DjvuMultiPageOptions](/imaging/python-net/asp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| ranges | [IntRange[]](/imaging/python-net/aspose.imaging/intrange/) | The range. |
+| ranges | [IntRange](/imaging/python-net/aspose.imaging/intrange/)[] | The range. |
 | export_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The export area. |
 
 ### Method: create_with_int_range(range)  [static] {#create_with_int_range_range_1}
@@ -243,7 +243,7 @@ Initializes a new instance of the [DjvuMultiPageOptions](/imaging/python-net/asp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| ranges | [IntRange[]](/imaging/python-net/aspose.imaging/intrange/) | The range. |
+| ranges | [IntRange](/imaging/python-net/aspose.imaging/intrange/)[] | The range. |
 
 **Returns**
 
@@ -265,7 +265,7 @@ Initializes a new instance of the [DjvuMultiPageOptions](/imaging/python-net/asp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| ranges | [IntRange[]](/imaging/python-net/aspose.imaging/intrange/) | The range. |
+| ranges | [IntRange](/imaging/python-net/aspose.imaging/intrange/)[] | The range. |
 | export_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The export area. |
 
 **Returns**
@@ -423,5 +423,5 @@ Initializes the pages from ranges array
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| ranges | [IntRange[]](/imaging/python-net/aspose.imaging/intrange/) | The ranges. |
+| ranges | [IntRange](/imaging/python-net/aspose.imaging/intrange/)[] | The ranges. |
 

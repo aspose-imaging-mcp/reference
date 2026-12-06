@@ -19,7 +19,7 @@ url: /python-net/aspose.imaging.fileformats.opendocument/odobject/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| items | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.OpenDocument.OdObject]] | r | Gets the items. |
+| items | list[[OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/)] | r | Gets the items. |
 | parent | [OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/) | r | Gets the parent object. |
 
 

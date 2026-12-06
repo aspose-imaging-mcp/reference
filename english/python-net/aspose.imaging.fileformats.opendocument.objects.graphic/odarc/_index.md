@@ -25,7 +25,7 @@ url: /python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odarc/
 | is_arc_to | bool | r/w | Gets or sets a value indicating whether this instance is arc to. |
 | is_elliptical_qundrant_x | bool | r/w | Gets or sets a value indicating whether this instance is elliptical quadrant x. |
 | is_elliptical_qundrant_y | bool | r/w | Gets or sets a value indicating whether this instance is elliptical quadrant y. |
-| items | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.OpenDocument.OdObject]] | r | Gets the items. |
+| items | list[[OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/)] | r | Gets the items. |
 | parent | [OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/) | r | Gets the parent object. |
 | point1 | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r/w | Gets or sets the point1. |
 | point2 | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r/w | Gets or sets the point2. |

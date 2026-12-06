@@ -1,7 +1,7 @@
 ---
 title: ImageAttributes Class
 type: docs
-weight: 5680
+weight: 5720
 url: /python-net/aspose.imaging/imageattributes/
 ---
 
@@ -203,7 +203,7 @@ Sets the color-remap table for the brush category.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| map | [ColorMap[]](/imaging/python-net/aspose.imaging/colormap/) | An array of [ColorMap](/imaging/python-net/aspose.imaging/colormap/) objects. |
+| map | [ColorMap](/imaging/python-net/aspose.imaging/colormap/)[] | An array of [ColorMap](/imaging/python-net/aspose.imaging/colormap/) objects. |
 
 ### Method: set_color_key(color_low, color_high) {#set_color_key_color_low_color_high_10}
 
@@ -458,7 +458,7 @@ Sets the color-remap table for the default category.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| map | [ColorMap[]](/imaging/python-net/aspose.imaging/colormap/) | An array of color pairs of type [ColorMap](/imaging/python-net/aspose.imaging/colormap/). Each color pair contains an existing color (the first value) and the color that it will be mapped to (the second value). |
+| map | [ColorMap](/imaging/python-net/aspose.imaging/colormap/)[] | An array of color pairs of type [ColorMap](/imaging/python-net/aspose.imaging/colormap/). Each color pair contains an existing color (the first value) and the color that it will be mapped to (the second value). |
 
 ### Method: set_remap_table(map, type) {#set_remap_table_map_type_26}
 
@@ -473,7 +473,7 @@ Sets the color-remap table for a specified category.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| map | [ColorMap[]](/imaging/python-net/aspose.imaging/colormap/) | An array of color pairs of type [ColorMap](/imaging/python-net/aspose.imaging/colormap/). Each color pair contains an existing color (the first value) and the color that it will be mapped to (the second value). |
+| map | [ColorMap](/imaging/python-net/aspose.imaging/colormap/)[] | An array of color pairs of type [ColorMap](/imaging/python-net/aspose.imaging/colormap/). Each color pair contains an existing color (the first value) and the color that it will be mapped to (the second value). |
 | type | [ColorAdjustType](/imaging/python-net/aspose.imaging/coloradjusttype/) | An element of [ColorAdjustType](/imaging/python-net/aspose.imaging/coloradjusttype/) that specifies the category for which the color-remap table is set. |
 
 ### Method: set_threshold(threshold) {#set_threshold_threshold_27}

@@ -1,7 +1,7 @@
 ---
 title: DataRecoveryMode Enumeration
 type: docs
-weight: 9480
+weight: 9580
 url: /python-net/aspose.imaging/datarecoverymode/
 ---
 

@@ -28,20 +28,20 @@ url: /python-net/aspose.imaging.exif/exifdata/
 | body_serial_number | string | r/w | Gets or sets camera body serial number. |
 | brightness_value | [TiffSRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffsrational/) | r/w | Gets or sets the brightness value. |
 | camera_owner_name | string | r/w | Gets or sets camera owner name |
-| cfa_pattern | System.Byte | r/w | Gets or sets the CFA pattern. |
+| cfa_pattern | int[] | r/w | Gets or sets the CFA pattern. |
 | color_space | [ExifColorSpace](/imaging/python-net/aspose.imaging.exif.enums/exifcolorspace/) | r/w | Gets or sets the color space. |
-| common_tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | r/w | Gets or sets tags, which belong to common section. This applies only to jpeg images, in tiff format tiffOptions are being used instead |
-| components_configuration | System.Byte | r/w | Gets or sets the components configuration. |
+| common_tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | r/w | Gets or sets tags, which belong to common section. This applies only to jpeg images, in tiff format tiffOptions are being used instead |
+| components_configuration | int[] | r/w | Gets or sets the components configuration. |
 | compressed_bits_per_pixel | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the compressed bits per pixel. |
 | contrast | [ExifContrast](/imaging/python-net/aspose.imaging.exif.enums/exifcontrast/) | r/w | Gets or sets the contrast. |
 | custom_rendered | [ExifCustomRendered](/imaging/python-net/aspose.imaging.exif.enums/exifcustomrendered/) | r/w | Gets or sets the custom rendered. |
 | date_time | string | r/w | Gets or sets the date time. |
 | date_time_digitized | string | r/w | Gets or sets the date time digitized. |
 | date_time_original | string | r/w | Gets or sets the date time original. |
-| device_setting_description | System.Byte | r/w | Gets or sets device settings description |
+| device_setting_description | int[] | r/w | Gets or sets device settings description |
 | digital_zoom_ratio | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the digital zoom ratio. |
-| exif_tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | r/w | Gets or sets tags which belong to EXIF section only. |
-| exif_version | System.Byte | r/w | Gets or sets the EXIF version. |
+| exif_tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | r/w | Gets or sets tags which belong to EXIF section only. |
+| exif_version | int[] | r/w | Gets or sets the EXIF version. |
 | exposure_bias_value | [TiffSRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffsrational/) | r/w | Gets or sets the exposure bias value. |
 | exposure_index | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the exposure index. |
 | exposure_mode | [ExifExposureMode](/imaging/python-net/aspose.imaging.exif.enums/exifexposuremode/) | r/w | Gets or sets the exposure mode. |
@@ -51,7 +51,7 @@ url: /python-net/aspose.imaging.exif/exifdata/
 | file_source | [ExifFileSource](/imaging/python-net/aspose.imaging.exif.enums/exiffilesource/) | r/w | Gets or sets the file source type. |
 | flash | [ExifFlash](/imaging/python-net/aspose.imaging.exif.enums/exifflash/) | r/w | Gets or sets the flash. |
 | flash_energy | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the flash energy. |
-| flashpix_version | System.Byte | r/w | Gets or sets the flash pix version. |
+| flashpix_version | int[] | r/w | Gets or sets the flash pix version. |
 | focal_length | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the focal length. |
 | focal_length_in_35_mm_film | int | r/w | Gets or sets the focal length in 35 mm film. |
 | focal_plane_resolution_unit | [ExifUnit](/imaging/python-net/aspose.imaging.exif.enums/exifunit/) | r/w | Gets or sets the focal plane resolution unit. |
@@ -61,35 +61,35 @@ url: /python-net/aspose.imaging.exif/exifdata/
 | gamma | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the gamma. |
 | gps_altitude | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS altitude. |
 | gps_altitude_ref | [ExifGPSAltitudeRef](/imaging/python-net/aspose.imaging.exif.enums/exifgpsaltituderef/) | r/w | Gets or sets the GPS altitude used as the reference altitude. |
-| gps_area_information | System.Byte | r/w | Gets or sets the GPS area information. |
+| gps_area_information | int[] | r/w | Gets or sets the GPS area information. |
 | gps_date_stamp | string | r/w | Gets or sets the GPS character string recording date and time information relative to UTC (Coordinated Universal Time). |
 | gps_dest_bearing | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS bearing to the destination point. |
 | gps_dest_bearing_ref | string | r/w | Gets or sets the GPS reference used for giving the bearing to the destination point. |
 | gps_dest_distance | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS distance to the destination point. |
 | gps_dest_distance_ref | string | r/w | Gets or sets the GPS unit used to express the distance to the destination point. |
-| gps_dest_latitude | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS latitude of the destination point. |
+| gps_dest_latitude | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | r/w | Gets or sets the GPS latitude of the destination point. |
 | gps_dest_latitude_ref | string | r/w | Gets or sets the GPS value which indicates whether the latitude of the destination point is north or south latitude. |
-| gps_dest_longitude | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS longitude of the destination point. |
+| gps_dest_longitude | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | r/w | Gets or sets the GPS longitude of the destination point. |
 | gps_dest_longitude_ref | string | r/w | Gets or sets the GPS value which indicates whether the longitude of the destination point is east or west longitude. |
 | gps_differential | int | r/w | Gets or sets a GPS value which indicates whether differential correction is applied to the GPS receiver. |
 | gps_img_direction | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS direction of the image when it was captured. |
 | gps_img_direction_ref | string | r/w | Gets or sets the GPS reference for giving the direction of the image when it is captured. |
-| gps_latitude | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS latitude. |
+| gps_latitude | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | r/w | Gets or sets the GPS latitude. |
 | gps_latitude_ref | string | r/w | Gets or sets the GPS latitude is north or south latitude. |
-| gps_longitude | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS longitude. |
+| gps_longitude | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | r/w | Gets or sets the GPS longitude. |
 | gps_longitude_ref | string | r/w | Gets or sets the GPS longitude is east or west longitude. |
 | gps_map_datum | string | r/w | Gets or sets the GPS geodetic survey data used by the GPS receiver. |
 | gps_measure_mode | string | r/w | Gets or sets the GPS measurement mode. |
-| gps_processing_method | System.Byte | r/w | Gets or sets the GPS character string recording the name of the method used for location finding. |
+| gps_processing_method | int[] | r/w | Gets or sets the GPS character string recording the name of the method used for location finding. |
 | gps_satellites | string | r/w | Gets or sets the GPS satellites used for measurements. |
 | gps_speed | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the speed of GPS receiver movement. |
 | gps_speed_ref | string | r/w | Gets or sets the unit used to express the GPS receiver speed of movement. |
 | gps_status | string | r/w | Gets or sets the status of the GPS receiver when the image is recorded. |
-| gps_tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | r/w | Gets or sets tags, which belong to GPS section only. |
-| gps_timestamp | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS time as UTC (Coordinated Universal Time). |
+| gps_tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | r/w | Gets or sets tags, which belong to GPS section only. |
+| gps_timestamp | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | r/w | Gets or sets the GPS time as UTC (Coordinated Universal Time). |
 | gps_track | string | r/w | Gets or sets direction of GPS receiver movement. |
 | gps_track_ref | string | r/w | Gets or sets the reference for giving the direction of GPS receiver movement. |
-| gps_version_id | System.Byte | r/w | Gets or sets the GPS version identifier. |
+| gps_version_id | int[] | r/w | Gets or sets the GPS version identifier. |
 | gpsdop | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the GPS DOP (data degree of precision). |
 | image_unique_id | string | r/w | Gets or sets the image unique identifier. |
 | is_big_endian | bool | r/w | Gets or sets a value indicating whether the stream EXIF data created from is big endian. |
@@ -100,30 +100,30 @@ url: /python-net/aspose.imaging.exif/exifdata/
 | lens_make | string | r/w | Gets or sets the maker of lens. |
 | lens_model | string | r/w | Gets or sets the lens model. |
 | lens_serial_number | string | r/w | Gets or sets the lens serial number. |
-| lens_specification | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the lens specification |
+| lens_specification | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | r/w | Gets or sets the lens specification |
 | light_source | [ExifLightSource](/imaging/python-net/aspose.imaging.exif.enums/exiflightsource/) | r/w | Gets or sets the light source. |
 | make | string | r/w | Gets or sets the manufacturer of the recording equipment. |
-| maker_note_data | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | r | Gets the maker note data. |
-| maker_note_raw_data | System.Byte | r/w | Gets or sets the maker note raw data. |
-| [maker_notes](#maker_notes1) | [MakerNote[]](/imaging/python-net/aspose.imaging.exif/makernote/) | r | Gets the maker notes. |
+| maker_note_data | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | r | Gets the maker note data. |
+| maker_note_raw_data | int[] | r/w | Gets or sets the maker note raw data. |
+| [maker_notes](#maker_notes1) | [MakerNote](/imaging/python-net/aspose.imaging.exif/makernote/)[] | r | Gets the maker notes. |
 | max_aperture_value | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the maximum aperture value. |
 | metering_mode | [ExifMeteringMode](/imaging/python-net/aspose.imaging.exif.enums/exifmeteringmode/) | r/w | Gets or sets the metering mode. |
-| oecf | System.Byte | r/w | Gets or sets the Opto-Electric Conversion Function (OECF) specified in ISO 14524. |
+| oecf | int[] | r/w | Gets or sets the Opto-Electric Conversion Function (OECF) specified in ISO 14524. |
 | orientation | [ExifOrientation](/imaging/python-net/aspose.imaging.exif.enums/exiforientation/) | r/w | Gets or sets the orientation. |
 | photographic_sensitivity | int | r/w | Gets or sets the photographic sensitivity. |
 | pixel_x_dimension | int | r/w | Gets or sets the pixel x dimension. |
 | pixel_y_dimension | int | r/w | Gets or sets the pixel y dimension. |
-| properties | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | r/w | Gets or sets all the EXIF tags (including common and GPS tags). |
+| properties | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | r/w | Gets or sets all the EXIF tags (including common and GPS tags). |
 | recommended_exposure_index | int | r/w | Gets or sets the recommended exposure index. |
 | related_sound_file | string | r/w | Gets or sets the related sound file. |
 | saturation | [ExifSaturation](/imaging/python-net/aspose.imaging.exif.enums/exifsaturation/) | r/w | Gets or sets the saturation. |
 | scene_capture_type | [ExifSceneCaptureType](/imaging/python-net/aspose.imaging.exif.enums/exifscenecapturetype/) | r/w | Gets or sets the scene capture type. |
-| scene_type | System.Byte | r/w | Gets or sets the scene type. |
+| scene_type | int | r/w | Gets or sets the scene type. |
 | sensing_method | [ExifSensingMethod](/imaging/python-net/aspose.imaging.exif.enums/exifsensingmethod/) | r/w | Gets or sets the sensing method. |
 | sensitivity_type | int | r/w | Gets or sets the sensitivity type. |
 | sharpness | int | r/w | Gets or sets the sharpness. |
 | shutter_speed_value | [TiffSRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffsrational/) | r/w | Gets or sets the shutter speed value. |
-| spatial_frequency_response | System.Byte | r/w | Gets or sets the spatial frequency response. |
+| spatial_frequency_response | int[] | r/w | Gets or sets the spatial frequency response. |
 | spectral_sensitivity | string | r/w | Gets or sets the spectral sensitivity. |
 | standard_output_sensitivity | int | r/w | Gets or sets standard output sensitivity |
 | subject_area | int[] | r/w | Gets or sets the subject area. |
@@ -136,7 +136,7 @@ url: /python-net/aspose.imaging.exif/exifdata/
 | thumbnail | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/) | r/w | Gets or sets the thumbnail image. |
 | user_comment | string | r/w | Gets or sets the user comment. |
 | white_balance | [ExifWhiteBalance](/imaging/python-net/aspose.imaging.exif.enums/exifwhitebalance/) | r/w | Gets or sets the white balance. |
-| white_point | [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | r/w | Gets or sets the chromaticity of the white point of the image. |
+| white_point | [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | r/w | Gets or sets the chromaticity of the white point of the image. |
 | x_resolution | int | r/w | Gets or sets the x resolution. |
 | y_resolution | int | r/w | Gets or sets the y resolution. |
 ## **Methods**
@@ -172,9 +172,9 @@ Initializes a new instance of the [ExifData](/imaging/python-net/aspose.imaging.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| common_tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | The common tags. |
-| exif_tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | The EXIF tags. |
-| gps_tags | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | The GPS tags. |
+| common_tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | The common tags. |
+| exif_tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | The EXIF tags. |
+| gps_tags | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | The GPS tags. |
 
 ### Constructor: ExifData(exifdata) {#ExifData_exifdata_3}
 
@@ -189,7 +189,7 @@ Initializes a new instance of the [ExifData](/imaging/python-net/aspose.imaging.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| exifdata | [TiffDataType[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/) | Array of EXIF tags together with common and GPS tags. |
+| exifdata | [TiffDataType](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffdatatype/)[] | Array of EXIF tags together with common and GPS tags. |
 
 ### Constructor: ExifData(exifdata) {#ExifData_exifdata_4}
 
@@ -212,7 +212,7 @@ Gets the maker notes.
 
 **See also:**
 
-**[Example # 1](#example_240)**: Access camera manufacturer maker notes in Jpeg image.
+**[Example # 1](#example_242)**: Access camera manufacturer maker notes in Jpeg image.
 
 
 ### Method: clone() {#clone__1}
@@ -266,7 +266,7 @@ Creates a new instance of the [ExifData](/imaging/python-net/aspose.imaging.exif
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| binary_data | System.Byte | The binary data. |
+| binary_data | int[] | The binary data. |
 
 **Returns**
 
@@ -321,7 +321,7 @@ Remove tag from container
 | tag_id | int | The tag identifier to remove. |
 
 ## **Examples**
-### Access camera manufacturer maker notes in Jpeg image. {#example_240}
+### Access camera manufacturer maker notes in Jpeg image. {#example_242}
 ``` python
 
 from aspose.pycore import as_of

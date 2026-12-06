@@ -18,13 +18,13 @@ url: /python-net/aspose.imaging.fileformats.tiff.tifftagtypes/tiffcommonarraytyp
 | :- | :- | :- | :- |
 | count | int | r | Gets the count of elements. |
 | data_size | int | r | Gets the tag value size. |
-| element_size | System.Byte | r | Gets the element size in bytes. |
+| element_size | int | r | Gets the element size in bytes. |
 | id | int | r | Gets tag id as number. |
 | is_valid | bool | r | Gets a value indicating whether tag data is valid. The valid tag contains data which may be preserved. The invalid tag cannot be stored. |
 | tag_id | [TiffTags](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tifftags/) | r | Gets the tag id. |
 | tag_type | [TiffDataTypes](/imaging/python-net/aspose.imaging.fileformats.tiff.enums/tiffdatatypes/) | r | Gets the tag type. |
-| value | System.Object | r/w | Gets or sets the value this data type contains. |
-| values_container | System.Array | r | Gets the values container. |
+| value | object | r/w | Gets or sets the value this data type contains. |
+| values_container | list | r | Gets the values container. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -50,7 +50,7 @@ Compares the current instance with another object of the same type and returns a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| obj | System.Object | An object to compare with this instance. |
+| obj | object | An object to compare with this instance. |
 
 **Returns**
 
@@ -88,7 +88,7 @@ Gets the additional tag value size in bytes (in case the tag can not fit the who
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size_of_tag_value | System.Byte | Size of tag value: 4 or 8 for BigTiff. |
+| size_of_tag_value | int | Size of tag value: 4 or 8 for BigTiff. |
 
 **Returns**
 
@@ -110,7 +110,7 @@ Gets the data size aligned in 4-byte (int) or 8-byte (long) boundary.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size_of_tag_value | System.Byte | Size of tag value. |
+| size_of_tag_value | int | Size of tag value. |
 
 **Returns**
 

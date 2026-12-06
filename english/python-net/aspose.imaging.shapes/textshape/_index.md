@@ -31,7 +31,7 @@ url: /python-net/aspose.imaging.shapes/textshape/
 | rectangle_width | float | r | Gets the rectangle width. |
 | right_bottom | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the right bottom rectangle point. |
 | right_top | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the right top rectangle point. |
-| segments | [ShapeSegment[]](/imaging/python-net/aspose.imaging/shapesegment/) | r | Gets the shape segments. |
+| segments | [ShapeSegment](/imaging/python-net/aspose.imaging/shapesegment/)[] | r | Gets the shape segments. |
 | text | string | r/w | Gets or sets the drawn text. |
 | text_format | [StringFormat](/imaging/python-net/aspose.imaging/stringformat/) | r/w | Gets or sets the text format. |
 ## **Methods**

@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.extensions
 type: docs
-weight: 90
+weight: 110
 url: /python-net/aspose.imaging.extensions/
 ---
 

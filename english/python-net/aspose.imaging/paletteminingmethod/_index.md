@@ -1,7 +1,7 @@
 ---
 title: PaletteMiningMethod Enumeration
 type: docs
-weight: 10970
+weight: 11070
 url: /python-net/aspose.imaging/paletteminingmethod/
 ---
 

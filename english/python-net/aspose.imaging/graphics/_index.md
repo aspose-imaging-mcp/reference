@@ -1,7 +1,7 @@
 ---
 title: Graphics Class
 type: docs
-weight: 5050
+weight: 5060
 url: /python-net/aspose.imaging/graphics/
 ---
 
@@ -571,7 +571,7 @@ Draws a series of Bézier splines from an array of [Point](/imaging/python-net/a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points that determine the curve. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points that determine the curve. |
 
 ### Method: draw_beziers(pen, points) {#draw_beziers_pen_points_16}
 
@@ -587,7 +587,7 @@ Draws a series of Bézier splines from an array of [Point](/imaging/python-net/a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points that determine the curve. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points that determine the curve. |
 
 ### Method: draw_beziers_by_pt_array(pen, points) {#draw_beziers_by_pt_array_pen_points_17}
 
@@ -603,7 +603,7 @@ Draws a series of Bézier splines from an array of [Point](/imaging/python-net/a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points that determine the curve. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points that determine the curve. |
 
 ### Method: draw_beziers_by_pt_array_f(pen, points) {#draw_beziers_by_pt_array_f_pen_points_18}
 
@@ -619,7 +619,7 @@ Draws a series of Bézier splines from an array of [PointF](/imaging/python-net/
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points that determine the curve. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points that determine the curve. |
 
 ### Method: draw_closed_curve(pen, points) {#draw_closed_curve_pen_points_19}
 
@@ -635,7 +635,7 @@ Draws a closed cardinal spline defined by an array of [PointF](/imaging/python-n
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 ### Method: draw_closed_curve(pen, points) {#draw_closed_curve_pen_points_20}
 
@@ -651,7 +651,7 @@ Draws a closed cardinal spline defined by an array of [PointF](/imaging/python-n
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 ### Method: draw_closed_curve(pen, points, tension) {#draw_closed_curve_pen_points_tension_21}
 
@@ -667,7 +667,7 @@ Draws a closed cardinal spline defined by an array of [PointF](/imaging/python-n
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_closed_curve(pen, points, tension) {#draw_closed_curve_pen_points_tension_22}
@@ -684,7 +684,7 @@ Draws a closed cardinal spline defined by an array of [PointF](/imaging/python-n
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_closed_curve_by_points(pen, points) {#draw_closed_curve_by_points_pen_points_23}
@@ -701,7 +701,7 @@ Draws a closed cardinal spline defined by an array of [PointF](/imaging/python-n
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 ### Method: draw_closed_curve_by_points_f(pen, points) {#draw_closed_curve_by_points_f_pen_points_24}
 
@@ -717,7 +717,7 @@ Draws a closed cardinal spline defined by an array of [PointF](/imaging/python-n
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 ### Method: draw_closed_curve_by_points_f_tension(pen, points, tension) {#draw_closed_curve_by_points_f_tension_pen_points_tension_25}
 
@@ -733,7 +733,7 @@ Draws a closed cardinal spline defined by an array of [PointF](/imaging/python-n
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_closed_curve_by_points_tension(pen, points, tension) {#draw_closed_curve_by_points_tension_pen_points_tension_26}
@@ -750,7 +750,7 @@ Draws a closed cardinal spline defined by an array of [Point](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_curve(pen, points) {#draw_curve_pen_points_27}
@@ -767,7 +767,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 
 **See also:**
@@ -789,7 +789,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 
 **See also:**
@@ -811,7 +811,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | offset | int | Offset from the first element in the array of the _points_ parameter to the starting point in the curve. |
 | number_of_segments | int | Number of segments after the starting point to include in the curve. |
 
@@ -829,7 +829,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | offset | int | Offset from the first element in the array of the _points_ parameter to the starting point in the curve. |
 | number_of_segments | int | Number of segments after the starting point to include in the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
@@ -848,7 +848,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | offset | int | Offset from the first element in the array of the _points_ parameter to the starting point in the curve. |
 | number_of_segments | int | Number of segments after the starting point to include in the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
@@ -867,7 +867,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points that define the curve. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points that define the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_curve(pen, points, tension) {#draw_curve_pen_points_tension_33}
@@ -884,7 +884,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points that define the curve. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points that define the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_curve_by_point_fs(pen, points) {#draw_curve_by_point_fs_pen_points_34}
@@ -901,7 +901,7 @@ Draws a cardinal spline through a specified array of [Point](/imaging/python-net
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
 
 ### Method: draw_curve_by_point_fs_tension(pen, points, tension) {#draw_curve_by_point_fs_tension_pen_points_tension_35}
 
@@ -917,7 +917,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points that define the curve. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points that define the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_curve_by_points(pen, points) {#draw_curve_by_points_pen_points_36}
@@ -934,7 +934,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 ### Method: draw_curve_by_points_f_offs_num_segm_tension(pen, points, offset, number_of_segments, tension) {#draw_curve_by_points_f_offs_num_segm_tension_pen_points_offset_number_of_segments_tension_37}
 
@@ -950,7 +950,7 @@ Draws a cardinal spline through a specified array of [PointF](/imaging/python-ne
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | offset | int | Offset from the first element in the array of the _points_ parameter to the starting point in the curve. |
 | number_of_segments | int | Number of segments after the starting point to include in the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
@@ -969,7 +969,7 @@ Draws a cardinal spline through a specified array of [Point](/imaging/python-net
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
 | offset | int | Offset from the first element in the array of the _points_ parameter to the starting point in the curve. |
 | number_of_segments | int | Number of segments after the starting point to include in the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
@@ -988,7 +988,7 @@ Draws a cardinal spline through a specified array of [Point](/imaging/python-net
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_ellipse(pen, rect) {#draw_ellipse_pen_rect_40}
@@ -1141,7 +1141,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of three PointF structures that define a parallelogram. |
 
 ### Method: draw_image(image, dest_points) {#draw_image_image_dest_points_48}
 
@@ -1157,7 +1157,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of three PointF structures that define a parallelogram. |
 
 ### Method: draw_image(image, dest_points, src_rect) {#draw_image_image_dest_points_src_rect_49}
 
@@ -1173,7 +1173,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The source rectangle. |
 
 ### Method: draw_image(image, dest_points, src_rect) {#draw_image_image_dest_points_src_rect_50}
@@ -1190,7 +1190,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | The source rectangle. |
 
 ### Method: draw_image(image, dest_points, src_rect, src_unit) {#draw_image_image_dest_points_src_rect_src_unit_51}
@@ -1207,7 +1207,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The source rectangle. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The units of measure. |
 
@@ -1225,7 +1225,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | The source rectangle. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The units of measure. |
 
@@ -1243,7 +1243,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The source rectangle. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The units of measure. |
 | image_attributes | [ImageAttributes](/imaging/python-net/aspose.imaging/imageattributes/) | The image attributes. |
@@ -1262,7 +1262,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | The source rectangle. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The units of measure. |
 | image_attributes | [ImageAttributes](/imaging/python-net/aspose.imaging/imageattributes/) | The image attributes. |
@@ -1627,7 +1627,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | The source rectangle. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The units of measure. |
 
@@ -1645,7 +1645,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | The source rectangle. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The units of measure. |
 | image_attributes | [ImageAttributes](/imaging/python-net/aspose.imaging/imageattributes/) | The image attributes. |
@@ -1664,7 +1664,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | The source rectangle. |
 
 ### Method: draw_image_dest_points_src_rect(image, dest_points, src_rect) {#draw_image_dest_points_src_rect_image_dest_points_src_rect_78}
@@ -1681,7 +1681,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The source rectangle. |
 
 ### Method: draw_image_dest_points_src_rect_with_unit(image, dest_points, src_rect, src_unit) {#draw_image_dest_points_src_rect_with_unit_image_dest_points_src_rect_src_unit_79}
@@ -1698,7 +1698,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The source rectangle. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The units of measure. |
 
@@ -1716,7 +1716,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of three PointF structures that define a parallelogram. |
 | src_rect | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | The source rectangle. |
 | src_unit | [GraphicsUnit](/imaging/python-net/aspose.imaging/graphicsunit/) | The units of measure. |
 | image_attributes | [ImageAttributes](/imaging/python-net/aspose.imaging/imageattributes/) | The image attributes. |
@@ -1825,7 +1825,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of three PointF structures that define a parallelogram. |
 
 ### Method: draw_image_points_f(image, dest_points) {#draw_image_points_f_image_dest_points_87}
 
@@ -1841,7 +1841,7 @@ Draws the specified portion of the specified _image_ at the specified location a
 | Parameter | Type | Description |
 | :- | :- | :- |
 | image | [Image](/imaging/python-net/aspose.imaging/image/) | The image to draw. |
-| dest_points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of three PointF structures that define a parallelogram. |
+| dest_points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of three PointF structures that define a parallelogram. |
 
 ### Method: draw_image_rectangle_f(source_image, rect) {#draw_image_rectangle_f_source_image_rect_88}
 
@@ -2236,7 +2236,7 @@ Draws a series of line segments that connect an array of [Point](/imaging/python
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the line segments. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points to connect. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points to connect. |
 
 ### Method: draw_lines(pen, points) {#draw_lines_pen_points_110}
 
@@ -2252,7 +2252,7 @@ Draws a series of line segments that connect an array of [Point](/imaging/python
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the line segments. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points to connect. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the points to connect. |
 
 ### Method: draw_lines_f(pen, points) {#draw_lines_f_pen_points_111}
 
@@ -2268,7 +2268,7 @@ Draws a series of line segments that connect an array of [PointF](/imaging/pytho
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the line segments. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points to connect. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the points to connect. |
 
 ### Method: draw_path(pen, path) {#draw_path_pen_path_112}
 
@@ -2474,7 +2474,7 @@ Draws a polygon defined by an array of [PointF](/imaging/python-net/aspose.imagi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the polygon. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon. |
 
 
 **See also:**
@@ -2496,7 +2496,7 @@ Draws a polygon defined by an array of [PointF](/imaging/python-net/aspose.imagi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the polygon. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon. |
 
 
 **See also:**
@@ -2518,7 +2518,7 @@ Draws a polygon defined by an array of [PointF](/imaging/python-net/aspose.imagi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the polygon. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon. |
 
 ### Method: draw_rect(pen, x, y, width, height) {#draw_rect_pen_x_y_width_height_124}
 
@@ -2670,7 +2670,7 @@ Draws a series of rectangles specified by [RectangleF](/imaging/python-net/aspos
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the outlines of the rectangles. |
-| rects | [RectangleF[]](/imaging/python-net/aspose.imaging/rectanglef/) | Array of [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structures that represent the rectangles to draw. |
+| rects | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/)[] | Array of [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structures that represent the rectangles to draw. |
 
 
 **See also:**
@@ -2692,7 +2692,7 @@ Draws a series of rectangles specified by [RectangleF](/imaging/python-net/aspos
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the outlines of the rectangles. |
-| rects | [Rectangle[]](/imaging/python-net/aspose.imaging/rectangle/) | Array of [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structures that represent the rectangles to draw. |
+| rects | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/)[] | Array of [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structures that represent the rectangles to draw. |
 
 
 **See also:**
@@ -2714,7 +2714,7 @@ Draws a series of rectangles specified by [RectangleF](/imaging/python-net/aspos
 | Parameter | Type | Description |
 | :- | :- | :- |
 | pen | [Pen](/imaging/python-net/aspose.imaging/pen/) | [Pen](/imaging/python-net/aspose.imaging/pen/) that determines the color, width, and style of the outlines of the rectangles. |
-| rects | [RectangleF[]](/imaging/python-net/aspose.imaging/rectanglef/) | Array of [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structures that represent the rectangles to draw. |
+| rects | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/)[] | Array of [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) structures that represent the rectangles to draw. |
 
 ### Method: draw_string(s, font, brush, layout_rectangle) {#draw_string_s_font_brush_layout_rectangle_134}
 
@@ -2799,7 +2799,7 @@ Draws the specified text string at the specified location with the specified [Br
 
 **See also:**
 
-**[Example # 1](#example_242)**: Support of PixelPerfect text alignment
+**[Example # 1](#example_244)**: Support of PixelPerfect text alignment
 
 
 ### Method: draw_string(s, font, brush, x, y) {#draw_string_s_font_brush_x_y_138}
@@ -2948,7 +2948,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 ### Method: fill_closed_curve(brush, points) {#fill_closed_curve_brush_points_146}
 
@@ -2964,7 +2964,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 ### Method: fill_closed_curve(brush, points, fill_mode) {#fill_closed_curve_brush_points_fill_mode_147}
 
@@ -2980,7 +2980,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | fill_mode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines how the curve is filled. |
 
 ### Method: fill_closed_curve(brush, points, fillmode) {#fill_closed_curve_brush_points_fillmode_148}
@@ -2997,7 +2997,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | fillmode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) |  |
 
 ### Method: fill_closed_curve(brush, points, fillmode, tension) {#fill_closed_curve_brush_points_fillmode_tension_149}
@@ -3014,7 +3014,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | A [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | fillmode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines how the curve is filled. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
@@ -3032,7 +3032,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | A [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | fillmode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines how the curve is filled. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
@@ -3050,7 +3050,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 ### Method: fill_closed_curve_by_point_f(brush, points) {#fill_closed_curve_by_point_f_brush_points_152}
 
@@ -3066,7 +3066,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 
 ### Method: fill_closed_curve_by_point_f_fill_mode_tension(brush, points, fillmode, tension) {#fill_closed_curve_by_point_f_fill_mode_tension_brush_points_fillmode_tension_153}
 
@@ -3082,7 +3082,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | A [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that define the spline. |
 | fillmode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines how the curve is filled. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
@@ -3100,7 +3100,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
 | fillmode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines how the curve is filled. |
 
 ### Method: fill_closed_curve_by_point_fill_mode_tension(brush, points, fillmode, tension) {#fill_closed_curve_by_point_fill_mode_tension_brush_points_fillmode_tension_155}
@@ -3117,7 +3117,7 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that define the spline. |
 | fillmode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines how the curve is filled. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
@@ -3459,7 +3459,7 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
 
 ### Method: fill_polygon(brush, points) {#fill_polygon_brush_points_174}
 
@@ -3475,7 +3475,7 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
 
 ### Method: fill_polygon(brush, points, fill_mode) {#fill_polygon_brush_points_fill_mode_175}
 
@@ -3491,7 +3491,7 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
 | fill_mode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines the style of the fill. |
 
 ### Method: fill_polygon(brush, points, fill_mode) {#fill_polygon_brush_points_fill_mode_176}
@@ -3508,7 +3508,7 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
 | fill_mode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines the style of the fill. |
 
 ### Method: fill_polygon_by_point(brush, points) {#fill_polygon_by_point_brush_points_177}
@@ -3525,7 +3525,7 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
 
 ### Method: fill_polygon_by_point_f(brush, points) {#fill_polygon_by_point_f_brush_points_178}
 
@@ -3541,7 +3541,7 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
 
 ### Method: fill_polygon_by_point_f_fill_mode(brush, points, fill_mode) {#fill_polygon_by_point_f_fill_mode_brush_points_fill_mode_179}
 
@@ -3557,7 +3557,7 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | Array of [PointF](/imaging/python-net/aspose.imaging/pointf/) structures that represent the vertices of the polygon to fill. |
 | fill_mode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines the style of the fill. |
 
 ### Method: fill_polygon_by_point_fill_mode(brush, points, fill_mode) {#fill_polygon_by_point_fill_mode_brush_points_fill_mode_180}
@@ -3574,7 +3574,7 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/imaging/python-net/aspose.imaging/point/) | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the vertices of the polygon to fill. |
+| points | [Point](/imaging/python-net/aspose.imaging/point/)[] | Array of [Point](/imaging/python-net/aspose.imaging/point/) structures that represent the vertices of the polygon to fill. |
 | fill_mode | [FillMode](/imaging/python-net/aspose.imaging/fillmode/) | Member of the [FillMode](/imaging/python-net/aspose.imaging/fillmode/) enumeration that determines the style of the fill. |
 
 ### Method: fill_rectangle(brush, rect) {#fill_rectangle_brush_rect_181}
@@ -3715,7 +3715,7 @@ Fills the interiors of a series of rectangles specified by [Rectangle](/imaging/
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| rects | [Rectangle[]](/imaging/python-net/aspose.imaging/rectangle/) | Array of [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) structures that represent the rectangles to fill. |
+| rects | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/)[] | Array of [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) structures that represent the rectangles to fill. |
 
 ### Method: fill_rectangles(brush, rects) {#fill_rectangles_brush_rects_189}
 
@@ -3731,7 +3731,7 @@ Fills the interiors of a series of rectangles specified by [Rectangle](/imaging/
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| rects | [RectangleF[]](/imaging/python-net/aspose.imaging/rectanglef/) | Array of [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) structures that represent the rectangles to fill. |
+| rects | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/)[] | Array of [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) structures that represent the rectangles to fill. |
 
 ### Method: fill_rectangles_f(brush, rects) {#fill_rectangles_f_brush_rects_190}
 
@@ -3747,7 +3747,7 @@ Fills the interiors of a series of rectangles specified by [RectangleF](/imaging
 | Parameter | Type | Description |
 | :- | :- | :- |
 | brush | [Brush](/imaging/python-net/aspose.imaging/brush/) | [Brush](/imaging/python-net/aspose.imaging/brush/) that determines the characteristics of the fill. |
-| rects | [RectangleF[]](/imaging/python-net/aspose.imaging/rectanglef/) | Array of [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) structures that represent the rectangles to fill. |
+| rects | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/)[] | Array of [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) structures that represent the rectangles to fill. |
 
 ### Method: fill_region(brush, region) {#fill_region_brush_region_191}
 
@@ -4095,7 +4095,7 @@ with GifFrameBlock(100, 100) as firstBlock:
 
 ```
 
-### This example shows how to create a PNG image of the specified size, fill it with a solid color and save it to a file. {#example_117}
+### This example shows how to create a PNG image of the specified size, fill it with a solid color and save it to a file. {#example_119}
 ``` python
 
 import aspose.pycore as aspycore
@@ -4118,7 +4118,7 @@ with PngImage(100, 100) as png_image:
 
 ```
 
-### Support of PixelPerfect text alignment {#example_242}
+### Support of PixelPerfect text alignment {#example_244}
 ``` python
 import aspose.pycore as aspycore
 

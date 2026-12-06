@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.emf.emf.consts
 type: docs
-weight: 380
+weight: 400
 url: /python-net/aspose.imaging.fileformats.emf.emf.consts/
 ---
 

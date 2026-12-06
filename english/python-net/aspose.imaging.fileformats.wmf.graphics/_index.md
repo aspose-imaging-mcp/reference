@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.wmf.graphics
 type: docs
-weight: 780
+weight: 800
 url: /python-net/aspose.imaging.fileformats.wmf.graphics/
 ---
 

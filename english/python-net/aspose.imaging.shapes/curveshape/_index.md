@@ -29,8 +29,8 @@ url: /python-net/aspose.imaging.shapes/curveshape/
 | end_point | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the ending shape point. |
 | has_segments | bool | r | Gets a value indicating whether shape has segments. |
 | is_closed | bool | r/w | Gets or sets a value indicating whether shape is closed. |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | r/w | Gets or sets the curve points. |
-| segments | [ShapeSegment[]](/imaging/python-net/aspose.imaging/shapesegment/) | r | Gets the shape segments. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | r/w | Gets or sets the curve points. |
+| segments | [ShapeSegment](/imaging/python-net/aspose.imaging/shapesegment/)[] | r | Gets the shape segments. |
 | start_point | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the starting shape point. |
 | tension | float | r/w | Gets or sets the curve tension. |
 ## **Methods**
@@ -66,7 +66,7 @@ Initializes a new instance of the [CurveShape](/imaging/python-net/aspose.imagin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | The points array. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | The points array. |
 
 ### Constructor: CurveShape(points, is_closed) {#CurveShape_points_is_closed_3}
 
@@ -81,7 +81,7 @@ Initializes a new instance of the [CurveShape](/imaging/python-net/aspose.imagin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | The points array. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | The points array. |
 | is_closed | bool | if set to <c>true</c> the curve is closed. |
 
 ### Constructor: CurveShape(points, tension) {#CurveShape_points_tension_4}
@@ -97,7 +97,7 @@ Initializes a new instance of the [CurveShape](/imaging/python-net/aspose.imagin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | The points array. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | The points array. |
 | tension | float | The curve tension. |
 
 ### Constructor: CurveShape(points, tension, is_closed) {#CurveShape_points_tension_is_closed_5}
@@ -113,7 +113,7 @@ Initializes a new instance of the [CurveShape](/imaging/python-net/aspose.imagin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | The points array. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | The points array. |
 | tension | float | The curve tension. |
 | is_closed | bool | if set to <c>true</c> the curve is closed. |
 
@@ -130,7 +130,7 @@ Initializes a new instance of the [CurveShape](/imaging/python-net/aspose.imagin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | The points array. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | The points array. |
 | is_closed | bool | if set to <c>true</c> the curve is closed. |
 
 **Returns**
@@ -153,7 +153,7 @@ Initializes a new instance of the [CurveShape](/imaging/python-net/aspose.imagin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/imaging/python-net/aspose.imaging/pointf/) | The points array. |
+| points | [PointF](/imaging/python-net/aspose.imaging/pointf/)[] | The points array. |
 | tension | float | The curve tension. |
 
 **Returns**

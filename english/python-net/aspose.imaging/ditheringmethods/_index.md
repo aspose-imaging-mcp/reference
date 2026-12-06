@@ -1,7 +1,7 @@
 ---
 title: DitheringMethods Enumeration
 type: docs
-weight: 9530
+weight: 9630
 url: /python-net/aspose.imaging/ditheringmethods/
 ---
 

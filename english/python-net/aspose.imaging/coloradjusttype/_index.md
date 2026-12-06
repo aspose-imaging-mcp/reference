@@ -1,7 +1,7 @@
 ---
 title: ColorAdjustType Enumeration
 type: docs
-weight: 9300
+weight: 9400
 url: /python-net/aspose.imaging/coloradjusttype/
 ---
 

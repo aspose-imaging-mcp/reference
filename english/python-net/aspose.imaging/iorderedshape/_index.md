@@ -1,7 +1,7 @@
 ---
 title: IOrderedShape Class
 type: docs
-weight: 5510
+weight: 5550
 url: /python-net/aspose.imaging/iorderedshape/
 ---
 

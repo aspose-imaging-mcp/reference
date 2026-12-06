@@ -160,7 +160,7 @@ Creates a new instance of the [SvgImage](/imaging/python-net/aspose.imaging.file
 
 **See also:**
 
-**[Example # 1](#example_182)**: This example shows how to load an SVG image from a file stream and rasterize ...
+**[Example # 1](#example_184)**: This example shows how to load an SVG image from a file stream and rasterize ...
 
 
 ### Constructor: SvgImage(svg_options, width, height) {#SvgImage_svg_options_width_height_3}
@@ -483,7 +483,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -505,7 +505,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -619,7 +619,7 @@ Creates a new image using the specified images as pages
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 
 **Returns**
 
@@ -641,7 +641,7 @@ Creates a new image the specified images as pages.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [Image[]](/imaging/python-net/aspose.imaging/image/) | The images. |
+| images | [Image](/imaging/python-net/aspose.imaging/image/)[] | The images. |
 | dispose_images | bool | if set to <c>true</c> [dispose images]. |
 
 **Returns**
@@ -719,7 +719,7 @@ Gets the default image options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | System.Object | The arguments. |
+| args | object[] | The arguments. |
 
 **Returns**
 
@@ -741,7 +741,7 @@ Gets the embedded images.
 
 | Type | Description |
 | :- | :- |
-| [EmbeddedImage[]](/imaging/python-net/aspose.imaging/embeddedimage/) | Array of images |
+| [EmbeddedImage](/imaging/python-net/aspose.imaging/embeddedimage/)[] | Array of images |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_26}
@@ -960,7 +960,7 @@ Retrieves an array of [SvgNode](/imaging/python-net/aspose.svg.model/svgnode/) o
 
 | Type | Description |
 | :- | :- |
-| [AsposeSvgNode[]](/imaging/python-net/aspose.imaging.fileformats.svg/asposesvgnode/) | An array of [SvgNode](/imaging/python-net/aspose.svg.model/svgnode/) objects. |
+| [AsposeSvgNode](/imaging/python-net/aspose.imaging.fileformats.svg/asposesvgnode/)[] | An array of [SvgNode](/imaging/python-net/aspose.svg.model/svgnode/) objects. |
 
 
 ### Method: load(file_path)  [static] {#load_file_path_36}
@@ -1608,7 +1608,7 @@ Tries to set a _metadata_ instance, if this [Image](/imaging/python-net/aspose.i
 
 
 ## **Examples**
-### This example shows how to load an SVG image from a file stream and rasterize it to PNG. {#example_182}
+### This example shows how to load an SVG image from a file stream and rasterize it to PNG. {#example_184}
 ``` python
 import aspose.pycore as aspycore
 from os.path import join
@@ -1628,7 +1628,7 @@ with open(join(dir_, "test.svg"), "rb") as stream:
 
 ```
 
-### The following example shows how to convert compressed images (*.emz,*.wmz, *.svgz) to a raster format {#example_205}
+### The following example shows how to convert compressed images (*.emz,*.wmz, *.svgz) to a raster format {#example_207}
 ``` python
 from aspose.imaging import Image, Color
 from aspose.imaging.imageoptions import PngOptions, VectorRasterizationOptions
@@ -1649,7 +1649,7 @@ for file in files:
 
 ```
 
-### The following example shows how to convert a svgz images to svg fromat {#example_208}
+### The following example shows how to convert a svgz images to svg fromat {#example_210}
 ``` python
 import aspose.pycore as aspycore
 from aspose.imaging import Image, SizeF
@@ -1670,7 +1670,7 @@ with Image.load(input_file) as image:
 
 ```
 
-### The following example shows how to convert a svg images to svgz format {#example_211}
+### The following example shows how to convert a svg images to svgz format {#example_213}
 ``` python
 
 from os.path import join as path_combine

@@ -79,7 +79,7 @@ Creates a new object that is a copy of the current instance.
 
 | Type | Description |
 | :- | :- |
-| System.Object | A new object that is a copy of this instance. |
+| object | A new object that is a copy of this instance. |
 
 
 ### Method: crop(rectangle) {#crop_rectangle_3}
@@ -259,7 +259,7 @@ Gets the opacity of the specified pixel with byte precision.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | Byte value, representing the opacity of the specified pixel. |
+| int | Byte value, representing the opacity of the specified pixel. |
 
 
 ### Method: get_feathered(settings) {#get_feathered_settings_11}

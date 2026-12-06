@@ -30,13 +30,13 @@ Processes the specified images.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| images | [RasterImage[]](/imaging/python-net/aspose.imaging/rasterimage/) | The images. |
+| images | [RasterImage](/imaging/python-net/aspose.imaging/rasterimage/)[] | The images. |
 | options | [FrameAlignerOptions](/imaging/python-net/aspose.imaging.fileformats.core.photo/framealigneroptions/) | The options. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| System.Collections.Generic.List`1[[System.Nullable`1[[Aspose.Imaging.Point]]]] | Array of offsets by images |
+| list[Optional[[Point]]](/imaging/python-net/aspose.imaging/point]]/)] | Array of offsets by images |
 
 

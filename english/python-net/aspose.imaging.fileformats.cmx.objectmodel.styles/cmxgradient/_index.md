@@ -21,7 +21,7 @@ url: /python-net/aspose.imaging.fileformats.cmx.objectmodel.styles/cmxgradient/
 | angle | float | r/w | Gets or sets the angle. |
 | center_x_offset | int | r/w | Gets or sets the center x offset. |
 | center_y_offset | int | r/w | Gets or sets the center y offset. |
-| colors | [CmxColor[]](/imaging/python-net/aspose.imaging.fileformats.cmx.objectmodel.styles/cmxcolor/) | r/w | Gets or sets the colors. |
+| colors | [CmxColor](/imaging/python-net/aspose.imaging.fileformats.cmx.objectmodel.styles/cmxcolor/)[] | r/w | Gets or sets the colors. |
 | edge_offset | int | r/w | Gets or sets the edge offset. |
 | mode | int | r/w | Gets or sets the mode. |
 | offsets | float[] | r/w | Gets or sets the offsets. |

@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.cmx.objectmodel.enums
 type: docs
-weight: 230
+weight: 250
 url: /python-net/aspose.imaging.fileformats.cmx.objectmodel.enums/
 ---
 

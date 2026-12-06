@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.core.photo
 type: docs
-weight: 270
+weight: 290
 url: /python-net/aspose.imaging.fileformats.core.photo/
 ---
 

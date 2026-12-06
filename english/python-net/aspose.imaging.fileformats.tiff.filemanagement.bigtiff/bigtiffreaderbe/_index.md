@@ -68,7 +68,7 @@ Initializes a new instance of the [BigTiffReaderBE](/imaging/python-net/aspose.i
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The byte array data. |
+| data | int[] | The byte array data. |
 
 ### Constructor: BigTiffReaderBE(data, start_index) {#BigTiffReaderBE_data_start_index_2}
 
@@ -83,7 +83,7 @@ Initializes a new instance of the [BigTiffReaderBE](/imaging/python-net/aspose.i
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The byte array data. |
+| data | int[] | The byte array data. |
 | start_index | int | The start index into _data_. |
 
 ### Constructor: BigTiffReaderBE(data, start_index, data_length) {#BigTiffReaderBE_data_start_index_data_length_3}
@@ -99,7 +99,7 @@ Initializes a new instance of the [BigTiffReaderBE](/imaging/python-net/aspose.i
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The byte array data. |
+| data | int[] | The byte array data. |
 | start_index | int | The start index into _data_. |
 | data_length | int | Length of the data. |
 
@@ -131,7 +131,7 @@ Reads an array of byte values from the stream.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| array | System.Byte | The array to fill. |
+| array | int[] | The array to fill. |
 | array_index | int | The array index to start putting values to. |
 | position | int | The stream position to read from. |
 | count | int | The elements count to read. |
@@ -163,7 +163,7 @@ Reads an array of unsigned byte values from the stream.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | The array of unsigned byte values. |
+| int[] | The array of unsigned byte values. |
 
 
 ### Method: read_double(position) {#read_double_position_3}
@@ -343,7 +343,7 @@ Reads an array of rational values from the stream.
 
 | Type | Description |
 | :- | :- |
-| [TiffRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/) | The array of rational values. |
+| [TiffRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffrational/)[] | The array of rational values. |
 
 
 ### Method: read_s_byte(position) {#read_s_byte_position_11}
@@ -365,7 +365,7 @@ Reads signed byte data from the stream.
 
 | Type | Description |
 | :- | :- |
-| System.SByte | The signed byte value. |
+| int | The signed byte value. |
 
 
 ### Method: read_s_byte_array(position, count) {#read_s_byte_array_position_count_12}
@@ -388,7 +388,7 @@ Reads an array of signed byte values from the stream.
 
 | Type | Description |
 | :- | :- |
-| System.SByte | The array of signed byte values. |
+| int[] | The array of signed byte values. |
 
 
 ### Method: read_s_int(position) {#read_s_int_position_13}
@@ -478,7 +478,7 @@ Reads an array of signed rational values from the stream.
 
 | Type | Description |
 | :- | :- |
-| [TiffSRational[]](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffsrational/) | The array of signed rational values. |
+| [TiffSRational](/imaging/python-net/aspose.imaging.fileformats.tiff/tiffsrational/)[] | The array of signed rational values. |
 
 
 ### Method: read_s_short(position) {#read_s_short_position_17}

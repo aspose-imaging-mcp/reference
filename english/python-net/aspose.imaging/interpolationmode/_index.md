@@ -1,7 +1,7 @@
 ---
 title: InterpolationMode Enumeration
 type: docs
-weight: 10730
+weight: 10830
 url: /python-net/aspose.imaging/interpolationmode/
 ---
 

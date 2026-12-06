@@ -31,7 +31,7 @@ url: /python-net/aspose.imaging.fileformats.opendocument.objects/odmetadata/
 | generator | string | r/w | Gets or sets the generator. |
 | hyperlink_behavior | string | r/w | Gets or sets the hyperlink behavior. |
 | initial_creator | string | r/w | Gets or sets the initial creator. |
-| items | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.OpenDocument.OdObject]] | r | Gets the items. |
+| items | list[[OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/)] | r | Gets the items. |
 | keywords | string | r/w | Gets or sets the keywords. |
 | language | string | r/w | Gets or sets the language. |
 | modification_date_time | string | r/w | Gets or sets the modification date time. |

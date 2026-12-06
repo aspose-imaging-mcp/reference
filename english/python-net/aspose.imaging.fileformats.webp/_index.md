@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.webp
 type: docs
-weight: 750
+weight: 770
 url: /python-net/aspose.imaging.fileformats.webp/
 ---
 

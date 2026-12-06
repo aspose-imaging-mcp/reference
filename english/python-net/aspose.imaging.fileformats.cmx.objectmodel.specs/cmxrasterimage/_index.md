@@ -28,7 +28,7 @@ url: /python-net/aspose.imaging.fileformats.cmx.objectmodel.specs/cmxrasterimage
 | compression | int | r/w | Gets or sets the compression. |
 | height | int | r/w | Gets or sets the height of the image.<br/>            Measures in pixels. |
 | is_mask | bool | r/w | Gets or sets a value indicating whether this instance is mask. |
-| raw_data | System.Byte | r/w | Gets or sets the raw byte data of the image. |
+| raw_data | int[] | r/w | Gets or sets the raw byte data of the image. |
 | size | int | r/w | Gets or sets the size of the image.<br/>            Measures in bytes. |
 | type | int | r/w | Gets or sets the type of the image. |
 | width | int | r/w | Gets or sets the width of the image.<br/>            Measures in pixels. |

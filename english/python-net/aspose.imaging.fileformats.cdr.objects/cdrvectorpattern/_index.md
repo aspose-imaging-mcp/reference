@@ -20,7 +20,7 @@ url: /python-net/aspose.imaging.fileformats.cdr.objects/cdrvectorpattern/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| data | System.Byte | r/w | Gets or sets the data. |
+| data | int[] | r/w | Gets or sets the data. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | document | [CdrDocument](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrdocument/) | r/w | Gets or sets the document. |
 | id | int | r/w | Gets or sets the identifier. |

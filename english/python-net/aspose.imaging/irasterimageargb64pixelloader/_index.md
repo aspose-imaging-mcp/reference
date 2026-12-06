@@ -1,7 +1,7 @@
 ---
 title: IRasterImageArgb64PixelLoader Class
 type: docs
-weight: 5570
+weight: 5610
 url: /python-net/aspose.imaging/irasterimageargb64pixelloader/
 ---
 

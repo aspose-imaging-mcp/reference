@@ -16,8 +16,8 @@ url: /python-net/aspose.imaging.fileformats.cdr.objects/cdrdocument/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| childs | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.Cdr.Objects.CdrObject]] | r | Gets or sets the objects. |
-| clip_ids | System.Collections.Generic.List`1[[System.Int16]] | r/w | Gets or sets the clip ids. |
+| childs | list[[CdrObject](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrobject/)] | r | Gets or sets the objects. |
+| clip_ids | list[int] | r/w | Gets or sets the clip ids. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | document | [CdrDocument](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrdocument/) | r/w | Gets or sets the document. |
 | hidden | bool | r/w | Gets or sets a value indicating whether this [CdrObjectContainer](/imaging/python-net/aspose.imaging.fileformats.cdr.objects/cdrobjectcontainer/) is visible. |

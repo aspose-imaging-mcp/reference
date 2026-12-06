@@ -1,7 +1,7 @@
 ---
 title: IBufferProcessor Class
 type: docs
-weight: 5160
+weight: 5170
 url: /python-net/aspose.imaging/ibufferprocessor/
 ---
 
@@ -30,6 +30,6 @@ Processes the buffer.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| buffer | System.Byte | The buffer to process. |
+| buffer | int[] | The buffer to process. |
 | buffer_length | int | The buffer length to process. |
 

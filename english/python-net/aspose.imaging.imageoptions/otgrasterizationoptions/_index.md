@@ -60,7 +60,7 @@ Creates a new object that is a shallow copy of the current instance.
 
 | Type | Description |
 | :- | :- |
-| System.Object | A new object that is a shallow copy of this instance. |
+| object | A new object that is a shallow copy of this instance. |
 
 
 ### Method: copy_to(vector_rasterization_options) {#copy_to_vector_rasterization_options_2}
@@ -79,7 +79,7 @@ Copies to.
 | vector_rasterization_options | [VectorRasterizationOptions](/imaging/python-net/aspose.imaging.imageoptions/vectorrasterizationoptions/) | The vector rasterization options. |
 
 ## **Examples**
-### The following code snippet demonstrates how to convert an OTG image to PDF and other image formats. {#example_197}
+### The following code snippet demonstrates how to convert an OTG image to PDF and other image formats. {#example_199}
 ``` python
 
 from aspose.pycore import cast

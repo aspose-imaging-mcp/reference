@@ -41,7 +41,7 @@ Creates a new object that is a copy of the current instance.
 
 | Type | Description |
 | :- | :- |
-| System.Object |  |
+| object |  |
 
 
 ### Method: get_byte_opacity(x, y) {#get_byte_opacity_x_y_2}
@@ -64,7 +64,7 @@ Gets the opacity of the specified pixel with byte precision.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | Byte value, representing the opacity of the specified pixel. |
+| int | Byte value, representing the opacity of the specified pixel. |
 
 
 ### Method: is_opaque(x, y) {#is_opaque_x_y_3}

@@ -22,8 +22,8 @@ url: /python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odpath/
 | :- | :- | :- | :- |
 | absolute_coordinates | bool | r/w | Gets or sets a value indicating whether [absolute coordinates]. |
 | data | string | r/w | Gets or sets the data. |
-| enhanced_path | [OdGraphicObject[]](/imaging/python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odgraphicobject/) | r/w | Gets or sets the enhanced path. |
-| items | System.Collections.Generic.List`1[[Aspose.Imaging.FileFormats.OpenDocument.OdObject]] | r | Gets the items. |
+| enhanced_path | [OdGraphicObject](/imaging/python-net/aspose.imaging.fileformats.opendocument.objects.graphic/odgraphicobject/)[] | r/w | Gets or sets the enhanced path. |
+| items | list[[OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/)] | r | Gets the items. |
 | layer | string | r/w | Gets or sets the layer. |
 | parent | [OdObject](/imaging/python-net/aspose.imaging.fileformats.opendocument/odobject/) | r | Gets the parent object. |
 | rectangle | [RectangleF](/imaging/python-net/aspose.imaging/rectanglef/) | r/w | Gets or sets the rectangle. |

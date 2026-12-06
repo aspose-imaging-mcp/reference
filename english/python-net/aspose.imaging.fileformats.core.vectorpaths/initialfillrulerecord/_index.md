@@ -53,7 +53,7 @@ Initializes a new instance of the [InitialFillRuleRecord](/imaging/python-net/as
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The record data. |
+| data | int[] | The record data. |
 
 ### Constructor: InitialFillRuleRecord(is_fill_starts_with_all_pixels) {#InitialFillRuleRecord_is_fill_starts_with_all_pixels_3}
 
@@ -105,7 +105,7 @@ Initializes a new instance of the [InitialFillRuleRecord](/imaging/python-net/as
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | System.Byte | The record data. |
+| data | int[] | The record data. |
 
 **Returns**
 

@@ -1,7 +1,7 @@
 ---
 title: SizeF Class
 type: docs
-weight: 7310
+weight: 7410
 url: /python-net/aspose.imaging/sizef/
 ---
 

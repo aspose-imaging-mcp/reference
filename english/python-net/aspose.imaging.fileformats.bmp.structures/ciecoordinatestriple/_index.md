@@ -36,5 +36,5 @@ Initializes a new instance of the [CieCoordinatesTriple](/imaging/python-net/asp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| bytes | System.Byte | The bytes. |
+| bytes | int[] | The bytes. |
 

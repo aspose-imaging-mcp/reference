@@ -106,7 +106,7 @@ Creates a new object that is a copy of the current instance.
 
 | Type | Description |
 | :- | :- |
-| System.Object | A new object that is a copy of this instance. |
+| object | A new object that is a copy of this instance. |
 
 
 ### Method: crop(rectangle) {#crop_rectangle_3}
@@ -218,7 +218,7 @@ Gets or sets the opacity of the specified pixel.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | Byte value; 0 if transparent; 255 if opaque. |
+| int | Byte value; 0 if transparent; 255 if opaque. |
 
 
 ### Method: get_byte_opacity(x, y) {#get_byte_opacity_x_y_8}
@@ -241,7 +241,7 @@ Gets the opacity of the specified pixel with byte precision.
 
 | Type | Description |
 | :- | :- |
-| System.Byte | Byte value, representing the opacity of the specified pixel. |
+| int | Byte value, representing the opacity of the specified pixel. |
 
 
 ### Method: intersect(mask) {#intersect_mask_9}
@@ -343,7 +343,7 @@ Sets the opacity of the specified pixel.
 | :- | :- | :- |
 | x | int | The x-coordinate of the pixel. |
 | y | int | The y-coordinate of the pixel. |
-| value | System.Byte | Byte value; 0 if transparent; 255 if opaque. |
+| value | int | Byte value; 0 if transparent; 255 if opaque. |
 
 ### Method: subtract(mask) {#subtract_mask_14}
 

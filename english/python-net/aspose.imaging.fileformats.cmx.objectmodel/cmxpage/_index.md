@@ -24,7 +24,7 @@ url: /python-net/aspose.imaging.fileformats.cmx.objectmodel/cmxpage/
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | flags | int | r/w | Gets or sets the flags. |
 | height | float | r/w | Gets or sets the page height. |
-| layers | System.Collections.Generic.IList`1[[Aspose.Imaging.FileFormats.Cmx.ObjectModel.CmxLayer]] | r | Gets the page layers. |
+| layers | list[[CmxLayer](/imaging/python-net/aspose.imaging.fileformats.cmx.objectmodel/cmxlayer/)] | r | Gets the page layers. |
 | page_number | int | r/w | Gets or sets the page order number. |
 | width | float | r/w | Gets or sets the page width. |
 

@@ -1,7 +1,7 @@
 ---
 title: ProcessingType Enumeration
 type: docs
-weight: 11100
+weight: 11200
 url: /python-net/aspose.imaging/processingtype/
 ---
 

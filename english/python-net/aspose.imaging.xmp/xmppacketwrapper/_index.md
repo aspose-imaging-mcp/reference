@@ -22,10 +22,10 @@ url: /python-net/aspose.imaging.xmp/xmppacketwrapper/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bytes | System.Byte | r | Gets the original Xmp bytes. |
+| bytes | int[] | r | Gets the original Xmp bytes. |
 | header_pi | [XmpHeaderPi](/imaging/python-net/aspose.imaging.xmp/xmpheaderpi/) | r | Gets the header processing instruction. |
 | meta | [XmpMeta](/imaging/python-net/aspose.imaging.xmp/xmpmeta/) | r | Gets the XMP meta. Optional. |
-| packages | [XmpPackage[]](/imaging/python-net/aspose.imaging.xmp/xmppackage/) | r | Gets array of [XmpPackage](/imaging/python-net/aspose.imaging.xmp/xmppackage/) inside XMP. |
+| packages | [XmpPackage](/imaging/python-net/aspose.imaging.xmp/xmppackage/)[] | r | Gets array of [XmpPackage](/imaging/python-net/aspose.imaging.xmp/xmppackage/) inside XMP. |
 | packages_count | int | r | Gets amount of packages inside XMP structure. |
 | trailer_pi | [XmpTrailerPi](/imaging/python-net/aspose.imaging.xmp/xmptrailerpi/) | r | Gets the trailer processing instruction. |
 ## **Methods**
@@ -61,7 +61,7 @@ Initializes a new instance of the [XmpPacketWrapper](/imaging/python-net/aspose.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| bytes | System.Byte | The original Xmp metadata bytes. |
+| bytes | int[] | The original Xmp metadata bytes. |
 
 ### Constructor: XmpPacketWrapper(header, trailer, xmp_meta) {#XmpPacketWrapper_header_trailer_xmp_meta_3}
 

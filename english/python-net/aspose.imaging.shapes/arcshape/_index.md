@@ -33,7 +33,7 @@ url: /python-net/aspose.imaging.shapes/arcshape/
 | rectangle_width | float | r | Gets the rectangle width. |
 | right_bottom | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the right bottom rectangle point. |
 | right_top | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the right top rectangle point. |
-| segments | [ShapeSegment[]](/imaging/python-net/aspose.imaging/shapesegment/) | r | Gets the shape segments. |
+| segments | [ShapeSegment](/imaging/python-net/aspose.imaging/shapesegment/)[] | r | Gets the shape segments. |
 | start_angle | float | r/w | Gets or sets the start angle. |
 | start_point | [PointF](/imaging/python-net/aspose.imaging/pointf/) | r | Gets the starting shape point. |
 | sweep_angle | float | r/w | Gets or sets the sweep angle. |

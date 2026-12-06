@@ -20,7 +20,7 @@ url: /python-net/aspose.imaging.fileformats.wmf.objects/wmfregion/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| a_scans | [WmfScanObject[]](/imaging/python-net/aspose.imaging.fileformats.wmf.objects/wmfscanobject/) | r/w | Gets or sets a scans. |
+| a_scans | [WmfScanObject](/imaging/python-net/aspose.imaging.fileformats.wmf.objects/wmfscanobject/)[] | r/w | Gets or sets a scans. |
 | bounding_rectangle | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | r/w | Gets or sets the bounding rectangle. |
 | max_scan | int | r/w | Gets or sets the maximum scan. |
 | next_in_chain | int | r/w | Gets or sets the next in chain. |

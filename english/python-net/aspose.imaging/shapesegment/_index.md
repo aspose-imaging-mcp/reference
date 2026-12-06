@@ -1,7 +1,7 @@
 ---
 title: ShapeSegment Class
 type: docs
-weight: 7280
+weight: 7380
 url: /python-net/aspose.imaging/shapesegment/
 ---
 

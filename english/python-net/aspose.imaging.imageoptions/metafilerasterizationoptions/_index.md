@@ -47,7 +47,7 @@ Creates a new object that is a shallow copy of the current instance.
 
 | Type | Description |
 | :- | :- |
-| System.Object | A new object that is a shallow copy of this instance. |
+| object | A new object that is a shallow copy of this instance. |
 
 
 ### Method: copy_to(vector_rasterization_options) {#copy_to_vector_rasterization_options_2}

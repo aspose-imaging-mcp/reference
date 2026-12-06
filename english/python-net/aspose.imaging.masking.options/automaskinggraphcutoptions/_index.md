@@ -22,13 +22,13 @@ url: /python-net/aspose.imaging.masking.options/automaskinggraphcutoptions/
 | :- | :- | :- | :- |
 | BACKGROUND_OBJECT_NUMBER [static] | int | r | The background object number |
 | args | [IMaskingArgs](/imaging/python-net/aspose.imaging.masking.options/imaskingargs/) | r/w | Gets or sets the arguments for segmentation algorithm. |
-| assumed_objects | System.Collections.Generic.List`1[[Aspose.Imaging.Masking.Options.AssumedObjectData]] | r/w | Gets or sets the assumed objects. |
+| assumed_objects | list[[AssumedObjectData](/imaging/python-net/aspose.imaging.masking.options/assumedobjectdata/)] | r/w | Gets or sets the assumed objects. |
 | background_replacement_color | [Color](/imaging/python-net/aspose.imaging/color/) | r/w | Gets or sets the background replacement color. |
 | [calculate_default_strokes](#calculate_default_strokes1) | bool | r/w | Gets or sets a value indicating whether default strokes should be calculated. |
 | decompose | bool | r/w | Gets or sets a value indicating whether<br/>            needless to separate each Shape from mask as individual object or as united object from mask separated from background. |
-| default_background_strokes | [Point[]](/imaging/python-net/aspose.imaging/point/) | r | Gets the default background strokes. |
-| default_foreground_strokes | [Point[]](/imaging/python-net/aspose.imaging/point/) | r | Gets the pre-calculated default foreground strokes. |
-| default_objects_rectangles | [Rectangle[]](/imaging/python-net/aspose.imaging/rectangle/) | r | Gets the default objects rectangles. |
+| default_background_strokes | [Point](/imaging/python-net/aspose.imaging/point/)[] | r | Gets the default background strokes. |
+| default_foreground_strokes | [Point](/imaging/python-net/aspose.imaging/point/)[] | r | Gets the pre-calculated default foreground strokes. |
+| default_objects_rectangles | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/)[] | r | Gets the default objects rectangles. |
 | export_options | [ImageOptionsBase](/imaging/python-net/aspose.imaging/imageoptionsbase/) | r/w | Gets or sets the image export options. |
 | feathering_radius | int | r/w | Gets or sets the feathering radius. |
 | masking_area | [Rectangle](/imaging/python-net/aspose.imaging/rectangle/) | r/w | Gets or sets the masking area. |
@@ -50,11 +50,11 @@ Gets or sets a value indicating whether default strokes should be calculated.
 
 **See also:**
 
-**[Example # 1](#example_237)**: Saving image masking result with feathering based on image size. Image maskin...
+**[Example # 1](#example_239)**: Saving image masking result with feathering based on image size. Image maskin...
 
 
 ## **Examples**
-### Saving image masking result with feathering based on image size. Image masking is performed using auto calculated default strokes. The Args property of AutoMaskingGraphCutOptions can be omitted since default strokes are placed there in the end. {#example_237}
+### Saving image masking result with feathering based on image size. Image masking is performed using auto calculated default strokes. The Args property of AutoMaskingGraphCutOptions can be omitted since default strokes are placed there in the end. {#example_239}
 ``` python
 
 import aspose.pycore as aspycore

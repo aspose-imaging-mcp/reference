@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.shapesegments
 type: docs
-weight: 1010
+weight: 1030
 url: /python-net/aspose.imaging.shapesegments/
 ---
 

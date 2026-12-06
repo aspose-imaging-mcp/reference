@@ -1,7 +1,7 @@
 ---
 title: aspose.imaging.fileformats.dng.decoder
 type: docs
-weight: 330
+weight: 350
 url: /python-net/aspose.imaging.fileformats.dng.decoder/
 ---
 
